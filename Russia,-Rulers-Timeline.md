@@ -20,9 +20,16 @@
 # 1801-1905 Imperial Russia
 
 ## 1801-1825  Alexander I
+* 1812 Napoleon
+* 1814 Intåget i Paris
+* 1825 : dekabristupproret (militär-revolt)
 
-## 1825-1855  Nicholas I
+## 1825-1855  Nicholas I (Nikolaj I)
+* 1830 : Juli-upproret
+* 1836 : Teleskop-affären (&idskriften Teleskop , 'Tjaadajev')
+* 1854-1855 Krimkriget
 
 ## 1855-1881  Alexander II
+* 1861, livegenskapen avskaffas
 
 ## 1881-1894  Alexander III
