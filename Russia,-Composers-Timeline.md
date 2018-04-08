@@ -1,7 +1,21 @@
 # Top 10 Russian Composers
 
-##
-##
-##
-##
-##
+## Glinka (1804-1857)
+
+## Mussorgsky (1839-1881)
+
+## Tchaikovsky (1840-1893)
+
+## Rimsky-Korsakov (1844-1908)
+
+## Glazunov (1865-1936)
+
+## Skryabin (1872-1915)
+
+## Rachmaninov (1873-1943)
+
+## Stravinsky (1882-1971)
+
+##Prokofiev (1891-1953)
+
+## Shostakovich (1906-1975)
