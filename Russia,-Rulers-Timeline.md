@@ -10,7 +10,7 @@ Peter I, född 1672.
 * 1698 : Strelteserna gör uppror ( över 1000 av Streltserna halshuggs)
 * 1700 , November, 'Det Stora Nordiska kriget',  Ryska armén besegras vid Narva (nuvarande Nordöstra-Estland)
 * 1709 ,Juni, Slaget vid Poltava (nuvarande Östra-Ukraina)
-* 1718, Petes son, Aleksej Petrovitj, döms till döden (Sonen dör en 'mystisk' död)
+* 1718, Peters son, Aleksej Petrovitj, döms till döden (Sonen dör en 'mystisk' död)
 * 1721, Freden i Nystad
 
 ### Tre viktiga händelser i Peters liv
@@ -21,7 +21,7 @@ Peter I, född 1672.
 ### Annat
 * Citat: "Jag är en av dem som undervisas , och jag kräver sådana som undervisar mig"
 * uppfattning om livet som skola
-* 1:sta Äktenskapet med Jevdokija F Lopuchhina, spärrar in henne i Kloster 1698 - ( Anna Mons älskarinna)
+* 1:sta Äktenskapet med Jevdokija F Lopuchhina, Peter 17år gammal,  spärrar in henne i Kloster 1698 - ( Anna Mons älskarinna)
 * 2:ndra Äktenskapet MeMed Marta - senare Katarina I
 * Peters eftermäle enligt Anisimov 'Ryssarna är stolta över hans regering och hans gärningar, och de ser honom som nationens hjälte'
 
