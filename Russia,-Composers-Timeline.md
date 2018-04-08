@@ -16,6 +16,6 @@
 
 ## Stravinsky (1882-1971)
 
-##Prokofiev (1891-1953)
+## Prokofiev (1891-1953)
 
 ## Shostakovich (1906-1975)
