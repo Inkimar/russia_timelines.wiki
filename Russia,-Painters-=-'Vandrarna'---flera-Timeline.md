@@ -40,7 +40,7 @@ Verk
 # Från Impressionism till Suprematism
 
 ## Kazmir Malevitj (1878-1935)
-*Svart Kvadrat
+* Svart Kvadrat
 
 ## Natalja Gontjarova (1881-1962)
 * Cyklisten
@@ -49,10 +49,10 @@ Verk
 
 ## Marc Chagall (1887-1985)
 Vitbesk , den judiska traditionen, Chassidism
-* ÖVer staden
+* Över staden
 
 # Konstruktivism
 
 ## Vladimir Tatlin (1885-1953)
-* Monument för den tredje internationalen 
+* Monument för den tredje internationalen (byggdes aldrig)
 ## Vladimir Tatlin (1
