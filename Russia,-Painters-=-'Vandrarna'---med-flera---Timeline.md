@@ -15,6 +15,8 @@ Verk
 * "Ivan den förskräcklige och hans son, 16 November 1581" ( 1885)
 * "Statsrådet sammanträder"
 * "Modest Musorgskiji" (1881)
+* "Kyrklig procession"
+
 
 ## Vasilij Surikov (1842-1912)
 * Bojarhustrun Morozova
@@ -26,21 +28,27 @@ Verk
 # På väg mot modernismen
 
 ## Isaak Levitan (1860-1900)
+* Aftonklockorna
 
 ## Michail Nesterov (1862-1942)
+* Eremiten
+* Två tänkare
 
 # Modernism
 
 ## Viktor Borisov-Musatov (1870-1905)
 
 ## Kuzma Petrov-Vodokin (1878-1939)
+* Badandet av den röda hästen
+* 1918 i Petrograd (kvinna med barn i famnen)
+* 1919 Oro
 
 ## Vasilij Kandinskij (1866-1944)
 
 # Från Impressionism till Suprematism
 
 ## Kazmir Malevitj (1878-1935)
-* Svart Kvadrat
+* Svart Kvadrat (utställning 1915)
 
 ## Natalja Gontjarova (1881-1962)
 * Cyklisten
