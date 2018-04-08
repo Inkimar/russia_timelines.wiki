@@ -55,4 +55,3 @@ Vitbesk , den judiska traditionen, Chassidism
 
 ## Vladimir Tatlin (1885-1953)
 * Monument för den tredje internationalen (byggdes aldrig)
-## Vladimir Tatlin (1
