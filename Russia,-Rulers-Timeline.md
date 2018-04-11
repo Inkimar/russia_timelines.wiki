@@ -51,7 +51,7 @@ Peter I, född 1672.
 ## 1825-1855  Nicholas I (Nikolaj I)
 * 1830 : Juli-upproret
 * 1836 : Teleskop-affären (&idskriften Teleskop , 'Tjaadajev')
-* 1854-1855 Krimkriget
+* 1854-1855 Krimkriget ( https://sv.wikipedia.org/wiki/Krimkriget)
 
 ## 1855-1881  Alexander II
 * 1861, livegenskapen avskaffas
