@@ -46,7 +46,7 @@ Peter I, född 1672.
 ## 1801-1825  Alexander I
 * 1812 Napoleon
 * 1814 Intåget i Paris
-* 1825 : dekabristupproret (militär-revolt)
+* 1825 : dekabristupproret (militär-revolt) - https://sv.wikipedia.org/wiki/Dekabristupproret
 
 ## 1825-1855  Nicholas I (Nikolaj I)
 * 1830 : Juli-upproret
