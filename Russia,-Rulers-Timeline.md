@@ -6,7 +6,7 @@
 
 ## 1682-1725  Peter I (Peter den Store)
 Peter I, född 1672.
-* 1682 : Streltserna (Moskva-soldaterna) gör uppror i Maj
+* 1682 : Streltserna (Moskva-soldaterna) gör uppror i Maj - https://sv.wikipedia.org/wiki/Streltser
 * 1698 : Strelteserna gör uppror ( över 1000 av Streltserna halshuggs)
 * 1700 , November, 'Det Stora Nordiska kriget',  Ryska armén besegras vid Narva (nuvarande Nordöstra-Estland)
 * 1709 ,Juni, Slaget vid Poltava (nuvarande Östra-Ukraina)
