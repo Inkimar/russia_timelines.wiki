@@ -22,6 +22,21 @@
 * 16/4 Postsovjetisk kultur
 * 23/4 Ryssland och omvärlden
 
+## Litteraturlista
+
+* Huvudbok är:
+* - Hosking, Geoffrey, Russia and the Russians: a history, 2011 (eller annan upplaga)
+* alternativt:
+* - Hosking, Geoffrey A., Russia and the Russians: from earliest times to the present, 2nd ed., Penguin, London, 2012
+**Denna kommer att användas under hela kursen.** <p>
+
+**Dessutom tillkommer följande verk som obligatorisk litteratur:**
+- Bodin, Per-Arne., Ryssland och Europa. En kulturhistorisk studie. 2006 (eller senare upplaga)
+- Kragh, Martin, Rysslands historia. Från Alexander II till Vladimir Putin, 2014
+- Persson, Gudrun., Det sovjetiska arvet. 2011
+- Roger Gyllin & Ingvar Svanberg, Slaviska folk och språk, 2000 [Boken är utgången på förlaget. De kapitel som ingår i kursen finns som pdf på institutionens hemsida: http://slav.su.se/pdf/gyllin_slav_folk_sprak.pdf ]
+- Ryssland. Länder i fickformat: 501 Utrikespolitiska institutet. (Säljs på slaviska avdelningens expedition) [För studenter är titeln dessutom tillgänglig i elektronisk form via universitetsbiblioteket: sök på "Landguiden"]+ av läraren anvisat material
+
 
 ## Anteckningar.
 
