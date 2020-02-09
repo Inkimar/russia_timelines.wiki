@@ -11,7 +11,7 @@
 [schemat](slav.su.se/z/RIOIV20) <p>
 Förkryssat -> Jag har varit på lektionen
 
-- [X] 6/2 Introduktion: Geografi, Kievriket
+- [X] 6/2 Introduktion: Geografi, Kievriket [Lektion-1](https://stockholmuniversity.box.com/s/abps99r7wt9udije5s5k0uqeqb8mywiw) 
 - [ ] 13/2 Från mongolerna till Stora Oredan
 - [ ] 20/2 Envälde och europeisering
 - [ ] 27/2 Ryska språket
@@ -52,3 +52,7 @@ Instuderingsfrågor
 
 ### Från Geoffrey Hosking
 
+
+## Länkar
+
+1. https://online.seterra.com/en/vgp/3114?c=QESWY&fbclid=IwAR3m7Lqy3Il-AhI5QOCipfpPM0LRdx7h6gNp_Lk2HIazrA652ivt1hEjlbM 
