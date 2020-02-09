@@ -56,10 +56,11 @@ Instuderingsfrågor läggs ut på dagboken efter varje lektion <p>
 
 ```
 Officiellt namn -> Ryska federationen / Ryssland 
-Se här Flaggan och Statsvapnet : https://sv.wikipedia.org/wiki/Ryssland 
-* premiärminister Michail Misjustin (2020)
+Se här Flaggan (vit-blå-röd) och Statsvapnet : https://sv.wikipedia.org/wiki/Ryssland 
+* President Vladimir Putin (2012–) 
+* Premiärminister Michail Misjustin (2020)
 * Rysslands tidigare Premiärminister -> Dmitrij Medvedev (2012-2020) 
-* president Vladimir Putin (2012–) 1 
+
 ```
 1. [Flagga och Statsvapen](https://sv.wikipedia.org/wiki/Ryssland) 
 2. [Dmitrij_Medvedev](https://sv.wikipedia.org/wiki/Dmitrij_Medvedev) 
