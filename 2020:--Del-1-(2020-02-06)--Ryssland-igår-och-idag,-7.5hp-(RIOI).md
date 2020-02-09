@@ -8,7 +8,8 @@
 
 ## Föresläsningsplan och schema
 
-[schemat](slav.su.se/z/RIOIV20)
+[schemat](slav.su.se/z/RIOIV20) <p>
+Förkryssat -> Jag har varit på lektionen
 
 - [ ] 6/2 Introduktion: Geografi, Kievriket
 - [ ] 13/2 Från mongolerna till Stora Oredan
