@@ -27,6 +27,7 @@ Förkryssat -> Jag har varit på lektionen
 * 23/4 Ryssland och omvärlden
 
 ## Litteraturlista
+Förkryssat -> Jag har köpt boken <p>
 
 **Huvudboken är:**
 - [ ] Hosking, Geoffrey, Russia and the Russians: a history, 2011 (eller annan upplaga) _alternativt_:
@@ -35,7 +36,7 @@ Förkryssat -> Jag har varit på lektionen
 **Hosking  kommer att användas under hela kursen.** <p>
 
 **Dessutom tillkommer följande verk som obligatorisk litteratur:** <p>
-Förkryssat -> Jag har köpt
+
 
 - [X] Bodin, Per-Arne., Ryssland och Europa. En kulturhistorisk studie. 2006 (eller senare upplaga)
 - [ ] Kragh, Martin, Rysslands historia. Från Alexander II till Vladimir Putin, 2014
