@@ -1,4 +1,4 @@
-#Städer: 
+# Städer: 
 1. Moskva, 
 2. Sankt-Petersburg, 
 3. Smolensk, 
@@ -25,7 +25,7 @@
 24. Magadan, 
 25. Vladivostok
 
-#Floder:
+# Floder:
 1. Volga, 
 2. Dvina, 
 3. Petjora, 
