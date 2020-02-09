@@ -1,6 +1,8 @@
 # Ryssland idag och igår, (RIOI)
 [Ryssland igår och idag, 7.5hp](https://www.slav.su.se/utbildning/alla-utbildningar/ryska-ryssland/ryssland) A
 
+Mattias Ågren <p>
+
 * 11 Föreläsningar ( 10 på Torsdagar, 1 på en tisdag -> 24 Mars)
 * vecka 15, ingen föreläsning
 * Slaviska avdelningens forum : [kursdagböker](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e) 
@@ -49,7 +51,15 @@ Förkryssat -> Jag har köpt boken <p>
 ## Mina anteckningar .
 
 ### Från lektionen den 6Februari
-Instuderingsfrågor 
+var finns  Tidigare tentor ? <p>
+Instuderingsfrågor läggs ut på dagboken efter varje lektion <p>
+
+```
+Officiellt namn -> Ryska federationen / Ryssland 
+Se här Flaggan och Statsymbolen : https://sv.wikipedia.org/wiki/Ryssland 
+```
+
+
 
 ### Från Geoffrey Hosking
 
