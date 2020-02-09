@@ -45,7 +45,10 @@ Förkryssat -> Jag har köpt
 
 <p> fickformat, beställt 9februari
 
-## Mina Anteckningar 6Februari.
+## Mina anteckningar .
 
+### Från lektionen den 6Februari
 Instuderingsfrågor 
+
+### Från Geoffrey Hosking
 
