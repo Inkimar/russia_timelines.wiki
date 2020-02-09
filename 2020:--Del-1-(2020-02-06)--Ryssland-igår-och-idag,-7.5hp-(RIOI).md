@@ -11,7 +11,7 @@
 [schemat](slav.su.se/z/RIOIV20) <p>
 Förkryssat -> Jag har varit på lektionen
 
-- [ ] 6/2 Introduktion: Geografi, Kievriket
+- [X] 6/2 Introduktion: Geografi, Kievriket
 - [ ] 13/2 Från mongolerna till Stora Oredan
 - [ ] 20/2 Envälde och europeisering
 - [ ] 27/2 Ryska språket
@@ -21,6 +21,7 @@ Förkryssat -> Jag har varit på lektionen
 - [ ] 24/3 Sovjetunionen (OBS! Tisdag!)
 - [ ] 2/4 Ryssland efter Sovjet
 
+**mer info**
 * v. 15 - Ingen föreläsning. Självstudier
 * 16/4 Postsovjetisk kultur
 * 23/4 Ryssland och omvärlden
@@ -28,10 +29,10 @@ Förkryssat -> Jag har varit på lektionen
 ## Litteraturlista
 
 **Huvudboken är:**
-- [ ] Hosking, Geoffrey, Russia and the Russians: a history, 2011 (eller annan upplaga) alternativt:
+- [ ] Hosking, Geoffrey, Russia and the Russians: a history, 2011 (eller annan upplaga) _alternativt_:
 - [X] Hosking, Geoffrey A., Russia and the Russians: from earliest times to the present, 2nd ed., Penguin, London, 2012
 
-**Denna kommer att användas under hela kursen.** <p>
+**Hosking  kommer att användas under hela kursen.** <p>
 
 **Dessutom tillkommer följande verk som obligatorisk litteratur:** <p>
 Förkryssat -> Jag har köpt
@@ -42,6 +43,7 @@ Förkryssat -> Jag har köpt
 - [X] Roger Gyllin & Ingvar Svanberg, Slaviska folk och språk, 2000 [Boken är utgången på förlaget. De kapitel som ingår i kursen finns som pdf på institutionens hemsida: http://slav.su.se/pdf/gyllin_slav_folk_sprak.pdf ]
 - [ ] Ryssland. Länder i fickformat: 501 Utrikespolitiska institutet. (Säljs på slaviska avdelningens expedition)
 
+<p> fickformat, beställt 9februari
 
 ## Mina Anteckningar 6Februari.
 
