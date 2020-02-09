@@ -7,6 +7,8 @@
 
 ## Föresläsningsplan och schema
 
+[schemat](slav.su.se/z/RIOIV20)
+
 * 6/2 Introduktion: Geografi, Kievriket
 * 13/2 Från mongolerna till Stora Oredan
 * 20/2 Envälde och europeisering
