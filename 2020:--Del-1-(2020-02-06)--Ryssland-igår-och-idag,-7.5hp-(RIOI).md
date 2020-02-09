@@ -57,3 +57,5 @@ Instuderingsfrågor
 ## Länkar
 
 1. https://online.seterra.com/en/vgp/3114?c=QESWY&fbclid=IwAR3m7Lqy3Il-AhI5QOCipfpPM0LRdx7h6gNp_Lk2HIazrA652ivt1hEjlbM 
+2. https://online.seterra.com/en/vgp/3973?c=43X7Y&fbclid=IwAR1eb8rIpxHtKnIGd89NodC68G12sX4NRXA5bgfFeKlO2ZHzJ8Sey0oKhp4
+
