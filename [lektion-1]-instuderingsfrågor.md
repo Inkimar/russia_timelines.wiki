@@ -1,0 +1,61 @@
+#Städer: 
+1. Moskva, 
+2. Sankt-Petersburg, 
+3. Smolensk, 
+4. Archangelsk, 
+5. Velikij Novgorod, 
+6. Voronezj, 
+7. Kazan, 
+8. Ufa, 
+9. Nizjnij Novgorod, 
+10, Tver (Kalinin), 
+11. Rostov-na-Don, 
+12. Volgograd, 	
+13. Samara, 
+14. Astrachan, 
+15. Groznyj, 
+16. Jekaterinburg (Sverdlovsk), 
+17. Magnitogorsk, 
+18. Novosibirsk, 
+19. Omsk, 
+20. Tomsk, 
+21. Tobolsk, 
+22. Irkutsk, 
+23, Khabarovsk, 
+24. Magadan, 
+25. Vladivostok
+
+#Floder:
+1. Volga, 
+2. Dvina, 
+3. Petjora, 
+4. Neva, 
+5. Don, 
+6. Kama, 
+7. Onega, 
+8. Ob, 
+9. Irtysj, 
+10 Jenisej, 
+11. Lena, 
+12. Angara, 
+13. Amur 
+   
+# Sjöar och hav: 
+1. Svarta havet, 
+2 Kaspiska havet, 
+3. Ladoga, 
+4. Onega, 
+5. Peipussjön, 
+6. Vita havet, 
+7. Bajkalsjön, 
+8. Berings sund, 
+9. Ochotska havet
+    
+# Övrigt: 
+1. Ural, 
+2. Novaja Zemlja, 
+3. Kolahalvön, 
+4. Tajmyr, 
+5. Kamtjatka, 
+6. Ojmjakon, 
+7. Kuzbass (Viktigt industriområde med enorma kolfyndigheter i Sibirien vid staden Kuznetsk = Kuznetskij bassejn)
