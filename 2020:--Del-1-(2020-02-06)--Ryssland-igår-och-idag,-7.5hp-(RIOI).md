@@ -46,7 +46,7 @@ Förkryssat -> Jag har köpt boken <p>
 - [X] Roger Gyllin & Ingvar Svanberg, "**Slaviska folk och språk**", 2000 [Boken är utgången på förlaget. De kapitel som ingår i kursen finns som pdf på institutionens hemsida: http://slav.su.se/pdf/gyllin_slav_folk_sprak.pdf ]
 - [X] "**Ryssland. Länder i fickformat**": 501 Utrikespolitiska institutet. (Säljs på slaviska avdelningens expedition)
 
-<p> fickformat, beställt 9februari
+<p> fickformat, beställt 9februari, kom den 11 februari
 
 ## Mina anteckningar .
 
