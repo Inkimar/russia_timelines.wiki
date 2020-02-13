@@ -40,11 +40,11 @@ Förkryssat -> Jag har köpt boken <p>
 **Dessutom tillkommer följande verk som obligatorisk litteratur:** <p>
 
 
-- [X] Bodin, Per-Arne., Ryssland och Europa. En kulturhistorisk studie. 2006 (eller senare upplaga)
-- [ ] Kragh, Martin, Rysslands historia. Från Alexander II till Vladimir Putin, 2014
-- [X] Persson, Gudrun., Det sovjetiska arvet. 2011
-- [X] Roger Gyllin & Ingvar Svanberg, Slaviska folk och språk, 2000 [Boken är utgången på förlaget. De kapitel som ingår i kursen finns som pdf på institutionens hemsida: http://slav.su.se/pdf/gyllin_slav_folk_sprak.pdf ]
-- [ ] Ryssland. Länder i fickformat: 501 Utrikespolitiska institutet. (Säljs på slaviska avdelningens expedition)
+- [X] Bodin, Per-Arne, "**Ryssland och Europa**". En kulturhistorisk studie. 2006 (eller senare upplaga)
+- [ ] Kragh, Martin, "**Rysslands historia. Från Alexander II till Vladimir Putin**", 2014
+- [X] Persson, Gudrun, "**Det sovjetiska arvet**". 2011
+- [X] Roger Gyllin & Ingvar Svanberg, "**Slaviska folk och språk**", 2000 [Boken är utgången på förlaget. De kapitel som ingår i kursen finns som pdf på institutionens hemsida: http://slav.su.se/pdf/gyllin_slav_folk_sprak.pdf ]
+- [X] "**Ryssland. Länder i fickformat**": 501 Utrikespolitiska institutet. (Säljs på slaviska avdelningens expedition)
 
 <p> fickformat, beställt 9februari
 
