@@ -6,7 +6,11 @@ Mattias Ågren <p>
 * 11 Föreläsningar ( 10 på Torsdagar, 1 på en tisdag -> 24 Mars)
 * vecka 15, ingen föreläsning
 * Slaviska avdelningens forum : [kursdagböker](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e) 
+
+*** 
 * [kursdagbok 6 Februari](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e#p18053)
+* [kursdagbok 13  Februari](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e#p18072)
+* [kursdagbok 20  Februari](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e#p18094)
 
 ## Föresläsningsplan och schema
 
