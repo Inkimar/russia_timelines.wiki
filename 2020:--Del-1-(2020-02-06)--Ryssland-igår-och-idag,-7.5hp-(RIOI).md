@@ -18,8 +18,8 @@ Mattias Ågren <p>
 Förkryssat -> Jag har varit på lektionen
 
 - [X] 6/2 Introduktion: Geografi, Kievriket [Lektion-1](https://stockholmuniversity.box.com/s/abps99r7wt9udije5s5k0uqeqb8mywiw) 
-- [X] 13/2 Från mongolerna till Stora Oredan (lärare=) 
-- [ ] 20/2 Envälde och europeisering
+- [X] 13/2 Från mongolerna till Stora Oredan (lärare = Elisabeth Löfstrands) 
+- [X] 20/2 Envälde och europeisering Elisabeth Löfstrands
 - [ ] 27/2 Ryska språket
 - [ ] 5/3 Ryssland och arvet från Bysans
 - [ ] 12/3 Reform, reaktion, realism
