@@ -1,4 +1,8 @@
-* 1617 : Freden i Stolbova med Sverige - Ryssland tvingas lämna territorier till Sverige
+## Wiki Rysslands Härskare.
+https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_Rysslands_stats%C3%B6verhuvuden
+
+## 1617 : Freden i Stolbova med Sverige 
+1. Ryssland tvingas lämna territorier till Sverige
 
 ## 1645-1676 Aleksej av Ryssland
 
