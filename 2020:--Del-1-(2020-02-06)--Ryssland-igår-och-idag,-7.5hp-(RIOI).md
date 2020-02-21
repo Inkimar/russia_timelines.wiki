@@ -8,9 +8,9 @@ Mattias Ågren <p>
 * Slaviska avdelningens forum : [kursdagböker](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e) 
 
 *** 
-* [kursdagbok 6 Februari](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e#p18053)
-* [kursdagbok 13  Februari](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e#p18072)
-* [kursdagbok 20  Februari](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e#p18094)
+* [kursdagbok 6 Februari -vecka 6](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e#p18053)
+* [kursdagbok 13  Februari -vecka 7](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e#p18072)
+* [kursdagbok 20  Februari -vecka 8](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e#p18094)
 
 ## Föresläsningsplan och schema
 
