@@ -14,7 +14,7 @@ Mattias Ågren <p>
 
 ## Föresläsningsplan och schema
 
-[schemat](slav.su.se/z/RIOIV20) <p>
+[schemat](https://cloud.timeedit.net/su/web/stud1/ri169035X70Z02Q6Z96g4YQ0yZ006Y45Q0fgQY6Q5579p690ZoQ7mQK0X7Q5500W6105q0qWrZZbQ65Z24d0%EF%BF%BDclYYqZl0lc6a0uuuQo3o2jrWX7Xwuu76d64WcZX5uWbBWua%EF%BF%BDhQ175p4W5n1nmupfmcKjl7QW85dlu36ZnX0ZbW3jcQ%EF%BF%BDb53xWXW65Q4aWc5Zy7aKL6na48YW65L33tV6W95oX6VuW3407XY57XWYWW353j5W56W45xV2W9X98rov6Wo1xWYYoa41o256VjI7x91wVW51WYVWWwWc6YW00VoYV33bWKX5u3c4n8XW1w7WpX5d6X2mor4j8%EF%BF%BDluB7uWWa5ho58u76upZxo45y66g0YQx515u84Z07Z3Q65Qy432Y61X0l8ZQ.html#contentlinks) <p>
 Förkryssat -> Jag har varit på lektionen
 
 - [X] 6/2 Introduktion: Geografi, Kievriket [Lektion-1](https://stockholmuniversity.box.com/s/abps99r7wt9udije5s5k0uqeqb8mywiw) 
