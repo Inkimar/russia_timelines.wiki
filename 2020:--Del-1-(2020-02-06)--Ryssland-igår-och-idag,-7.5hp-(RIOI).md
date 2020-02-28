@@ -34,7 +34,8 @@ Förkryssat -> Jag har varit på lektionen
 
 **Ljudupptagning**
 
-- 27/2 [Del-1 Ljud](https://archive.org/details/20200227180046) , [Del-2 Ljud](https://archive.org/details/20200227185837)
+- 20/2 Elisabeth: [Del 1](https://archive.org/details/20200220180017), [Del-2](https://archive.org/details/20200220185754) 
+- 27/2 Mattias: [Del-1 Ljud](https://archive.org/details/20200227180046) , [Del-2 Ljud](https://archive.org/details/20200227185837)
 
 ## Litteraturlista
 Förkryssat -> Jag har köpt boken <p>
