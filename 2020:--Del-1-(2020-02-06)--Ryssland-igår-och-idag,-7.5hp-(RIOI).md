@@ -20,7 +20,7 @@ Förkryssat -> Jag har varit på lektionen
 - [X] 6/2 Introduktion: Geografi, Kievriket [Lektion-1](https://stockholmuniversity.box.com/s/abps99r7wt9udije5s5k0uqeqb8mywiw) 
 - [X] 13/2 Från mongolerna till Stora Oredan (lärare = Elisabeth Löfstrand) 
 - [X] 20/2 Envälde och europeisering (lärare = Elisabeth Löfstrand) 
-- [X] 27/2 Ryska språket (lärare = Mattias Ågren) 
+- [X] 27/2 Ryska språket (lärare = Mattias Ågren)  [Lektion-4](https://stockholmuniversity.app.box.com/s/rz5s3x4u51n7ljq9huzs0q78tdhvkkw4) 
 - [ ] 5/3 Ryssland och arvet från Bysans
 - [ ] 12/3 Reform, reaktion, realism
 - [ ] 19/3 Från Silveråldern till Sovjet
@@ -34,10 +34,11 @@ Förkryssat -> Jag har varit på lektionen
 
 **Ljudupptagning**
 
-- 20/2 Elisabeth: [Del 1](https://archive.org/details/20200220180017), [Del-2](https://archive.org/details/20200220185754) 
+- 20/2 Elisabeth: [Del-1 Ljud ](https://archive.org/details/20200220180017), [Del-2 Ljud ](https://archive.org/details/20200220185754) 
 - 27/2 Mattias: [Del-1 Ljud](https://archive.org/details/20200227180046) , [Del-2 Ljud](https://archive.org/details/20200227185837)
 
 **Läs inför lektion**
+
 - 27/2 ( Gyllin & Svanberg, **i första hand **kapitlen 5, 6 och 9, men även kapitlen 1, 3 och 4.)
 
 ## Litteraturlista
