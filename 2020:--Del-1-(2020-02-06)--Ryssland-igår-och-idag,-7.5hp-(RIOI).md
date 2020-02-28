@@ -32,7 +32,7 @@ Förkryssat -> Jag har varit på lektionen
 * 16/4 Postsovjetisk kultur
 * 23/4 Ryssland och omvärlden
 
-- 27/2 (Del-1 Ljud)[https://archive.org/details/20200227180046] , (Del-2 Ljud)[https://archive.org/details/20200227185837]
+- 27/2 [Del-1 Ljud](https://archive.org/details/20200227180046) , [Del-2 Ljud](https://archive.org/details/20200227185837)
 
 ## Litteraturlista
 Förkryssat -> Jag har köpt boken <p>
