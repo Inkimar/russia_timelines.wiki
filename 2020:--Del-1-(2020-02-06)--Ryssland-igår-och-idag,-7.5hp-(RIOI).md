@@ -37,6 +37,9 @@ Förkryssat -> Jag har varit på lektionen
 - 20/2 Elisabeth: [Del 1](https://archive.org/details/20200220180017), [Del-2](https://archive.org/details/20200220185754) 
 - 27/2 Mattias: [Del-1 Ljud](https://archive.org/details/20200227180046) , [Del-2 Ljud](https://archive.org/details/20200227185837)
 
+**Läs inför lektion**
+- 27/2 ( Gyllin & Svanberg, **i första hand **kapitlen 5, 6 och 9, men även kapitlen 1, 3 och 4.)
+
 ## Litteraturlista
 Förkryssat -> Jag har köpt boken <p>
 
