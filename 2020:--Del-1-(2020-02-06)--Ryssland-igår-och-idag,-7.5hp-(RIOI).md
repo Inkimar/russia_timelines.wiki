@@ -8,9 +8,11 @@ Mattias Ågren <p>
 * Slaviska avdelningens forum : [kursdagböker](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e) 
 
 *** 
-* [kursdagbok 6 Februari -vecka 6](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e#p18053)
-* [kursdagbok 13  Februari -vecka 7](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e#p18072)
-* [kursdagbok 20  Februari -vecka 8](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e#p18094)
+
+* [Kursdagbok 6 Februari -vecka 6](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e#p18053)
+* [Kursdagbok 13  Februari -vecka 7](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e#p18072)
+* [Kursdagbok 20  Februari -vecka 8](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e#p18094)
+* [Kursdagbok 27 Februari -vecka 9](http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538&sid=a267f9d217edb0a8493830636ef3454e#p18124)
 
 ## Föresläsningsplan och schema
 
