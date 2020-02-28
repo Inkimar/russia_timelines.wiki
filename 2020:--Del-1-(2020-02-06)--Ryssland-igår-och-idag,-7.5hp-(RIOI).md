@@ -96,5 +96,5 @@ Se här Flaggan (vit-blå-röd) och Statsvapnet : https://sv.wikipedia.org/wiki/
 1. [Ingegerd, Olof Skötkonungs dotter](https://archive.org/details/ingegerdsv_201912/mode/2up) 
 
 ### Lärare
-1. [Bodin Ordkriget från Språktidningen](https://archive.org/details/ordkrigetbodin) 
+1. [Bodin 'Ordkriget' från Språktidningen](https://archive.org/details/ordkrigetbodin) 
 2. [Bodin 'Regimen vill stoppa ryskans glamour' från Språktidningen](https://archive.org/details/regimen_vill_stoppa_ryskans_glamour-BODIN/mode/2up)
