@@ -5,7 +5,7 @@
 
 [Wiki -> Vladimir Vysotskiji](https://en.wikipedia.org/wiki/Vladimir_Vysotsky)
 
-# Perstrojka : Våren 1984 till Augusti 1991
+# Perestrojka : Våren 1984 till Augusti 1991
 1. 11 Mars 1985 ; Michail Gorbatjov utses till Generalsekreterare
 2. 1987-1988 ; 'Socialism med mänskligt ansiket' , 'Det gemensamma Europeiska Huset'
 3. Boris Jeltsin sparkas som partichef i Moskva (sparkas av Gorbatjov, på ett förnedrande sätt)
