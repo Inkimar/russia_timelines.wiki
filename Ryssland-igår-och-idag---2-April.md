@@ -1,5 +1,24 @@
 # 2 April
 
+# Vladimir Vysotskiji - 1938-1980
+- begravningen , över en miljon ut på Moskvas gator
+
+# Perstrojka : Våren 1984 till Augusti 1991
+1. 11 Mars 1985 ; Michail Gorbatjov utses till Generalsekreterare
+2. 1987-1988 ; 'Socialism med mänskligt ansiket' , 'Det gemensamma Europeiska Huset'
+3. Boris Jeltsin sparkas som partichef i Moskva (sparkas av Gorbatjov, på ett förnedrande sätt)
+
+# samizdat och tamizdat (kolla stavningen)
+
+1. https://sv.wikipedia.org/wiki/Samizdat 
+
+```
+Samizdat (ryska самиздат, polska bibuła eller drugi obieg) betecknar underjordisk litteraturspridning i Sovjetunionen och i östblocket under kommunistiskt styre. Begreppet samizdat används även i sammanhang utanför östblocket om underjordisk litteratur; ordsammansättningen på ryska antyder ungefär "eget förlag" men används vanligtvis om sådant som officiellt anses olämpligt.
+
+Inte alla samizdat-publikationer i Sovjetunionen var antikommunistiska. Den så kallad trotskistiska litteraturen var också olaglig men spreds som samizdat. 
+```
+
+# -
 * 1988 - Estland förklarar suveränitet inom Sovjetunionen
 * 1989-90 - > Georgien och Azerbajdzjan följer
 * 1990 - Litauen och Lettland förklarar sig självständiga
