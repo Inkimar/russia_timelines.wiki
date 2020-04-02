@@ -31,6 +31,16 @@ tamizdat
         Etymologi: lån från ryska тамиздат, av там, där, och издательство, förlag, i analogi med samizdat
 
 ```
+
+# Det sena 80-talet.
+1. censuren av litteraturen upphör
+2. en flodvåg av tidigare förbjudna verk publiceras, både Ryska och Utländska
+
+# Januari 1989, Afghanistan
+1. de sista trupperna lämnar Afghanistan.
+2. valen till folkdeputerade 1989, fler kandidater till varje plast
+3. Jeltsin väljs in ..
+
 # -
 * 1988 - Estland förklarar suveränitet inom Sovjetunionen
 * 1989-90 - > Georgien och Azerbajdzjan följer
