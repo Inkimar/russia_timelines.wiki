@@ -90,5 +90,91 @@ Stark presidentmakt.
 1. Chockterapi lanseras ( ROssijskaja Gazeta , 28 Februari 1992) 
 2. Privatiseringar - bort med prisregleringar - inga statliga subvenioner
 
-I tumulet så uppkommer Oligarkerna.
+I tumulet så uppkommer Oligarkerna. ( hur många dör ?)
 - vilka var de ?
+- hur kunde de bli så rika och så snabbt ?
+- en företagsledare kunde manövrera och ta över hela företaget ... 
+
+Amerikanske ekonomor inblandade 
+
+- Fruktansvärd lidande -> MÅ
+
+- 90 talet, demografisk problem - befolkningen sjönk
+- I stort sett fri press och fri TV 
+- 25 April 1993 - folkomröstningen
+
+187, beskjutningen av 'Vita huset
+
+# Det första kriget i Tjetjenien : 1994-1996
+Republikerna kallas också för stater, de har rätt att förklara sig självständiga, det tog Tjetjenien fast på.
+
+1. Dzjochar Dudajev väljs till President ( han var flygvapenofficer)
+2. Förklarade självständighet 
+3. kriget avslutas i samband med att Dudajev dödas i en flygattack, I Tallinn ( eller Tartu eller Riga = finns en gata uppkallad efter honom ( han var flygofficer i =) 
+
+
+https://en.wikipedia.org/wiki/Dzhokhar_Dudayev
+
+
+# 1995 - 1999
+- Presidentens hälsa, svagare styre, ett flertal premiärministrar
+- eskalerande ekonmisk brottslighet
+- den finansiella krisen i augusti 1998. Rubeln förlorar 'allt värde'
+
+# 1999 September
+- attentat mot bostadshus i Moskva, Volgodonsk och Bujnaksk
+- Detta blir startskottet för de andra i kriget i tjejtenien
+
+# Det andra Tjetjenien kriget :  1999-2009
+1. man anklagar Tjet, men inga bevis
+2. varierande grad under 10 år.
+
+# 1999 : Bokslut över ett kaotiska decennium
+1. den 31 december 1999 avgår Boris Jeltsin - berättar detta i ett Nyårstal (sänding i tv=
+2. Han överlämnar makten till premiärminister Vladimir Putin
+3. I TV-sändingen ber Jeltsin det ryska folket om ursäkt för att så många förhoppningar inte har infriats
+
+https://sv.wikipedia.org/wiki/Boris_Jeltsin
+
+# Vladimir Putins 2000-tal - nya problem
+1. Växande Ekonomi (Höga oljepriser)
+2. Politisk stabilitet ( kan vara en bra sak)
+
+3. Försök till omdefinierad identitet  ( som förenar a och b)
+- (1) den Tsaristiska historian, (b) den sovjetiska Historien
+
+4. Territoriets betydelse
+
+5. kritik mot Putin, Oljepriset -> har inte omsatts i strukturella förändringar ...
+- idag , olje och gasberoende - byråkratin har vuxit .... korruptionen har mångdubblats , stort problem för det ryska samhället 
+
+svag politisk opposition 
+
+Väpnade Konflikter : Tjetjenien, Georgien och Ukraina.
+
+- Krim annekterat, de flesta anser att det tillhör Ukraina ...
+
+- Transnistrien 
+https://sv.wikipedia.org/wiki/Transnistrien
+
+Georgien/Abkhazien? 
+https://sv.wikipedia.org/wiki/Abchazien
+
+Från 1928, Jordbruket kollektiviserats - det fanns en speciell kultur i Abkhazien , inget kollektiv jordbruk ? 
+
+
+# Diskurser eller Ideologi 
+
+1. Idag har mängder av diskurser ersatt 1900-talet stora idelogiska projekt ...
+2. MÅ ' vi har en globaliserad ekonomi', 'individualiseringen', 'marknadens logiken'
+3. ' och i Ryssland' , 'identitetspolitik' -> 'element ur den ryska historien' ->  'tanken på Imperiet (geopolitik) dyker upp med jämna mellanrum -> ortodoxin, även den politiska verkligheten ... patriarken välsignar presidenten, symbolvärdet ...
+4. Olympiska Spelen i Sotji 2014, omslagsbild till Mattias avhandling 
+
+# Min fråga 
+1. Bolotnajatorget 
+
+# avhandling
+
+https://web.archive.org/web/20200402174628/http://su.diva-portal.org/smash/record.jsf?pid=diva2%3A755072&dswid=2896
+
+
