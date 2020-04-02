@@ -18,6 +18,19 @@ Samizdat (ryska самиздат, polska bibuła eller drugi obieg) betecknar un
 Inte alla samizdat-publikationer i Sovjetunionen var antikommunistiska. Den så kallad trotskistiska litteraturen var också olaglig men spreds som samizdat. 
 ```
 
+2. https://sv.wiktionary.org/wiki/tamizdat
+
+```
+Substantiv
+
+tamizdat
+
+    utgivning av litteratur utomlands för att kringgå censur, exilutgivning
+
+        Tolstojs radikalism gjorde honom till en, för att använda ett begrepp från sovjettidens förtryck av det skrivna ordet, tamizdat-författare, en författare som publicerade utanför Ryssland, bortom den ryska censurens domäner.
+        Etymologi: lån från ryska тамиздат, av там, där, och издательство, förlag, i analogi med samizdat
+
+```
 # -
 * 1988 - Estland förklarar suveränitet inom Sovjetunionen
 * 1989-90 - > Georgien och Azerbajdzjan följer
