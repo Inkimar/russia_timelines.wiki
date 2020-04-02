@@ -3,7 +3,7 @@
 # Vladimir Vysotskiji - 1938-1980
 - begravningen , över en miljon ut på Moskvas gator
 
-[Vladimir](https://en.wikipedia.org/wiki/Vladimir_Vysotsky)
+[Wiki -> Vladimir Vysotskiji](https://en.wikipedia.org/wiki/Vladimir_Vysotsky)
 
 # Perstrojka : Våren 1984 till Augusti 1991
 1. 11 Mars 1985 ; Michail Gorbatjov utses till Generalsekreterare
