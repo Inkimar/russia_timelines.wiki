@@ -175,6 +175,5 @@ Från 1928, Jordbruket kollektiviserats - det fanns en speciell kultur i Abkhazi
 
 # avhandling
 
-https://web.archive.org/web/20200402174628/http://su.diva-portal.org/smash/record.jsf?pid=diva2%3A755072&dswid=2896
-
-
+1. https://web.archive.org/web/20200402174628/http://su.diva-portal.org/smash/record.jsf?pid=diva2%3A755072&dswid=2896
+2. https://archive.org/details/phantomsofafuturepast 
