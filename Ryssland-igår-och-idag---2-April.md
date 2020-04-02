@@ -13,3 +13,12 @@ Maktmonopol, 'all offentlig makt utgår från det kommunistiska partiet'
 <p>
 februari/Mars - folkomröstning om unionens bevarande 
 - Boris Jeltsin lägger till frågan om Rysk President 
+
+Jan 1991 - Människor dödas i Vilnius och Riga
+
+12 Juni 1991 - Jeltsin vinner presidentvalet i Ryssland ...
+
+1991 , 19-21 Augusti - kuppen mot Gorbatjov, husarrest
+
+1991 , 8 december - bildas oberoende staters samvälde (Belavezjaavtalet) av presidenterna för Vitryska, Ukrainska och Ryska sovjetrepublikerna - vad är gemensamt ? ( majoritet av slavisk befolkning, ortodoxa kyrkan , det finns en faktor -> vitryska och ukrainska ... hade representation i FN 
+<p> dessa 3 länder var initiativtagare ...
