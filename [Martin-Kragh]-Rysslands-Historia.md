@@ -69,7 +69,7 @@ Intäkter från Olja och Gas -> Viktigt sen 1970-talet ( sida 186) <p>
 2. Ekonomin hade stagnerat och backat under Gorbatjov - en erfarenhet som är viktig att förstå den senare politiska utvecklingen under såväl Jeltsin som Putin.(sida 190)
 
 ### Jeltsin och Ekonomin (sida 190- )
-1. Jegor Gajdar - västerländsk influerad ekonom - ekonomiminister (1991-1992) & finansminister (1992)
+1. [Jegor Gajdar](https://en.wikipedia.org/wiki/Yegor_Gaidar)  - västerländsk influerad ekonom - ekonomiminister (1991-1992) & finansminister (1992)
 2. Anatolij Tjubajs (ansvar för privatiseringen av statlig industri)
 - utländska rådgivare : Andrei Shleifer och Robert Vishny
 
