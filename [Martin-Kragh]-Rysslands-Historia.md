@@ -18,7 +18,7 @@ Sida 6 67-100 = 33 sidor
 # 2 April
 
 ## Kap 6. 'Ryssland återuppstår'
-[X] LÄST Kapitel 6
+-[X] LÄST Kapitel 6
 
 Sida 183-218
 
