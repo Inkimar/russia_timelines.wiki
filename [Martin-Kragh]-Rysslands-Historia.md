@@ -7,7 +7,7 @@ Kragh, Martin, Rysslands historia. Från Alexander II till Vladimir Putin, 2014
 
 # 20 Mars, kapitel 1-2 (överlappar delvis Hosking)
 
-[] LÄST
+[] LÄST Kapitel 1 och 2
 
 ## Kap 1. 'Rysslands industriella revolution'
 Sida 17-65 = 48 sidor
@@ -18,6 +18,8 @@ Sida 6 67-100 = 33 sidor
 # 2 April
 
 ## Kap 6. 'Ryssland återuppstår'
+[X] LÄST Kapitel 6
+
 Sida 183-218
 
 Kapitlet börjar med :  **'I början av 80-talet framstod det som om Sovjetunionen skulle existera för alltid'** <p>
