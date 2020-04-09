@@ -73,6 +73,19 @@ Intäkter från Olja och Gas -> Viktigt sen 1970-talet ( sida 186) <p>
 2. Anatolij Tjubajs (ansvar för privatiseringen av statlig industri)
 - utländska rådgivare : Andrei Shleifer och Robert Vishny
 
+**Chockterapin : **
+1. stabilisering av statsbudgeten.
+2. omställning av industrisubventioner
+3. investeringar i utbildning och infrastruktur
+4. skattereformer
+5. liberalisering av finanssektorn
+6. investeringsklimatet och utrikeshandeln
+7. avreglering och privatisering samt ett stärkt skydd för privat äganderätt
+
+**Terapin för Ryssland (s. 193) , 3 centrala komponenter**
+1. **Liberalisering** (marknadspriser, avskaffandet av prisregleringar och subventioner.
+2. **Monetär stabilitet** (Låg inflation och stabil växelkurs)
+3. **privatisering** (Utförsäljning av statlig egendom)
 
 
 ### Afghansk-sovjetiska kriget pågick mellan 1979 och 1989
