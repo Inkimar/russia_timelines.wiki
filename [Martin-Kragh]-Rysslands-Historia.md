@@ -28,7 +28,7 @@ Kapitlet börjar med :  **'I början av 80-talet framstod det som om Sovjetunion
 2. Tjernobyl
 3. Sprickorna i Berlinmuren
 4. till sist 'Hissandet av den gamla tsarryska flaggan ovanför Kreml'
-5. **1991:** Boris Jeltsin utses till President
+5. **1991:** Boris Jeltsin utses till President (Ryska republikens första demokratiskt valda president)
 6. **1991:** 26 december : Sovjetunionen upplöstes i Femton separata republiker - i vad som med få undantag var en fredlig process
 7. **1991:** 25 december avgår Gorbatjov, dagen efter upphör upplöses Sovjetunionen som politisk struktur (s.188)
 
@@ -61,8 +61,18 @@ Intäkter från Olja och Gas -> Viktigt sen 1970-talet ( sida 186) <p>
 7. Moldavien
 8. Armenien
 
+## Ryssland efter 1991.
+
+1. Första året som nybliven nation krympte ekonomin med nästan 14.5% (sida 190)
+2. Ekonomin hade stagnerat och backat under Gorbatjov - en erfarenhet som är viktig att förstå den senare politiska utvecklingen under såväl Jeltsin som Putin.(sida 190)
+
+### Jeltsin och Ekonomin (sida 190- )
+1. Jegor Gajdar - västerländsk influerad ekonom - ekonomiminister (1991-1992) & finansminister (1992)
+2. Anatolij Tjubajs (ansvar för privatiseringen av statlig industri)
+- utländska rådgivare : Andrei Shleifer och Robert Vishny
 
 
-## Afghansk-sovjetiska kriget pågick mellan 1979 och 1989
+
+### Afghansk-sovjetiska kriget pågick mellan 1979 och 1989
 
 
