@@ -22,8 +22,8 @@ Sida 183-218
 
 Kapitlet börjar med :  **'I början av 80-talet framstod det som om Sovjetunionen skulle existera för alltid'** <p>
 
-1. Michail Gorbatjov tillträdde som kommunistpartiets generalsekreterare den 11 Mars 1985
+1. 1985: Michail Gorbatjov tillträdde som **kommunistpartiets generalsekreterare** den 11 Mars 1985
 2. Tjernobyl
 3. Sprickorna i Berlinmuren
 4. till sist 'Hissandet av den gamla tsarryska flaggan ovanför Kreml'
-5. Sovjetunionen upplöstes den 26 December 1991 i fetmon separata republiker - i vad som med få undantag var en fredlig procee
+5. 1991: Sovjetunionen upplöstes den 26 December 1991 i fetmon separata republiker - i vad som med få undantag var en fredlig process
