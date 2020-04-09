@@ -31,7 +31,7 @@ Kapitlet börjar med :  **'I början av 80-talet framstod det som om Sovjetunion
 5. **1991:** [Boris Jeltsin](https://sv.wikipedia.org/wiki/Boris_Jeltsin) utses till President (Ryska republikens första demokratiskt valda president)
 6. **1991:** 26 december : Sovjetunionen upplöstes i Femton separata republiker - i vad som med få undantag var en fredlig process
 7. **1991:** 25 december avgår Gorbatjov, dagen efter upphör upplöses Sovjetunionen som politisk struktur (s.188)
-8. **1994-1996:** Första [Tjetjenien-kriget](https://sv.wikipedia.org/wiki/F%C3%B6rsta_Tjetjenienkriget)
+8. **1994-1996:** Första [Tjetjenien-kriget](https://sv.wikipedia.org/wiki/F%C3%B6rsta_Tjetjenienkriget) - Jeltsin ger order (s. 192)
 9. **1999-2000:** Andra [Tjetjenien-kriget](https://sv.wikipedia.org/wiki/Andra_Tjetjenienkriget)
 
 ## Gorbatjov
