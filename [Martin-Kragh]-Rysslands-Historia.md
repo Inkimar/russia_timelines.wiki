@@ -70,7 +70,7 @@ Intäkter från Olja och Gas -> Viktigt sen 1970-talet ( sida 186) <p>
 
 ### Jeltsin och Ekonomin (sida 190- )
 1. [Jegor Gajdar](https://en.wikipedia.org/wiki/Yegor_Gaidar)  - västerländsk influerad ekonom - ekonomiminister (1991-1992) & finansminister (1992)
-2. Anatolij Tjubajs (ansvar för privatiseringen av statlig industri)
+2. [Anatolij Tjubajs](https://en.wikipedia.org/wiki/Anatoly_Chubais) - ansvar för privatiseringen av statlig industri
 - utländska rådgivare : Andrei Shleifer och Robert Vishny
 
 **Chockterapin:**
