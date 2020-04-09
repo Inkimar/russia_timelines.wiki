@@ -33,14 +33,21 @@ Kapitlet börjar med :  **'I början av 80-talet framstod det som om Sovjetunion
 1. Glasnos : öppenhet
 2. Perestrojka : Omdaning 
 
-1988, april , avskaffas det statliga utrikeshandelsmononpolet - enskilda företag kan ägna sig åt export&import
- 
-
+1988, april , avskaffas det statliga utrikeshandelsmononpolet - enskilda företag kan ägna sig åt export&import <p>
 s 185: 'Matsubventionerna utgjorde 1989 en tredjedel av statsbudgetens utgifter. <p>
 
 1985-1991 - Statsbudgetens underskott ökar från 1,7% av BNP till omkring 30% <p>
 
 Intäkter från Olja och Gas -> Viktigt sen 1970-talet ( sida 186) <p>
+
+# Självständighet
+
+1. Mars 1990 Röstar Litauens parlament for självständighet 
+2. 1991 Estland
+3. 1991 Lettland 
+
+
+
 
 ## Afghansk-sovjetiska kriget pågick mellan 1979 och 1989
 
