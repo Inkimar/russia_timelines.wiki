@@ -25,7 +25,7 @@ Sida 183-218
 Kapitlet börjar med :  **'I början av 80-talet framstod det som om Sovjetunionen skulle existera för alltid'** <p>
 
 1. **1985:** Michail Gorbatjov tillträdde som **kommunistpartiets generalsekreterare** den 11 Mars 1985
-2. Tjernobyl
+2. **1986:** Tjernobyl (26 april 1986)
 3. Sprickorna i Berlinmuren
 4. till sist 'Hissandet av den gamla tsarryska flaggan ovanför Kreml'
 5. **1991:** Boris Jeltsin utses till President (Ryska republikens första demokratiskt valda president)
