@@ -35,8 +35,8 @@ s 185: 'Matsubventionerna utgjorde 1989 en tredjedel av statsbudgetens utgifter.
 ## 1985-1991
 Statsbudgetens underskott ökar från 1,7% av BNP till omkring 30%
 
-# # Afghansk-sovjetiska kriget pågick mellan 1979 och 1989
+## Afghansk-sovjetiska kriget pågick mellan 1979 och 1989
 
-# Intäkter från Olja och Gas
+## Intäkter från Olja och Gas
 
 Viktigt sen 1970-talet ( sida 186)
