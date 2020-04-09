@@ -27,3 +27,16 @@ Kapitlet börjar med :  **'I början av 80-talet framstod det som om Sovjetunion
 3. Sprickorna i Berlinmuren
 4. till sist 'Hissandet av den gamla tsarryska flaggan ovanför Kreml'
 5. **1991:** Sovjetunionen upplöstes den 26 December 1991 i fetmon separata republiker - i vad som med få undantag var en fredlig process
+
+##
+
+s 185: 'Matsubventionerna utgjorde 1989 en tredjedel av statsbudgetens utgifter. <p>
+
+## 1985-1991
+Statsbudgetens underskott ökar från 1,7% av BNP till omkring 30%
+
+# # Afghansk-sovjetiska kriget pågick mellan 1979 och 1989
+
+# Intäkter från Olja och Gas
+
+Viktigt sen 1970-talet ( sida 186)
