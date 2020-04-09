@@ -12,10 +12,18 @@ Kragh, Martin, Rysslands historia. Från Alexander II till Vladimir Putin, 2014
 ## Kap 1. 'Rysslands industriella revolution'
 Sida 17-65 = 48 sidor
 
-## Kap 2'Från världskrig till sovjetmakt'
+## Kap 2. 'Från världskrig till sovjetmakt'
 Sida 6 67-100 = 33 sidor
 
 # 2 April
 
-## Kapitel 6 'Ryssland återuppstår'
+## Kap 6. 'Ryssland återuppstår'
 Sida 183-218
+
+Kapitlet börjar med :  **'I början av 80-talet framstod det som om Sovjetunionen skulle existera för alltid'** <p>
+
+1. Michail Gorbatjov tillträdde som kommunistpartiets generalsekreterare den 11 Mars 1985
+2. Tjernobyl
+3. Sprickorna i Berlinmuren
+4. till sist 'Hissandet av den gamla tsarryska flaggan ovanför Kreml'
+5. Sovjetunionen avskaffas 1991.
