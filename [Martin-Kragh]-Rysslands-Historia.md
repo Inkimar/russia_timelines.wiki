@@ -73,7 +73,7 @@ Intäkter från Olja och Gas -> Viktigt sen 1970-talet ( sida 186) <p>
 2. Anatolij Tjubajs (ansvar för privatiseringen av statlig industri)
 - utländska rådgivare : Andrei Shleifer och Robert Vishny
 
-**Chockterapin : **
+**Chockterapin:**
 1. stabilisering av statsbudgeten.
 2. omställning av industrisubventioner
 3. investeringar i utbildning och infrastruktur
