@@ -26,26 +26,38 @@ Kapitlet börjar med :  **'I början av 80-talet framstod det som om Sovjetunion
 2. Tjernobyl
 3. Sprickorna i Berlinmuren
 4. till sist 'Hissandet av den gamla tsarryska flaggan ovanför Kreml'
-5. **1991:** Sovjetunionen upplöstes den 26 December 1991 i fetmon separata republiker - i vad som med få undantag var en fredlig process
+5. **1991:** Boris Jeltsin utses till President
+6. **1991:** 26 december : Sovjetunionen upplöstes i Femton separata republiker - i vad som med få undantag var en fredlig process
+7. **1991:** 25 december avgår Gorbatjov, dagen efter upphör upplöses Sovjetunionen som politisk struktur (s.188)
 
 ## Gorbatjov
 
-1. Glasnos : öppenhet
+1. Glasnost : öppenhet
 2. Perestrojka : Omdaning 
 
-1988, april , avskaffas det statliga utrikeshandelsmononpolet - enskilda företag kan ägna sig åt export&import <p>
+1988, april , avskaffas det statliga utrikes handels mononpolet - enskilda företag kan ägna sig åt export&import <p>
 s 185: 'Matsubventionerna utgjorde 1989 en tredjedel av statsbudgetens utgifter. <p>
 
 1985-1991 - Statsbudgetens underskott ökar från 1,7% av BNP till omkring 30% <p>
 
 Intäkter från Olja och Gas -> Viktigt sen 1970-talet ( sida 186) <p>
 
-# Självständighet
+## Boris Jeltsin, tillträder i Juni 1990
+
+1. 1991 (juni)-utnämndes Boris Jeltsin till den Ryska republikens första demokratiskt valda president (s.188).
+2. 1991 (Augusti) försök till statskupp av personer från kommunistpartiet och säkerhetsorganen ( en av kuppmakarna Gennadij Janajev)
+3. 1991 (8 December) undertecknar Boris J med ledarna från Vitryssland och Ukraina att upplösa Sovjet
+
+## Självständighet
 
 1. Mars 1990 Röstar Litauens parlament for självständighet 
 2. 1991 Estland
 3. 1991 Lettland 
-
+4. Ryssland
+5. Ukraina
+6. Vitryssland
+7. Moldavien
+8. Armenien
 
 
 
