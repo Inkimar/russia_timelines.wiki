@@ -26,7 +26,7 @@ Kapitlet börjar med :  **'I början av 80-talet framstod det som om Sovjetunion
 
 1. **1985:** [Michail Gorbatjov](https://sv.wikipedia.org/wiki/Michail_Gorbatjov) tillträdde som **kommunistpartiets generalsekreterare** den 11 Mars 1985
 2. **1986:** [Tjernobylolyckan](https://sv.wikipedia.org/wiki/Tjernobylolyckan) (26 april 1986)
-3. **1989:** Sprickorna i Berlinmuren
+3. **1989:** Sprickorna i [Berlinmuren](https://sv.wikipedia.org/wiki/Berlinmuren)
 4. till sist 'Hissandet av den gamla tsarryska flaggan ovanför Kreml'
 5. **1991:** [Boris Jeltsin](https://sv.wikipedia.org/wiki/Boris_Jeltsin) utses till President (Ryska republikens första demokratiskt valda president)
 6. **1991:** 26 december : Sovjetunionen upplöstes i Femton separata republiker - i vad som med få undantag var en fredlig process
