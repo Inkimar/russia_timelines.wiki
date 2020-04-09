@@ -26,4 +26,4 @@ Kapitlet börjar med :  **'I början av 80-talet framstod det som om Sovjetunion
 2. Tjernobyl
 3. Sprickorna i Berlinmuren
 4. till sist 'Hissandet av den gamla tsarryska flaggan ovanför Kreml'
-5. Sovjetunionen avskaffas 1991.
+5. Sovjetunionen upplöstes den 26 December 1991 i fetmon separata republiker - i vad som med få undantag var en fredlig procee
