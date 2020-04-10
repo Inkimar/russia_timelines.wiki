@@ -123,14 +123,16 @@ Intäkter från Olja och Gas -> Viktigt sen 1970-talet ( sida 186) <p>
 1. "Monostäder"* , det vill säga orter som domineras av ett enda vertikalt integrerat företag (s.202)
 2. "Sovjetiska myndigheter gjorde framför allt investeringar i industri med hänsyn till säkerhet" (s.203)
 
+### Rysslands energiberoende
 
+1. **1973:** Första OPEC-krisen , en konsekvens av dn arabisk-israeliska konflikten 1973, ledde till kraftigt höjda världsmarknadspriser och **en andra andning för den sovjetiska ekonomi**
 
 ### Afghansk-sovjetiska kriget 
 pågick mellan 1979 och 1989
 
 ### Putin
 
-[Validimr Putin](https://sv.wikipedia.org/wiki/Vladimir_Putin)  <p>
+[Vladimir Putin](https://sv.wikipedia.org/wiki/Vladimir_Putin)  <p>
 
 1. **Den 31 december 1999** avgick Jeltsin oväntat
 2. -> enligt konstitutionen blev Putin tillförordnad president i Ryska federationen 
