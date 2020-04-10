@@ -87,7 +87,13 @@ Intäkter från Olja och Gas -> Viktigt sen 1970-talet ( sida 186) <p>
 2. **Monetär stabilitet** (Låg inflation och stabil växelkurs)
 3. **privatisering** (Utförsäljning av statlig egendom)
 
+**Privatisering av statlig egendom, 3 etapper** (s. 195)
+1. Första vågen :: under Gorbatjov - statlig egendom omvandlades till aktiebolag genom dekret
+2. Andra vågen  :: 1992, landets invånare fick 'vouchers' för att köpa aktier i privatiserade företag
+3. Tredje vågen :: 1994, konventionell privatisering där statlig egendom försåldes kontant
 
+1. 1992, Höjdpunkt för inflationen, 2500% - besparingar utplånades
+2. Högt inflationstryck under 90-talet
 ### Afghansk-sovjetiska kriget pågick mellan 1979 och 1989
 
 
