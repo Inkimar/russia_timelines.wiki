@@ -97,6 +97,17 @@ Intäkter från Olja och Gas -> Viktigt sen 1970-talet ( sida 186) <p>
 
 1. 1992, Höjdpunkt för inflationen, 2500% - besparingar utplånades
 2. Högt inflationstryck under 90-talet
-### Afghansk-sovjetiska kriget pågick mellan 1979 och 1989
 
+
+### Afghansk-sovjetiska kriget 
+pågick mellan 1979 och 1989
+
+### Putin
+
+[Validimr Putin](https://sv.wikipedia.org/wiki/Vladimir_Putin)  <p>
+
+1. **Den 31 december 1999** avgick Jeltsin oväntat
+2. -> enligt konstitutionen blev Putin tillförordnad president i Ryska federationen 
+
+Mellan 1999 och 2008 steg priset på olja från 17 dollar till 100 dollar per fat, vilket är en historisk oöverträffad nivå. Denna era av höga energipriser förknippas främst med Vladimir Putin , som den 31 December 1999 tillträder en sjuklig Jeltsin på presidentposten
 
