@@ -48,9 +48,9 @@ Intäkter från Olja och Gas -> Viktigt sen 1970-talet ( sida 186) <p>
 
 ## Boris Jeltsin, tillträder i Juni 1990
 
-1. 1991 (juni)-utnämndes Boris Jeltsin till den Ryska republikens första demokratiskt valda president (s.188).
-2. 1991 (Augusti) försök till statskupp av personer från kommunistpartiet och säkerhetsorganen ( en av kuppmakarna Gennadij Janajev)
-3. 1991 (8 December) undertecknar Boris J med ledarna från Vitryssland och Ukraina att upplösa Sovjet
+1. 1991 - Juni -Utnämndes Boris Jeltsin till den Ryska republikens första demokratiskt valda president (s.188).
+2. 1991 - Augusti- Försök till statskupp av personer från kommunistpartiet och säkerhetsorganen ( en av kuppmakarna Gennadij Janajev)
+3. 1991 -8 December - Undertecknar Jeltsin med ledarna från Vitryssland och Ukraina att upplösa Sovjet
 
 ## Självständighet
 
@@ -71,7 +71,7 @@ Intäkter från Olja och Gas -> Viktigt sen 1970-talet ( sida 186) <p>
 ### Jeltsin och Ekonomin (sida 190- )
 1. [Jegor Gajdar](https://en.wikipedia.org/wiki/Yegor_Gaidar)  - västerländsk influerad ekonom - ekonomiminister (1991-1992) & finansminister (1992)
 2. [Anatolij Tjubajs](https://en.wikipedia.org/wiki/Anatoly_Chubais) - ansvar för privatiseringen av statlig industri
-- utländska rådgivare : Andrei Shleifer och Robert Vishny
+- utländska rådgivare : [Andrei Shleifer](https://en.wikipedia.org/wiki/Andrei_Shleifer)  och [Robert Vishny](https://en.wikipedia.org/wiki/Robert_W._Vishny)
 
 **Chockterapin:**
 1. stabilisering av statsbudgeten.
