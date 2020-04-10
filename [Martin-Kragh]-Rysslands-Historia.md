@@ -207,6 +207,9 @@ Statsskuld som sjunker , parallellt introducerar finansminister [Aleksej Kudrin]
 
 **Epilog** (s.216) <p>
 " Ett återkommande tema i denna bok har varit vikten av fungerande institutioner, det vill säga ; (1) ett lands konstitution, (2) lagar och (3) regleringar, men också dess politiska kultur och beteendemönster " <p>
+" Ett antal riskfaktorer kan identifieras - som oljeberoende, korrupton och auktoritära tendenser - men det är ännu för tidigt att säga vilken faktor som framöver kan bli avgörande"
+
+[Krimkrisen](https://sv.wikipedia.org/wiki/Krimkrisen) - 23 Februari 2014
 
 
 # Referenser
