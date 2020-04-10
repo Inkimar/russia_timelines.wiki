@@ -175,3 +175,11 @@ Förnekande, senfärdighet och ringaktning av sina invånares liv och hälsa - u
 ### Personmässiga
 "De som tar fasta på slumpen (_se ovan_) brukar även fokusera på personmässiga förklaringar och söka reda ut vilka individer eller grupper som drev förändringarna och varifrån deras drivkrafter emanerade"* <p>
 * hänvisning till [David Rowley](https://muse.jhu.edu/article/234080/pdf) 
+
+
+### Kragh
+"Försök att reformera systemet hade gjorts redan på 1930-talet , och sedan återigen under Chrusjtjov och Brezjnev. Men även ineffektiva ekonomier kan fortsätta existera under årtionden - vilket inte minst exemplifieras av Nordkorea" <p>
+"En av Gorbatjovs första åtgärder som partiledare var att försöka reformera sovjetsystemet, men _han satt krafter i rörelse_ som inom några få år ledde till statskollaps" <p>
+"En _förklaring som tidigare var förhållandevis populär_, att kapprustningen med USA och NATO skulle ha dränerat den sovjetiska ekonomin på resurser, håller inte för närmare granskning. Ingen diktatur har någonsin kollapsat som en konsekvens av för mycket militär <referens till Khadaffi&Libyen och Assad&Syrien>. Säkerligen var  kriget mot Hitler ett betydligt större existentialistiskt  hot " <p> 
+
+"Gorbatjovs medvetna uppluckring av partidisciplinen och hans löfte till de sovjetiska satellitstaterna i Öst-europa om ökat självbestämmande, som satte klotet i rullning" <p>
