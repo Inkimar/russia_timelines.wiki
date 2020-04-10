@@ -160,6 +160,8 @@ Statsskuld som sjunker , parallellt introducerar finansminister [Aleksej Kudrin]
 1. **Siloviki** (de starka) -är i likhet med Putin so regel veteraner från den ryska säkerhetstjänsten (FSB och närliggande organisationer)
 2. **reformliberalerna** - utgörs av återstoden av Jeltsin-erans demokrater och förespråkare av fria marknader, mänskliga rättigheter och ett mer pluralistiskt politiskt system.
 
+"Det är talande att företrädare för Putins regering istället för rättsstat använt nyspråk om 'lagens diktatur' (_diktatura zakona_) och istället för demokrati lanserat principen om 'suverän demokrati' (en eufemism för mindre demokrati) " <p>
+
 ## Rysslands energiberoende (s.205)
 
 1. **1973:** :: Första OPEC-krisen , en konsekvens av dn arabisk-israeliska konflikten 1973, ledde till kraftigt höjda världsmarknadspriser och **en andra andning för den sovjetiska ekonomi**
@@ -202,6 +204,9 @@ Statsskuld som sjunker , parallellt introducerar finansminister [Aleksej Kudrin]
 "Gorbatjovs medvetna _uppluckring av partidisciplinen_ och hans löfte till de sovjetiska satellitstaterna i Öst-europa om ökat självbestämmande, som satte klotet i rullning" <p>
 
 "Sovjetunionen föll inte samman på grund av militär intervention eller revolutionär resning. Som bland andra [Stephen Kotkin](https://en.wikipedia.org/wiki/Stephen_Kotkin)* påpekat var sammanbrottet slutpunkten på en längre period av stagnation och kris i ett politiskt och ekonomiskt system som var oförmöget att anamma nödvändiga reformer" *Kotkin=Amerikansk Historiker
+
+**Epilog** (s.216) <p>
+" Ett återkommande tema i denna bok har varit vikten av fungerande institutioner, det vill säga ; (1) ett lands konstitution, (2) lagar och (3) regleringar, men också dess politiska kultur och beteendemönster " <p>
 
 
 # Referenser
