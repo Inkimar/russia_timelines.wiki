@@ -143,6 +143,8 @@ pågick mellan 1979 och 1989
 **Sovjetiskt arv** <p>
 Förnekande, senfärdighet och ringaktning av sina invånares liv och hälsa - upprepades i hög grad av Putinregeringen när atomubåten [K-141 Kursk](https://en.wikipedia.org/wiki/Russian_submarine_Kursk_(K-141)) förliste 2000 och 118 besättningsmän dog (s.204)
 
+#### Ryssland under Putin (s.210)
+
 ## Rysslands energiberoende (s.205)
 
 1. **1973:** :: Första OPEC-krisen , en konsekvens av dn arabisk-israeliska konflikten 1973, ledde till kraftigt höjda världsmarknadspriser och **en andra andning för den sovjetiska ekonomi**
