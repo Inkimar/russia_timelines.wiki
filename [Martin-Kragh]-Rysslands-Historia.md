@@ -103,10 +103,14 @@ Intäkter från Olja och Gas -> Viktigt sen 1970-talet ( sida 186) <p>
 2. Högt inflationstryck under 90-talet
 
 ### Oligarkerna
-"Platon och Aristoteles använde i sina klassiska skrifter termen **oligarki** för ett statsskick som domineras av en liten grupp individer" (sida 198) <p>.
+"Platon och Aristoteles använde i sina klassiska skrifter termen **oligarki** för ett statsskick som domineras av en liten grupp individer" (sida 198) 
 
 1. Första gruppen framträder under Gorbatjov
 2. Under Jeltsin som de ryska oligarkernas politiska inflytande var som störst
+
+" En annan grupp oligarker byggde sina förmögenheter under det så kallade lån för aktier-programmet" (s. 198) <p>
+
+[Anders Åslund](https://en.wikipedia.org/wiki/Anders_%C3%85slund) arbetade 1991-1994(Januari) tillsammans med Jeffrey Sach som rådgivare till Jeltsin.
 
 ### Afghansk-sovjetiska kriget 
 pågick mellan 1979 och 1989
