@@ -154,7 +154,11 @@ Förnekande, senfärdighet och ringaktning av sina invånares liv och hälsa - u
 Statsskuld som sjunker , parallellt introducerar finansminister [Aleksej Kudrin](https://sv.wikipedia.org/wiki/Aleksej_Kudrin) (finansminister 2000-2011)  en stabilitetsfond 
 
 **En Ny Maktdelning**
-1. Siloviki (de starka) är i likhet med Putin so regel veteraner från den ryska säkerhetstjänsten (FSB och närliggande organisationer)
+
+2 grupperingar har utkristalliserats: 
+
+1. **Siloviki** (de starka) -är i likhet med Putin so regel veteraner från den ryska säkerhetstjänsten (FSB och närliggande organisationer)
+2. **reformliberalerna** - utgörs av återstoden av Jeltsin-erans demokrater och förespråkare av fria marknader, mänskliga rättigheter och ett mer pluralistiskt politiskt system.
 
 ## Rysslands energiberoende (s.205)
 
