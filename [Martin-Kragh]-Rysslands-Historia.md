@@ -158,3 +158,20 @@ Förnekande, senfärdighet och ringaktning av sina invånares liv och hälsa - u
 **Olja och Naturgas**
 1. Olja : Ryssland stod 2011 för cirka 13% av den globala oljeproduktionen 
 2. Naturgas : Ryssland är världens största exportör av naturgas
+
+## Perspektiv på sovjetsystemets sammanbrott (s.208)
+
+"Förklaringarna till regimens kollaps varierar men kan delas in i 3 grupper" 
+1. Tidsmässiga
+2. Strukturella
+3. Personmässiga
+
+### Tidsmässiga
+"Enligt tidsmässiga förklaringar står orsakerna _att finna längre tillbaka i tiden_, även om det förblir oklart exakt hur långt tillbaka man bör gå"
+
+### Strukturella
+"Enligt strukturella förklaringar berodde sammanbrottet antingen på systemet (det var dömt att oundvikligen falla samman som en som en felkonstruerad hängbro), eller på slumpen (hängbron i fråga var stabil, men föll samman pga oförutsägbara händelser som ett meteroritregn). 
+
+### Personmässiga
+"De som tar fasta på slumpen (_se ovan_) brukar även fokusera på personmässiga förklaringar och söka reda ut vilka individer eller grupper som drev förändringarna och varifrån deras drivkrafter emanerade"* <p>
+* hänvisning till [David Rowley](https://muse.jhu.edu/article/234080/pdf) 
