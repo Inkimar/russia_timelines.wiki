@@ -71,7 +71,10 @@ Intäkter från Olja och Gas -> Viktigt sen 1970-talet ( sida 186) <p>
 ### Jeltsin och Ekonomin (sida 190- )
 1. [Jegor Gajdar](https://en.wikipedia.org/wiki/Yegor_Gaidar)  - västerländsk influerad ekonom - ekonomiminister (1991-1992) & finansminister (1992)
 2. [Anatolij Tjubajs](https://en.wikipedia.org/wiki/Anatoly_Chubais) - ansvar för privatiseringen av statlig industri
-- utländska rådgivare : [Andrei Shleifer](https://en.wikipedia.org/wiki/Andrei_Shleifer)  och [Robert Vishny](https://en.wikipedia.org/wiki/Robert_W._Vishny)
+
+- Tjubajs och Gajdar medgav att deras motiv framförallt var politiska - att utplåna möjligheten för sovjetsystemet att återuppstå (s.195) enligt Gajdar var reformerna "5% ekonomi och 95% politik"
+- utländska rådgivare : [Andrei Shleifer](https://en.wikipedia.org/wiki/Andrei_Shleifer) och [Robert Vishny](https://en.wikipedia.org/wiki/Robert_W._Vishny)
+- regeringens rådgivare : [Jeffrey Sachs](https://sv.wikipedia.org/wiki/Jeffrey_Sachs) - sida 195 ( "om inget genombrott sker i privatiseringen av stora företag inom en snar framtid, kan hela processen försenas under en överskådlig framtid")
 
 **Chockterapin:**
 1. stabilisering av statsbudgeten.
