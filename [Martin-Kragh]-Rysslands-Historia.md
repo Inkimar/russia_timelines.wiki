@@ -153,6 +153,9 @@ Förnekande, senfärdighet och ringaktning av sina invånares liv och hälsa - u
 
 Statsskuld som sjunker , parallellt introducerar finansminister [Aleksej Kudrin](https://sv.wikipedia.org/wiki/Aleksej_Kudrin) (finansminister 2000-2011)  en stabilitetsfond 
 
+**En Ny Maktdelning**
+1. Siloviki (de starka) är i likhet med Putin so regel veteraner från den ryska säkerhetstjänsten (FSB och närliggande organisationer)
+
 ## Rysslands energiberoende (s.205)
 
 1. **1973:** :: Första OPEC-krisen , en konsekvens av dn arabisk-israeliska konflikten 1973, ledde till kraftigt höjda världsmarknadspriser och **en andra andning för den sovjetiska ekonomi**
@@ -204,3 +207,11 @@ Statsskuld som sjunker , parallellt introducerar finansminister [Aleksej Kudrin]
 
 
 [Federal State Statistic Service](https://eng.gks.ru/) 
+
+# Förklaringar 
+
+FSB, ENG = Federal Security Service <p> 
+FSB, Svenska = Ryska federationens federala säkerhetstjänst <p>
+FSB, Ryska =  Федеральная служба безопасности Российской Федерации, Federalnaja sluzjba bezopasnosti Rossijskoj  Federatsii <p> 
+1. [FSB Svenska](https://sv.wikipedia.org/wiki/Ryska_federationens_federala_s%C3%A4kerhetstj%C3%A4nst) 
+2. [FSB Engelska](https://en.wikipedia.org/wiki/Federal_Security_Service)  
