@@ -103,14 +103,27 @@ Intäkter från Olja och Gas -> Viktigt sen 1970-talet ( sida 186) <p>
 2. Högt inflationstryck under 90-talet
 
 ### Oligarkerna
-"Platon och Aristoteles använde i sina klassiska skrifter termen **oligarki** för ett statsskick som domineras av en liten grupp individer" (sida 198) 
+"Platon och Aristoteles använde i sina klassiska skrifter termen **oligarki** för ett statsskick som domineras av en liten grupp individer" (s.198) 
 
 1. Första gruppen framträder under Gorbatjov
 2. Under Jeltsin som de ryska oligarkernas politiska inflytande var som störst
 
-" En annan grupp oligarker byggde sina förmögenheter under det så kallade lån för aktier-programmet" (s. 198) <p>
+" En annan grupp oligarker byggde sina förmögenheter under det så kallade lån för aktier-programmet" (s.198) <p>
 
-[Anders Åslund](https://en.wikipedia.org/wiki/Anders_%C3%85slund) arbetade 1991-1994(Januari) tillsammans med Jeffrey Sach som rådgivare till Jeltsin.
+[Anders Åslund](https://en.wikipedia.org/wiki/Anders_%C3%85slund) arbetade 1991-1994(Januari) tillsammans med Jeffrey Sach som rådgivare till Jeltsin. "Åslund lyfter oligarkernas betydelse som motvikt till en ineffektiv och korrupt rysk byråkrati. Andra bedömare har framför flera kritiska perspektiv, Oligarkerna privatiserade Rysslands mest lönsamma sektorer - energi och råvaror - och ägnade sig genom hela 90-talet åt skatteflykt och aggressiv lobbying mot parlament och regering" (s.199) <p>
+"De ryska oligarkernas uppkomst brukar förklaras som en konsekvens av Gajdars privatiseringar" (s.200) <p>
+
+### Nya marknader
+"År  2001 ersattes den progressiva inkomsskatten med en platt skatt om 13% och vinskatterna reducerades från 
+34% till 24%" (s.201) <p>
+
+### Sovjetisk arv
+"Det strukturella arvet efter denna politik (_Lenin,Stalin_) är en ekonomisk geografi där en betydande del av industrin är olönsam, ,ineffektiv och ur marknadshänsyn belägen på fel plast (i regel Ural och västra Sibirien)" (s.202) <p>
+
+1. "Monostäder"* , det vill säga orter som domineras av ett enda vertikalt integrerat företag (s.202)
+2. "Sovjetiska myndigheter gjorde framför allt investeringar i industri med hänsyn till säkerhet" (s.203)
+
+
 
 ### Afghansk-sovjetiska kriget 
 pågick mellan 1979 och 1989
@@ -122,5 +135,9 @@ pågick mellan 1979 och 1989
 1. **Den 31 december 1999** avgick Jeltsin oväntat
 2. -> enligt konstitutionen blev Putin tillförordnad president i Ryska federationen 
 
-Mellan 1999 och 2008 steg priset på olja från 17 dollar till 100 dollar per fat, vilket är en historisk oöverträffad nivå. Denna era av höga energipriser förknippas främst med Vladimir Putin , som den 31 December 1999 tillträder en sjuklig Jeltsin på presidentposten
+"Mellan 1999 och 2008 steg priset på olja från 17 dollar till 100 dollar per fat, vilket är en historisk oöverträffad nivå. Denna era av höga energipriser förknippas främst med Vladimir Putin , som den 31 December 1999 tillträder en sjuklig Jeltsin på presidentposten". <p>
+"Slutligen har den ryska ekonomin och statsbudgeten under Putin förblivit oljeberoende, vilket är ett arv i från 70-talet" (s.202) <p>
+
+**Sovjetiskt arv** <p>
+Förnekande, senfärdighet och ringaktning av sina invånares liv och hälsa - upprepades i hög grad av Putinregeringen när atomubåten [K-141 Kursk](https://en.wikipedia.org/wiki/Russian_submarine_Kursk_(K-141)) förliste 2000 och 118 besättningsmän dog (s.204)
 
