@@ -138,6 +138,8 @@ pågick mellan 1979 och 1989
 "Mellan 1999 och 2008 steg priset på olja från 17 dollar till 100 dollar per fat, vilket är en historisk oöverträffad nivå. Denna era av höga energipriser förknippas främst med Vladimir Putin , som den 31 December 1999 tillträder en sjuklig Jeltsin på presidentposten". <p>
 "Slutligen har den ryska ekonomin och statsbudgeten under Putin förblivit oljeberoende, vilket är ett arv i från 70-talet" (s.202) <p>
 
+"Den starka tillväxt- och inkomstökningen som skedde under Putins 2 första mandatperioder (2000-2008) drevs i allt väsentligt av det höga oljepriset" (s.209)  , "Statens utgifter - framförallt för offentlig sektor , pensioner och subventionsberoende industri - ökade från 14,6% av BNP år 2000 till 21% år 2012" <p>
+
 **Sovjetiskt arv** <p>
 Förnekande, senfärdighet och ringaktning av sina invånares liv och hälsa - upprepades i hög grad av Putinregeringen när atomubåten [K-141 Kursk](https://en.wikipedia.org/wiki/Russian_submarine_Kursk_(K-141)) förliste 2000 och 118 besättningsmän dog (s.204)
 
@@ -148,3 +150,10 @@ Förnekande, senfärdighet och ringaktning av sina invånares liv och hälsa - u
 
 **obs: 'Sovjetsystemets sammanbrott kan enbart förstås' **<p>
 "Gorbatjovregimens växande budgetunderskott, ökande statsskuld och minskade valutareserver var en direkt konsekvens av de lägre energiintäkterna. Sovjetsystemets sammanbrott kan enbart förstås med hänsyn till denna faktor"
+
+2 faser med höga intäkter (s.206)
+1. 1973-1986
+2. 2003-2008
+
+1. Olja : Ryssland stod 2011 för cirka 13% av den globala oljeproduktionen 
+2. Naturgas : Ryssland är världens största exportör av naturgas
