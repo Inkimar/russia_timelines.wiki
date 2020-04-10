@@ -76,6 +76,10 @@ Intäkter från Olja och Gas -> Viktigt sen 1970-talet ( sida 186) <p>
 - utländska rådgivare : [Andrei Shleifer](https://en.wikipedia.org/wiki/Andrei_Shleifer) och [Robert Vishny](https://en.wikipedia.org/wiki/Robert_W._Vishny)
 - regeringens rådgivare : [Jeffrey Sachs](https://sv.wikipedia.org/wiki/Jeffrey_Sachs) - sida 195 ( "om inget genombrott sker i privatiseringen av stora företag inom en snar framtid, kan hela processen försenas under en överskådlig framtid")
 
+<p>
+"Resultatet var att den ryska privatiseringen inte skedde 'in casu', utan i stora partier, och att betydande tillgångar avyttrades utan hänsyn till prisnivåer och rättsligt förfarande"
+<p>
+
 **Chockterapin:**
 1. stabilisering av statsbudgeten.
 2. omställning av industrisubventioner
