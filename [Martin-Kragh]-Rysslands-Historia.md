@@ -141,6 +141,10 @@ pågick mellan 1979 och 1989
 **Sovjetiskt arv** <p>
 Förnekande, senfärdighet och ringaktning av sina invånares liv och hälsa - upprepades i hög grad av Putinregeringen när atomubåten [K-141 Kursk](https://en.wikipedia.org/wiki/Russian_submarine_Kursk_(K-141)) förliste 2000 och 118 besättningsmän dog (s.204)
 
-## Rysslands energiberoende
+## Rysslands energiberoende (s.205)
 
-1. **1973:** Första OPEC-krisen , en konsekvens av dn arabisk-israeliska konflikten 1973, ledde till kraftigt höjda världsmarknadspriser och **en andra andning för den sovjetiska ekonomi**
+1. **1973:** :: Första OPEC-krisen , en konsekvens av dn arabisk-israeliska konflikten 1973, ledde till kraftigt höjda världsmarknadspriser och **en andra andning för den sovjetiska ekonomi**
+2. **1986** :: Världsmarknadspriset på olja störtydker med 69%, en chock som sprider sig genom landet.
+
+**obs: 'Sovjetsystemets sammanbrott kan enbart förstås' **<p>
+"Gorbatjovregimens växande budgetunderskott, ökande statsskuld och minskade valutareserver var en direkt konsekvens av de lägre energiintäkterna. Sovjetsystemets sammanbrott kan enbart förstås med hänsyn till denna faktor"
