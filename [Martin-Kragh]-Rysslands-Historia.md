@@ -213,5 +213,5 @@ Statsskuld som sjunker , parallellt introducerar finansminister [Aleksej Kudrin]
 FSB, ENG = Federal Security Service <p> 
 FSB, Svenska = Ryska federationens federala säkerhetstjänst <p>
 FSB, Ryska =  Федеральная служба безопасности Российской Федерации, Federalnaja sluzjba bezopasnosti Rossijskoj  Federatsii <p> 
-1. [FSB Svenska](https://sv.wikipedia.org/wiki/Ryska_federationens_federala_s%C3%A4kerhetstj%C3%A4nst) 
-2. [FSB Engelska](https://en.wikipedia.org/wiki/Federal_Security_Service)  
+1. [FSB Svenska wiki](https://sv.wikipedia.org/wiki/Ryska_federationens_federala_s%C3%A4kerhetstj%C3%A4nst) 
+2. [FSB Engelska wiki](https://en.wikipedia.org/wiki/Federal_Security_Service)  
