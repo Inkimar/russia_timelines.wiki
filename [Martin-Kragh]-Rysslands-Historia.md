@@ -151,6 +151,8 @@ Förnekande, senfärdighet och ringaktning av sina invånares liv och hälsa - u
 "under samtliga dessa år har han varit Ryssland mest inflytelserika och populära politiker, till stor del tack vare faktorer som stigande oljepriser och en stark inkomstutveckling" (s.211) <p>
 "Putins styre hitintills präglats av manipulation av media, politisk centralisering och auktoritärt styre - <ett arv från sovjet> " <p> 
 
+Statsskuld som sjunker , parallellt introducerar finansminister [Aleksej Kudrin](https://sv.wikipedia.org/wiki/Aleksej_Kudrin) (finansminister 2000-2011)  en stabilitetsfond 
+
 ## Rysslands energiberoende (s.205)
 
 1. **1973:** :: Första OPEC-krisen , en konsekvens av dn arabisk-israeliska konflikten 1973, ledde till kraftigt höjda världsmarknadspriser och **en andra andning för den sovjetiska ekonomi**
