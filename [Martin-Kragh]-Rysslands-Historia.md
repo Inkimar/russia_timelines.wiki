@@ -182,4 +182,12 @@ Förnekande, senfärdighet och ringaktning av sina invånares liv och hälsa - u
 "En av Gorbatjovs första åtgärder som partiledare var att försöka reformera sovjetsystemet, men _han satt krafter i rörelse_ som inom några få år ledde till statskollaps" <p>
 "En _förklaring som tidigare var förhållandevis populär_, att kapprustningen med USA och NATO skulle ha dränerat den sovjetiska ekonomin på resurser, håller inte för närmare granskning. Ingen diktatur har någonsin kollapsat som en konsekvens av för mycket militär <referens till Khadaffi&Libyen och Assad&Syrien>. Säkerligen var  kriget mot Hitler ett betydligt större existentialistiskt  hot " <p> 
 
-"Gorbatjovs medvetna uppluckring av partidisciplinen och hans löfte till de sovjetiska satellitstaterna i Öst-europa om ökat självbestämmande, som satte klotet i rullning" <p>
+"Gorbatjovs medvetna _uppluckring av partidisciplinen_ och hans löfte till de sovjetiska satellitstaterna i Öst-europa om ökat självbestämmande, som satte klotet i rullning" <p>
+
+"Sovjetunionen föll inte samman på grund av militär intervention eller revolutionär resning. Som bland andra [Stephen Kotkin](https://en.wikipedia.org/wiki/Stephen_Kotkin)* påpekat var sammanbrottet slutpunkten på en längre period av stagnation och kris i ett politiskt och ekonomiskt system som var oförmöget att anamma nödvändiga reformer" *Kotkin=Amerikansk Historiker
+
+
+# Referenser
+
+[Stephen Kotkin](https://en.wikipedia.org/wiki/Stephen_Kotkin) <p>
+"Kotkin has authored several nonfiction books on history as well as textbooks and is perhaps best known for **Magnetic Mountain: Stalinism as a Civilization** which exposes the realities of everyday life in the Soviet city of Magnitogorsk during the 1930s. In 2001, he published Armageddon Averted, a short history of the fall of the Soviet Union."  
