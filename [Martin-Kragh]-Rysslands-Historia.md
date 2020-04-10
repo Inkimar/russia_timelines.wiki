@@ -144,6 +144,12 @@ pågick mellan 1979 och 1989
 Förnekande, senfärdighet och ringaktning av sina invånares liv och hälsa - upprepades i hög grad av Putinregeringen när atomubåten [K-141 Kursk](https://en.wikipedia.org/wiki/Russian_submarine_Kursk_(K-141)) förliste 2000 och 118 besättningsmän dog (s.204)
 
 #### Ryssland under Putin (s.210)
+1. 2000-2008, President  
+2. 2008-2012,  Premiärminister
+3. 2012- tillträder som president, nu för 6år, (för 3dje mandatperioden)
+
+"under samtliga dessa år har han varit Ryssland mest inflytelserika och populära politiker, till stor del tack vare faktorer som stigande oljepriser och en stark inkomstutveckling" (s.211) <p>
+"Putins styre hitintills präglats av manipulation av media, politisk centralisering och auktoritärt styre - <ett arv från sovjet> " <p> 
 
 ## Rysslands energiberoende (s.205)
 
@@ -192,4 +198,7 @@ Förnekande, senfärdighet och ringaktning av sina invånares liv och hälsa - u
 # Referenser
 
 [Stephen Kotkin](https://en.wikipedia.org/wiki/Stephen_Kotkin) <p>
-"Kotkin has authored several nonfiction books on history as well as textbooks and is perhaps best known for **Magnetic Mountain: Stalinism as a Civilization** which exposes the realities of everyday life in the Soviet city of Magnitogorsk during the 1930s. In 2001, he published Armageddon Averted, a short history of the fall of the Soviet Union."  
+"Kotkin has authored several nonfiction books on history as well as textbooks and is perhaps best known for **Magnetic Mountain: Stalinism as a Civilization** which exposes the realities of everyday life in the Soviet city of Magnitogorsk during the 1930s. In 2001, he published Armageddon Averted, a short history of the fall of the Soviet Union."  <p> 
+
+
+[Federal State Statistic Service](https://eng.gks.ru/) 
