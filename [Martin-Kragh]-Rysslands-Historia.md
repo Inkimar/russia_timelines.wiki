@@ -102,6 +102,11 @@ Intäkter från Olja och Gas -> Viktigt sen 1970-talet ( sida 186) <p>
 1. 1992, Höjdpunkt för inflationen, 2500% - besparingar utplånades
 2. Högt inflationstryck under 90-talet
 
+### Oligarkerna
+"Platon och Aristoteles använde i sina klassiska skrifter termen **oligarki** för ett statsskick som domineras av en liten grupp individer" (sida 198) <p>.
+
+1. Första gruppen framträder under Gorbatjov
+2. Under Jeltsin som de ryska oligarkernas politiska inflytande var som störst
 
 ### Afghansk-sovjetiska kriget 
 pågick mellan 1979 och 1989
