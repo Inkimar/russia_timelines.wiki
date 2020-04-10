@@ -151,9 +151,10 @@ Förnekande, senfärdighet och ringaktning av sina invånares liv och hälsa - u
 **obs: 'Sovjetsystemets sammanbrott kan enbart förstås' **<p>
 "Gorbatjovregimens växande budgetunderskott, ökande statsskuld och minskade valutareserver var en direkt konsekvens av de lägre energiintäkterna. Sovjetsystemets sammanbrott kan enbart förstås med hänsyn till denna faktor"
 
-2 faser med höga intäkter (s.206)
+**2 faser med höga intäkter (s.206)**
 1. 1973-1986
 2. 2003-2008
 
+**Olja och Naturgas**
 1. Olja : Ryssland stod 2011 för cirka 13% av den globala oljeproduktionen 
 2. Naturgas : Ryssland är världens största exportör av naturgas
