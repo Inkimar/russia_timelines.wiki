@@ -136,12 +136,9 @@ Bucharin förespråkar efter 1924 (Lenins död ) en satsning på medelstora jord
 
 ### 1986 (Tredje partiprogrammet)
 **27 partikongressen** <p>
-Gorbatjov vid makten.
+Gorbatjov vid makten. **1986-1990 ** femårsplan <p>  
 
 " Det sista partiprogrammet antogs i mars 1986 vid den 27 partikongressen. Där beskrivs att det är en reviderad version av 1961 års program, inte ett nytt program. Detta var viktigt för kontinuiteten" <p>
-
-1. 1986-1990 
-
 
 
 
@@ -160,8 +157,11 @@ Här finns en ändring " noterades det att '_för att lösa uppgifterna har part
 2. Skickar ut kontrollanter, kasserar produkter med dålig kvalitet, leder till missnöje, leder till att arbetare går miste om bonus, de tar till strejkvapnet, Gorbatjov får aldrig med sig industriarbetarna i sina reformförsök.
 3. Alkoholkampanjen, 1985-1988 : Att produktionen av Vodka ska dras ned, den illegala produktionen skulle bekämpas - priserna stiger - skatteinkomsterna minskar.
 
-**Perstrojkan** , 3 viktiga ekonomiska reformer var
-1. Inrätta 'Joint Ventures', utländska investerare får äga upp till 49% av företaget.
+**Perstrojkan** , 3 viktiga ekonomiska reformer var (s.102)
+1. Inrätta 'Joint Ventures', utländska investerare får äga upp till 49% av företaget. Kaféer , restauranger och frisörer började växa.
+
+1990 , reformekonom [Leonid Abalkin](https://en.wikipedia.org/wiki/Leonid_Abalkin), pläderar för att marknadsekonomi skulle införas redan under de kommande sex åren. <p> 
+
 
 
 ## Terrorn 1936-1938
