@@ -34,7 +34,12 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 2. Bönder
 3. Intelligentsia 
 
-"Den _politiska ekonomin_ har kallats marxism-leninismens 'tredje pelare' " -> "en vetenskap om utvecklingen av de samhälleliga produktionsförhållandena, dvs. de ekonomiska förhållandena människor emellan " <p>
+"Den _politiska ekonomin_ har kallats marxism-leninismens 'tredje pelare' " -> "en vetenskap om utvecklingen av de samhälleliga produktionsförhållandena, dvs. de ekonomiska förhållandena människor emellan " (s.73) <p>
+
+"1917 skrev Lenin om den nya epok som höll på att inträda, nämligen övergången från monopolkapitalismen till statskapitalism. Han var full av beundran inför den tyska statsstyrda ekonomin under första världskriget." (s.73) <p>
+
+**OBS: först 1962** <p>
+" Begreppet '**Den vetenskapliga kommunismen**' introducerades relativt sent i Sovjetunionen. Termen fick vidare spridning efter 1962 då chefsideologen [Michail Suslov](https://sv.wikipedia.org/wiki/Michail_Suslov) (1902-1982) började utveckla denna del i större skala. Från och med år 1963 infördes den vetenskapliga kommunismen som ämne på alla högre utbildningsanstalter i Sovjetunionen" <p>
 
 ## Partiprogrammet
 
@@ -44,3 +49,8 @@ Här finns en ändring " noterades det att '_för att lösa uppgifterna har part
 
 # Kap. 4 
 (s. 139-179, 40 sidor)
+
+
+# Begrepp
+
+1. SUKP ->  Sovjetunionens kommunistiska parti
