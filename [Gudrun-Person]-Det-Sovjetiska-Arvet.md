@@ -41,6 +41,8 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 **OBS: först 1962** <p>
 " Begreppet '**Den vetenskapliga kommunismen**' introducerades relativt sent i Sovjetunionen. Termen fick vidare spridning efter 1962 då chefsideologen [Michail Suslov](https://sv.wikipedia.org/wiki/Michail_Suslov) (1902-1982) började utveckla denna del i större skala. Från och med år 1963 infördes den vetenskapliga kommunismen som ämne på alla högre utbildningsanstalter i Sovjetunionen" <p>
 
+
+
 ## Partiprogrammet
 
 ### Tredje partiprogrammet från 1986
@@ -51,6 +53,17 @@ Här finns en ändring " noterades det att '_för att lösa uppgifterna har part
 (s. 139-179, 40 sidor)
 
 
+# Sovjetunionens Ledare
+https://sv.wikipedia.org/wiki/Sovjetunionen
+
+1. Vladimir Lenin 1917–1922
+2. Josef Stalin (1922) 1927–1953
+3. Georgij Malenkov 1953
+4. Nikita Chrusjtjov 1953–1964
+5. Leonid Brezjnev 1964–1982
+6. Jurij Andropov 1982–1984
+7. Konstantin Tjernenko 1984–1985
+8. Michail Gorbatjov 1985–1991
 # Begrepp
 
 1. SUKP ->  Sovjetunionens kommunistiska parti
