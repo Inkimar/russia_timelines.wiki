@@ -40,7 +40,9 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 " Begreppet '**Den vetenskapliga kommunismen**' introducerades relativt sent i Sovjetunionen. Termen fick vidare spridning efter 1962 då chefsideologen [Michail Suslov](https://sv.wikipedia.org/wiki/Michail_Suslov) (1902-1982) började utveckla denna del i större skala. Från och med år 1963 infördes den vetenskapliga kommunismen som ämne på alla högre utbildningsanstalter i Sovjetunionen" <p>
 
 ## Partiprogrammet
-3 partiprogram under partiets 74 år vid makten (s.75)
+3 partiprogram under partiets 74 år vid makten (s.75) <p>
+
+Ingen partikongress på 13 år , mellan 1939-1952 <p>
 
 ### 1919 (Första partiprogrammet)
 " Det första partiprogrammet som antogs sedan bolsjevikerna tagit makten i oktober 1917 röstades enhälligt igenom vid den åttonde partikongressen den **22 Mars 1919** " 
