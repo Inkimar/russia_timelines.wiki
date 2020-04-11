@@ -19,7 +19,7 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 2. slavägarsamhället
 3. feodalismen
 4. kapitalismen 
-5. kommunismen (vars första stadium är socialismen)
+5. **kommunismen (vars första stadium är socialismen)**
 
 ## Partiprogrammet
 
