@@ -42,9 +42,11 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 2. 1918-1921 :: Inbördeskriget
 3. 1921 :: matrosupproret i Kronstadt (flottbasen i Finska viken).
 4. 1921 :: NEP , den Nya Ekonomiska Politiken införs
-5. 1921-1922 :: Spannmålsbrist, ledde till hungersnöden
+5. 1921-1922 :: Spannmålsbrist, ledde till hungersnöden - ca 29 milj. drabbade, 5 milj. döda (s.116)
+6. 1922 :: Hetskampanj mot kyrkorna (s.116)
 6. 1922:: Sovjet Bildas
 7. 1924 :: Lenin dör
+8. 1929 :: 27 december 1929 beordrad Stalin 'Likvidering av kulakerna som klass' (s.116)
 
 ### 1918-1921 Inbördeskriget
 Gudrun Person förklarar den utländska interventionen på följande sätt, tsarregimen och skulderna <p> 
@@ -167,22 +169,38 @@ Här finns en ändring " noterades det att '_för att lösa uppgifterna har part
 ## Terror
 "Straffarbetsläger fanns även under tsartiden, 1909 ca 21.000 fångar " (s.113)
 
-1. Tjekan grundas 7 december 1917, chef [Felix Dzerzhinsky](https://en.wikipedia.org/wiki/Felix_Dzerzhinsky)
+1. Tjekan grundas 7 december **1917**, chef [Felix Dzerzhinsky](https://en.wikipedia.org/wiki/Felix_Dzerzhinsky)
 2. Tjekan var boljsevikpartiets organ som skulle svara för kampen mot 'kontrarevolutionen'.
-3. GPU , 6 februari 1922 ombildas Tjekan, GPU lyder under Inrikeskommissariet ( en myndighet för 'repression och terror)
+3. GPU , 6 februari **1922** ombildas Tjekan, GPU lyder under Inrikeskommissariet ( en myndighet för 'repression och terror)
+4. NKVD, **1934**
+5. KGB, **1954**
+
+"lönsamt att unyttja gratis arbetskraft [i lägren]", "Lägersystemet, en integrerad del av planekonomin " (s.114)
 
 ### Röda terrorn ( 1918-)
 Röda terrorn (s.108) <p>
 "Detta innebar att människor som tillhörde en viss samhällsklass som 'bourgeoisien',militären, ämbetsmannakåren eller prästerskapet kunde gripas av Tjekan och sedan avrättas ... " (s.109)
 
+**Avkosackiseringen**
 1. 'avkosackiseringen' (1919-1920) intar en särställning. Självägande bönder, traditionella stuteriet , försedde det ryska kavalleriet med hästar.
 2. Don- och Kubanko-kosackerna i Ukraina och södra delarna av Ryssland utplånades som samhällsgrupp.
 3. Nedbränning och tvångsdeportering.
 4. 300.000 - 500.000 människor dödades av en befolkning som uppgick till 3 miljoner.
 
+**Avkulakisering**
+kulakerna delas in i 3 grupper (s.116, s.117)
+1. kontrarevolutionära aktivister. Arresteras, sättas i läger eller avrättas.
+2. Andra Kulaker. Gripas och deporteras
+3. Lojala mot regimen. gården skulle beslagtas
+
 'Trojki' -> specialdomstrolar - tremannanämnder (s.110)
 
 ### Terrorn (1936-1938)
+
+### 'Terrorhungersnöden' (1932-1933)
+problem efter separatfreden med Tyskland 1918, förlorar stora landområden (s.115) <p>
+'Terrorhungersnöden' (1932-1933) (s.114) <p>
+
 
 
 # Kap. 4 
@@ -208,8 +226,9 @@ https://sv.wikipedia.org/wiki/Sovjetunionen
 # Begrepp
 
 1. SUKP ->  Sovjetunionens kommunistiska parti
-2. Tolkatji -> fixarna
+2. 'Tolkatji' -> fixarna
 3. 'na levo' -> till vänster, vid sidan av (svarta ekonomin)
+4. 'Kulaki' -> påstådd rika bönder (s.116)
 
 # Böcker som nämns
 1. Att bryta med Moskva (s.96)  ( http://libris.kb.se/bib/7246984 )
