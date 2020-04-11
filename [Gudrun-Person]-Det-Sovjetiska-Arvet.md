@@ -27,7 +27,10 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 
 "Därtill kommer, enligt den historiska materialismen, de klassmotsättningar som oundvikligen rått under **konflikten mellan produktivkrafter och produktionsförhållanden** genom historiens lopp " (s.71) <p>
 
-
+"I Sovjetunionen fanns - hette det - endast 2 klasser och ett 'socialt skikt "
+1. Arbetare
+2. Bönder
+3. Intelligentsia 
 
 ## Partiprogrammet
 
