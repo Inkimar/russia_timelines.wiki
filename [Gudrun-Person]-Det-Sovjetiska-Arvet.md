@@ -8,8 +8,6 @@ Inleds med citatet "_I marxismens namn offrade de vartenda moraliskt värde med 
 # Kap. 3 
 (s. 67-139, 102 sidor)
 
-
-
 "Marxism-leninismen var ett synnerligen väl strukturerat och definierat ideologiskt system, kodifierat i kommunistpartiets partiprogram och i obligatoriska läroböcker, Marxism-leninismen kom att kallas så efter Lenins död, och i en resolution från **partiets centralkommitté den 14 november 1938** fastslogs '_det inte finns och inte kan finnas någon skillnad mellan marxism och leninism_' " (s.68) <p>
 
 s.70 - "Redan här visar sig ett av ideologins mer framträdande drag -**dess vetenskapliga anspråk**, något som ofta framhölls som den stora skillnaden - och stora fördelen - gentemot det kapitalistiska systemet " , "leder i sin tur att oliktänkande, så kallade dissidenter, sades  **företräda 'falska' idéer** " <p>
@@ -41,8 +39,6 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 **OBS: först 1962** <p>
 " Begreppet '**Den vetenskapliga kommunismen**' introducerades relativt sent i Sovjetunionen. Termen fick vidare spridning efter 1962 då chefsideologen [Michail Suslov](https://sv.wikipedia.org/wiki/Michail_Suslov) (1902-1982) började utveckla denna del i större skala. Från och med år 1963 infördes den vetenskapliga kommunismen som ämne på alla högre utbildningsanstalter i Sovjetunionen" <p>
 
-
-
 ## Partiprogrammet
 3 partiprogram under partiets 74 år vid makten (s.75)
 
@@ -52,6 +48,7 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 2. proletariatets diktatur ansågs vara **en nödvändighet** på vägen mot det kommunistiska samhället.
 3. programmet betonar att **staten skulle vittra sönder** och att alla nationaliteter skulle sammansmälta när det kommunistiska samhället förverkligats
 
+***
 "Baserat på det nya programmet skrev [Nikolaj Bucharin](https://sv.wikipedia.org/wiki/Nikolaj_Bucharin)* tillsammans med [Jevgenij Preobrazjenskij](https://sv.wikipedia.org/wiki/Jevgenij_Preobrazjenskij) en pedagogisk bok , **Kommunismens ABC** , som användes i utbildningssyfte, främst för partifunktionärer. Den utkom även på svenska 1921, då med titeln [Kommunismens ABCD](https://www.marxists.org/svenska/bucharin/1920/bolsjevism.htm)
 
 *[Natt Klockan tolv på dagen](https://sv.wikipedia.org/wiki/Natt_klockan_tolv_p%C3%A5_dagen_(roman)) av A. Koestler 
@@ -62,6 +59,8 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 
 
 Här finns en ändring " noterades det att '_för att lösa uppgifterna har partiet funnit en länk till att öka den mänskliga faktorns roll_'. Därmed började vetenskapligheten - om än försiktigt - att ifrågasättas <p>
+
+## Terrorn 1936-1938
 
 # Kap. 4 
 (s. 139-179, 40 sidor)
