@@ -44,8 +44,15 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 
 
 ## Partiprogrammet
+3 partiprogram under partiets 74 år vid makten (s.75)
 
-### Tredje partiprogrammet från 1986
+### 1919 (Första partiprogrammet)
+" Det första partiprogrammet som antogs sedan bolsjevikerna tagit makten i oktober 1917 röstades enhälligt igenom vid den åttonde partikongressen den **22 Mars 1919** " 
+
+### 1961 (Andra partiprogrammet)
+
+### 1986 (Tredje partiprogrammet)
+
 
 Här finns en ändring " noterades det att '_för att lösa uppgifterna har partiet funnit en länk till att öka den mänskliga faktorns roll_'. Därmed började vetenskapligheten - om än försiktigt - att ifrågasättas <p>
 
