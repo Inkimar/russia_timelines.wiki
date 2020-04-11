@@ -32,6 +32,8 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 2. Bönder
 3. Intelligentsia 
 
+"Den _politiska ekonomin_ har kallats marxism-leninismens 'tredje pelare' " -> "en vetenskap om utvecklingen av de samhälleliga produktionsförhållandena, dvs. de ekonomiska förhållandena människor emellan " <p>
+
 ## Partiprogrammet
 
 ### Tredje partiprogrammet från 1986
