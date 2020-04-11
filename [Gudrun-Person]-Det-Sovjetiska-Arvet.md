@@ -180,11 +180,24 @@ kulakerna delas in i 3 grupper (s.116, s.117)
 
 'Trojki' -> specialdomstrolar - tremannanämnder (s.110)
 
-### Terrorn (1936-1938)
+### 'Den stora Terrorn' (1936-1938)
+'Den stora Terrorn' (1936-1938) (s.119) <p>
+- kallas den stora terrorn av både utländska och sedermera av ryska forskare. <p>
+"Den har dokumenterats väl, kanske inte minst därför att terrorn nu riktas mot den gamla bolsjevikiska partieliten, militärledningen och intelligentsian " (s.119) <p> 
+
+1. 1934, Sergej Kirov mördas i Leningrad
+
+Skådeprocesser i Moskva
+
+1. 1936 Augusti
+2. 1937 Januari
+3. 1938 Mars  
 
 ### 'Terrorhungersnöden' (1932-1933)
 problem efter separatfreden med Tyskland 1918, förlorar stora landområden (s.115) <p>
 'Terrorhungersnöden' (1932-1933) (s.114) <p>
+
+"Kollektiviseringen ledde fram till den terrorhungersnöd so drabbade Ukraina, område i Nordkaukasus och vid Volka sam Kazakstan 1932-933" (s.118) " Den Sovjetiska spannmålsexporten till utlandet pågick under hungersnöden, men bistånd från utlandet tilläts inte. Därför är benämningen terrorhungersnöd korrekt" (s.118) <p>  
 
 
 ## Gorbatjov 
