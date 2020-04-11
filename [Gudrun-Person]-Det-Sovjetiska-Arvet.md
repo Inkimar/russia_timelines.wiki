@@ -163,8 +163,23 @@ Här finns en ändring " noterades det att '_för att lösa uppgifterna har part
 1990 , reformekonom [Leonid Abalkin](https://en.wikipedia.org/wiki/Leonid_Abalkin), pläderar för att marknadsekonomi skulle införas redan under de kommande sex åren. <p> 
 
 
+## Terror
 
-## Terrorn 1936-1938
+1. Tjekan grundas 7 december 1917, chef [Felix Dzerzhinsky](https://en.wikipedia.org/wiki/Felix_Dzerzhinsky)
+2. Tjekan var boljsevikpartiets organ som skulle svara för kampen mot 'kontrarevolutionen'.
+
+### Röda terrorn ( 1918-)
+Röda terrorn (s.108) <p>
+"Detta innebar att människor som tillhörde en viss samhällsklass som 'bourgeoisien',militären, ämbetsmannakåren eller prästerskapet kunde gripas av Tjekan och sedan avrättas ... " (s.109)
+
+1. 'avkosackiseringen' (1919-1920) intar en särställning. Självägande bönder, traditionella stuteriet , försedde det ryska kavalleriet med hästar.
+2. Don- och Kubanko-kosackerna i Ukraina och södra delarna av Ryssland utplånades som samhällsgrupp.
+3. Nedbränning och tvångsdeportering.
+4. 300.000 - 500.000 människor dödades av en befolkning som uppgick till 3 miljoner.
+
+'Trojki' -> specialdomstrolar - tremannanämnder 
+
+### Terrorn (1936-1938)
 
 
 # Kap. 4 
