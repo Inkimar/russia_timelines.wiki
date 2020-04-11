@@ -100,7 +100,7 @@ Ingen partikongress på 13 år , mellan 1939-1952 <p>
 
 "Å ena sidan präglades marxism-leninismen av determinism, å den andra av individualism där Lenin intog en särställning. Denna 'ideologiska paradox' kunde inte ens de skickligaste partiideologerna lösa " (s.85) <p>
 
-### 1919 (Första partiprogrammet)
+### 1919-kongress (Första partiprogrammet)
 " Det första partiprogrammet som antogs sedan bolsjevikerna tagit makten i oktober 1917 röstades enhälligt igenom vid den åttonde partikongressen den **22 Mars 1919** " 
 1. utropar proletariatets diktatur (_IE: men detta begrepp förklaras inte närmare av Gudrun_)
 2. proletariatets diktatur ansågs vara **en nödvändighet** på vägen mot det kommunistiska samhället.
@@ -111,7 +111,7 @@ Ingen partikongress på 13 år , mellan 1939-1952 <p>
 
 *[Natt Klockan tolv på dagen](https://sv.wikipedia.org/wiki/Natt_klockan_tolv_p%C3%A5_dagen_(roman)) av A. Koestler 
 
-### 1921 'NEP'
+### 1921-kongress 'NEP'
 -> 10 partikongressen 'NEP' införs <p>
 
 1. NEP :: "Jordbruk och småföretag tilläts agera inom marknadens ramar" (s.89)
@@ -121,29 +121,27 @@ Ingen partikongress på 13 år , mellan 1939-1952 <p>
 Förklaring till 2 och 3 är att Lenin fruktade en kontrarevolution liknande den i Frankrike efter 1794 revolution, sedan Robespierre fallit. (s.89) <p> 
 Bucharin förespråkar efter 1924 (Lenins död ) en satsning på medelstora jordbruk som även skull tillåtas producera ett överskott som kunde säljas utomlands (s.89) <p> Stalin föreslår kollektivisering <p>
 
-### 1934 'Segrarnas kongress'
+### 1934-kongress 'Segrarnas kongress'
 -> 17 Partikongressen '**Segrarnas kongress**' <p>
 "Av de 1966 delegaterna som deltog arresterades och avrättades 1108 personer under de följande åren " (s.81) <p>
 
-### 1956 (Chrustjovs 'hemliga tal')
+### 1956-kongress (Chrustjovs 'hemliga tal')
 -> 20 Partikongressen 'hemliga tal' <p>
 "Det var vid den tjugonde partikongressen 1956 som Chrustjov höll sitt så kallade hemliga tal som ledde till uppgörelsen med Stalinkulten"
 
 
-### 1961 (Andra partiprogrammet)
+### 1961-kongress (Andra partiprogrammet)
 **22 partikongressen** <p>
 
 1. "Stipuleras att kommunismen skulle inträda inom en tjugoårsperiod"
 2. "Partiprogrammet antogs vid den 22 partikongressen den 31 Oktober 1961" (s.77)
 3. "beslutet överskuggas av av diskussionerna om Stalins brott och 'partiets fiender' "
 
-### 1986 (Tredje partiprogrammet)
+### 1986-kongress (Tredje partiprogrammet)
 **27 partikongressen** <p>
 Gorbatjov vid makten. **1986-1990 ** femårsplan <p>  
 
 " Det sista partiprogrammet antogs i mars 1986 vid den 27 partikongressen. Där beskrivs att det är en reviderad version av 1961 års program, inte ett nytt program. Detta var viktigt för kontinuiteten" <p>
-
-
 
 1. 'Målet är alltid utopiskt'
 2. 'en stat inte längre behövdes'
