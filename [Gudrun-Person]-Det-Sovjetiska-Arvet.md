@@ -69,6 +69,15 @@ Ingen partikongress på 13 år , mellan 1939-1952 <p>
 
 *[Natt Klockan tolv på dagen](https://sv.wikipedia.org/wiki/Natt_klockan_tolv_p%C3%A5_dagen_(roman)) av A. Koestler 
 
+### 1934 'Segrarnas kongress'
+-> 17 Partikongressen '**Segrarnas kongress**' <p>
+"Av de 1966 delegaterna som deltog arresterades och avrättades 1108 personer under de följande åren " (s.81) <p>
+
+### 1956 (Chrustjovs 'hemliga tal')
+-> 20 Partikongressen 'hemliga tal' <p>
+"Det var vid den tjugonde partikongressen 1956 som Chrustjov höll sitt så kallade hemliga tal som ledde till uppgörelsen med Stalinkulten"
+
+
 ### 1961 (Andra partiprogrammet)
 **22 partikongressen** <p>
 
