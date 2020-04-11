@@ -37,11 +37,13 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 "1917 skrev Lenin om den nya epok som höll på att inträda, nämligen övergången från monopolkapitalismen till statskapitalism. Han var full av beundran inför den tyska statsstyrda ekonomin under första världskriget." (s.73) <p>
 "Lenin hade Tyskland för ögonen när den så kallade **krigskommunismen** infördes under **inbördeskriget** 1918-1921 " (s.86) <p>
 
+**Bred Pensel** 
 1. 1918 :: Freden med Tyskland (gick med på landöverträdelse : Ukraina och Ryssland lämnas)
 2. 1918-1921 :: Inbördeskriget
 3. 1921 :: matrosupproret i Kronstadt (flottbasen i Finska viken).
 4. 1921 :: NEP , den Nya Ekonomiska Politiken införs
 5. 1921-1922 :: Spannmålsbrist, ledde till hungersnöden
+6. 1924 :: Lenin dör
 
 **OBS: först 1962** <p>
 " Begreppet '**Den vetenskapliga kommunismen**' introducerades relativt sent i Sovjetunionen. Termen fick vidare spridning efter 1962 då chefsideologen [Michail Suslov](https://sv.wikipedia.org/wiki/Michail_Suslov) (1902-1982) började utveckla denna del i större skala. Från och med år 1963 infördes den vetenskapliga kommunismen som ämne på alla högre utbildningsanstalter i Sovjetunionen" <p>
@@ -92,7 +94,7 @@ Ingen partikongress på 13 år , mellan 1939-1952 <p>
 2. Förbud mot andra partier utom Bolsjevikpartiet
 3. Förbud mot konkurrerande uppfattningar inom partiet
 
-Förklaring till 2 och 3 är att Lenin fruktade en kontrarevolution liknande den i Frankrike efter 1794 revolution, sedan Robespierre fallit. <p> 
+Förklaring till 2 och 3 är att Lenin fruktade en kontrarevolution liknande den i Frankrike efter 1794 revolution, sedan Robespierre fallit. (s.89) <p> 
 
 ### 1934 'Segrarnas kongress'
 -> 17 Partikongressen '**Segrarnas kongress**' <p>
