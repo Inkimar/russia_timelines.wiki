@@ -52,13 +52,16 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 
 Första partikongressen för de Ryska Socialdemokraterna hölls år 1898 (s.80) <p>
 1. Delegaterna väljer en **centralkommitté**
-2. centralkommittén väljer sedan en **politbyrå** och ett **sekretariat** 
+2. Centralkommittén väljer sedan en **politbyrå** och ett **sekretariat** 
 
-Politbyrån fungerade som den egentliga regeringen i Sovjetunionen, bestod av ett drygt tiotal ledamöter - så gott som uteslutande män (s.81) . (IE: min anteckning ->en kvinna [Jekaterina Furtseva](https://sv.wikipedia.org/wiki/Jekaterina_Furtseva) )
+**Politbyrån** fungerade som den egentliga regeringen i Sovjetunionen, bestod av ett drygt tiotal ledamöter - så gott som uteslutande män (s.81).(IE: min anteckning ->en kvinna [Jekaterina Furtseva](https://sv.wikipedia.org/wiki/Jekaterina_Furtseva)) <p>
+**Centralkommitténs sekretariat** bestod av ett dussin personer med specifika ansvarsområden och blev ett av de mest inflytelserika organen inom partiet <p>
 
 3 partiprogram under partiets 74 år vid makten (s.75) <p>
 
 Ingen partikongress på 13 år , mellan 1939-1952 <p>
+
+"Å ena sidan präglades marxism-leninismen av determinism, å den andra av individualism där Lenin intog en särställning. Denna 'ideologiska paradox' kunde inte ens de skickligaste partiideologerna lösa " (s.85) <p>
 
 ### 1919 (Första partiprogrammet)
 " Det första partiprogrammet som antogs sedan bolsjevikerna tagit makten i oktober 1917 röstades enhälligt igenom vid den åttonde partikongressen den **22 Mars 1919** " 
