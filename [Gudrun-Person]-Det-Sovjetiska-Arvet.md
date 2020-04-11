@@ -39,6 +39,12 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 **OBS: först 1962** <p>
 " Begreppet '**Den vetenskapliga kommunismen**' introducerades relativt sent i Sovjetunionen. Termen fick vidare spridning efter 1962 då chefsideologen [Michail Suslov](https://sv.wikipedia.org/wiki/Michail_Suslov) (1902-1982) började utveckla denna del i större skala. Från och med år 1963 infördes den vetenskapliga kommunismen som ämne på alla högre utbildningsanstalter i Sovjetunionen" <p>
 
+**Framträdande drag i marxism-leninismen** (s.79) <p>
+
+1. -
+2. dess vetenskapliga anspråk
+3. principen om den demokratiska centralismen  
+
 ## Partiprogrammet
 3 partiprogram under partiets 74 år vid makten (s.75) <p>
 
@@ -56,12 +62,22 @@ Ingen partikongress på 13 år , mellan 1939-1952 <p>
 *[Natt Klockan tolv på dagen](https://sv.wikipedia.org/wiki/Natt_klockan_tolv_p%C3%A5_dagen_(roman)) av A. Koestler 
 
 ### 1961 (Andra partiprogrammet)
+**22 partikongressen** <p>
+
 1. "Stipuleras att kommunismen skulle inträda inom en tjugoårsperiod"
 2. "Partiprogrammet antogs vid den 22 partikongressen den 31 Oktober 1961" (s.77)
 3. "beslutet överskuggas av av diskussionerna om Stalins brott och 'partiets fiender' "
 
 ### 1986 (Tredje partiprogrammet)
+**27 partikongressen** <p>
 
+" Det sista partiprogrammet antogs i mars 1986 vid den 27 partikongressen. Där beskrivs att det är en reviderad version av 1961 års program, inte ett nytt program. Detta var viktigt för kontinuiteten" <p>
+
+1. 'Målet är alltid utopiskt'
+2. 'en stat inte längre behövdes'
+3. 'klyftan mellan beskrivningen och verkligheten växer'
+4. 'Framtiden står i blickfånget, uppoffringar måste göras för framtiden ...'
+5. 'Höja människans livslängd till 150-200 år'
 
 Här finns en ändring " noterades det att '_för att lösa uppgifterna har partiet funnit en länk till att öka den mänskliga faktorns roll_'. Därmed började vetenskapligheten - om än försiktigt - att ifrågasättas <p>
 
