@@ -160,6 +160,9 @@ https://sv.wikipedia.org/wiki/Sovjetunionen
 7. Konstantin Tjernenko 1984–1985
 8. Michail Gorbatjov 1985–1991
 
+# Stora projekt
+
+1. Kraftverksbygget vid [Dnepr](https://en.wikipedia.org/wiki/Dnieper_Hydroelectric_Station) , invigs 1932 (arbetet leds av den amerikanske ingenjören [Hugh Cooper](https://en.wikipedia.org/wiki/Hugh_Lincoln_Cooper) )
 # Begrepp
 
 1. SUKP ->  Sovjetunionens kommunistiska parti
