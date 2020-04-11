@@ -165,3 +165,6 @@ https://sv.wikipedia.org/wiki/Sovjetunionen
 1. SUKP ->  Sovjetunionens kommunistiska parti
 2. Tolkatji -> fixarna
 3. 'na levo' -> till vänster, vid sidan av (svarta ekonomin)
+
+# Böcker som nämns
+1. Att bryta med Moskva (s.96)  ( http://libris.kb.se/bib/7246984 )
