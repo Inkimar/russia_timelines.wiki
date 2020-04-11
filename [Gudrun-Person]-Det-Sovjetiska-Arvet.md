@@ -43,7 +43,8 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 3. 1921 :: matrosupproret i Kronstadt (flottbasen i Finska viken).
 4. 1921 :: NEP , den Nya Ekonomiska Politiken införs
 5. 1921-1922 :: Spannmålsbrist, ledde till hungersnöden
-6. 1924 :: Lenin dör
+6. 1922:: Sovjet Bildas
+7. 1924 :: Lenin dör
 
 ### 1918-1921 Inbördeskriget
 Gudrun Person förklarar den utländska interventionen på följande sätt, tsarregimen och skulderna <p> 
@@ -164,9 +165,11 @@ Här finns en ändring " noterades det att '_för att lösa uppgifterna har part
 
 
 ## Terror
+"Straffarbetsläger fanns även under tsartiden, 1909 ca 21.000 fångar " (s.113)
 
 1. Tjekan grundas 7 december 1917, chef [Felix Dzerzhinsky](https://en.wikipedia.org/wiki/Felix_Dzerzhinsky)
 2. Tjekan var boljsevikpartiets organ som skulle svara för kampen mot 'kontrarevolutionen'.
+3. GPU , 6 februari 1922 ombildas Tjekan, GPU lyder under Inrikeskommissariet ( en myndighet för 'repression och terror)
 
 ### Röda terrorn ( 1918-)
 Röda terrorn (s.108) <p>
@@ -177,7 +180,7 @@ Röda terrorn (s.108) <p>
 3. Nedbränning och tvångsdeportering.
 4. 300.000 - 500.000 människor dödades av en befolkning som uppgick till 3 miljoner.
 
-'Trojki' -> specialdomstrolar - tremannanämnder 
+'Trojki' -> specialdomstrolar - tremannanämnder (s.110)
 
 ### Terrorn (1936-1938)
 
