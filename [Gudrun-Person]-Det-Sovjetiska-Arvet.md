@@ -35,6 +35,7 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 "Den _politiska ekonomin_ har kallats marxism-leninismens 'tredje pelare' " -> "en vetenskap om utvecklingen av de samhälleliga produktionsförhållandena, dvs. de ekonomiska förhållandena människor emellan " (s.73) <p>
 
 "1917 skrev Lenin om den nya epok som höll på att inträda, nämligen övergången från monopolkapitalismen till statskapitalism. Han var full av beundran inför den tyska statsstyrda ekonomin under första världskriget." (s.73) <p>
+"Lenin hade Tyskland för ögonen när den så kallade **krigskommunismen** infördes under **inbördeskriget** 1918-1921 " (s.86) <p>
 
 **OBS: först 1962** <p>
 " Begreppet '**Den vetenskapliga kommunismen**' introducerades relativt sent i Sovjetunionen. Termen fick vidare spridning efter 1962 då chefsideologen [Michail Suslov](https://sv.wikipedia.org/wiki/Michail_Suslov) (1902-1982) började utveckla denna del i större skala. Från och med år 1963 infördes den vetenskapliga kommunismen som ämne på alla högre utbildningsanstalter i Sovjetunionen" <p>
@@ -47,6 +48,10 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 
 "Den demokratiska centralismen  innebar att minoriteten alltid skulle underordna sig majoritetens beslut samt att beslut på en högre nivå alltid skulle vara bindande för en lägre nivå " (s.80) (IE: _låter bekant, fungerar det inte så även i en 'vanlig' demokrati?_)
 
+## Planer, Femårsplaner
+Kallas även 'Kommandoekonomi'* <p>
+
+1. 1926, Sovjets första Femårsplan
 
 ## Partikongress och Partiprogrammet
 
