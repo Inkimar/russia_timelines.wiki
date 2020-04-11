@@ -57,7 +57,11 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 "Den demokratiska centralismen  innebar att minoriteten alltid skulle underordna sig majoritetens beslut samt att beslut på en högre nivå alltid skulle vara bindande för en lägre nivå " (s.80) (IE: _låter bekant, fungerar det inte så även i en 'vanlig' demokrati?_)
 
 ## Planer, Femårsplaner
+Planerna hade status av Lag, straffbart att inte uppfylla planen (s.93) <p>
 Kallas även 'Kommandoekonomi'* , bygger på 2 principer (1) statligt ägande (2) Kommunistpartiets ledande roll<p>
+
+"Allt fler av de stora sovjetiska företagen använde sig av särskilda specialister, de så kallade 'Fixarna' ('Tolkatji')", "Det var fixarna som öppnade flaskhalsar och ofta möjliggjorde ett ett viss företag kunde uppnå sina planmål. Här utvecklades inom ramen för planekonomin ett allomfattande system av tjänster och gentjänster, mutor och kontakter" (s.95) (IE: _obs, ett arv som Ryssland lever med idag_) <p> 
+
 
 **Sovchoser** , Statlig ägda enheter <p>
 **Kolchoser** , Kollektivt drivna enheter (kollektivjordbruk) <p>
@@ -155,6 +159,9 @@ https://sv.wikipedia.org/wiki/Sovjetunionen
 6. Jurij Andropov 1982–1984
 7. Konstantin Tjernenko 1984–1985
 8. Michail Gorbatjov 1985–1991
+
 # Begrepp
 
 1. SUKP ->  Sovjetunionens kommunistiska parti
+2. Tolkatji -> fixarna
+3. 'na levo' -> till vänster, vid sidan av (svarta ekonomin)
