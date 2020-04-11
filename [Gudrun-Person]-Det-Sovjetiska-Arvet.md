@@ -56,6 +56,9 @@ Ingen partikongress på 13 år , mellan 1939-1952 <p>
 *[Natt Klockan tolv på dagen](https://sv.wikipedia.org/wiki/Natt_klockan_tolv_p%C3%A5_dagen_(roman)) av A. Koestler 
 
 ### 1961 (Andra partiprogrammet)
+1. "Stipuleras att kommunismen skulle inträda inom en tjugoårsperiod"
+2. "Partiprogrammet antogs vid den 22 partikongressen den 31 Oktober 1961" (s.77)
+3. "beslutet överskuggas av av diskussionerna om Stalins brott och 'partiets fiender' "
 
 ### 1986 (Tredje partiprogrammet)
 
