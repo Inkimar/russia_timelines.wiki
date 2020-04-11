@@ -41,11 +41,19 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 
 **Framträdande drag i marxism-leninismen** (s.79) <p>
 
-1. -
+1. --
 2. dess vetenskapliga anspråk
 3. principen om den demokratiska centralismen  
 
-## Partiprogrammet
+"Den demokratiska centralismen  innebar att minoriteten alltid skulle underordna sig majoritetens beslut samt att beslut på en högre nivå alltid skulle vara bindande för en lägre nivå " (s.80) (IE: _låter bekant, fungerar det inte så även i en 'vanlig' demokrati?_)
+
+
+## Partikongress och Partiprogrammet
+
+Första partikongressen för de Ryska Socialdemokraterna hölls år 1898 (s.80) <p>
+1. Delegaterna väljer en **centralkommitté**
+2. centralkommittén väljer sedan en **politbyrå** och ett **sekretariat** 
+
 3 partiprogram under partiets 74 år vid makten (s.75) <p>
 
 Ingen partikongress på 13 år , mellan 1939-1952 <p>
