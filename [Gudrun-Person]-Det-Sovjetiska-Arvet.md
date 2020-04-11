@@ -187,7 +187,7 @@ kulakerna delas in i 3 grupper (s.116, s.117)
 
 1. 1934, Sergej Kirov mördas i Leningrad
 
-Skådeprocesser i Moskva
+Skådeprocesser i Moskva; 54 inför rätta, 47 döms till döden (s.119)
 
 1. 1936 Augusti
 2. 1937 Januari
