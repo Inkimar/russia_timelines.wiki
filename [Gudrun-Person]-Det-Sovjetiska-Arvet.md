@@ -52,7 +52,9 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 2. proletariatets diktatur ansågs vara **en nödvändighet** på vägen mot det kommunistiska samhället.
 3. programmet betonar att **staten skulle vittra sönder** och att alla nationaliteter skulle sammansmälta när det kommunistiska samhället förverkligats
 
-"Baserat på det nya progammet skrev [Nikolaj Bucharin](https://sv.wikipedia.org/wiki/Nikolaj_Bucharin)* 
+"Baserat på det nya programmet skrev [Nikolaj Bucharin](https://sv.wikipedia.org/wiki/Nikolaj_Bucharin)* 
+
+* [Natt Klockan tolv på dagen](https://sv.wikipedia.org/wiki/Natt_klockan_tolv_p%C3%A5_dagen_(roman)) av A. Koestler 
 
 ### 1961 (Andra partiprogrammet)
 
