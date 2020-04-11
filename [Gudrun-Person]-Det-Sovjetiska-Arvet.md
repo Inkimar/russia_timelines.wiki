@@ -12,6 +12,11 @@ Inleds med citatet "_I marxismens namn offrade de vartenda moraliskt värde med 
 
 s.70 - "Redan här visar sig ett av ideologins mer framträdande drag -**dess vetenskapliga anspråk**, något som ofta framhölls som den stora skillnaden - och stora fördelen - gentemot det kapitalistiska systemet " , "leder i sin tur att oliktänkande, så kallade dissidenter, sades  **företräda 'falska' idéer** " <p>
 
+utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard)
+
+## Partiprogrammet
+
+### Tredje partiprogrammet från 1986
 
 # Kap. 4 
 (s. 139-179, 40 sidor)
