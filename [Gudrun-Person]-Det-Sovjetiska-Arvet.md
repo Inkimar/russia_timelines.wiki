@@ -57,9 +57,10 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 "Den demokratiska centralismen  innebar att minoriteten alltid skulle underordna sig majoritetens beslut samt att beslut på en högre nivå alltid skulle vara bindande för en lägre nivå " (s.80) (IE: _låter bekant, fungerar det inte så även i en 'vanlig' demokrati?_)
 
 ## Planer, Femårsplaner
-Kallas även 'Kommandoekonomi'* <p>
+Kallas även 'Kommandoekonomi'* , bygger på 2 principer (1) statligt ägande (2) Kommunistpartiets ledande roll<p>
 
-1. 1926, Sovjets första Femårsplan
+1. 1928-1933 ::  Sovjets första Femårsplan (Beslutad 1926 ) (s.90)
+2. perioden sades avslutas 1932 ...
 
 ## Partikongress och Partiprogrammet
 
@@ -95,6 +96,7 @@ Ingen partikongress på 13 år , mellan 1939-1952 <p>
 3. Förbud mot konkurrerande uppfattningar inom partiet
 
 Förklaring till 2 och 3 är att Lenin fruktade en kontrarevolution liknande den i Frankrike efter 1794 revolution, sedan Robespierre fallit. (s.89) <p> 
+Bucharin förespråkar efter 1924 (Lenins död ) en satsning på medelstora jordbruk som även skull tillåtas producera ett överskott som kunde säljas utomlands (s.89) <p> Stalin föreslår kollektivisering <p>
 
 ### 1934 'Segrarnas kongress'
 -> 17 Partikongressen '**Segrarnas kongress**' <p>
