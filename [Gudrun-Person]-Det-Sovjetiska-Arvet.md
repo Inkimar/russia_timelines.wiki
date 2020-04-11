@@ -37,6 +37,10 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 "1917 skrev Lenin om den nya epok som höll på att inträda, nämligen övergången från monopolkapitalismen till statskapitalism. Han var full av beundran inför den tyska statsstyrda ekonomin under första världskriget." (s.73) <p>
 "Lenin hade Tyskland för ögonen när den så kallade **krigskommunismen** infördes under **inbördeskriget** 1918-1921 " (s.86) <p>
 
+0. 1918-1921 :: Inbördeskriget
+1. 1921 :: matrosupproret i Kronstadt (flottbasen i Finska viken).
+2. 1921-1922 :: Spannmålsbrist, ledde till hungersnöden
+
 **OBS: först 1962** <p>
 " Begreppet '**Den vetenskapliga kommunismen**' introducerades relativt sent i Sovjetunionen. Termen fick vidare spridning efter 1962 då chefsideologen [Michail Suslov](https://sv.wikipedia.org/wiki/Michail_Suslov) (1902-1982) började utveckla denna del i större skala. Från och med år 1963 infördes den vetenskapliga kommunismen som ämne på alla högre utbildningsanstalter i Sovjetunionen" <p>
 
