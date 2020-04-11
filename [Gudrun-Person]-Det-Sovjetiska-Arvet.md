@@ -20,7 +20,14 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 3. feodalismen
 4. kapitalismen 
 5. **kommunismen (vars första stadium är socialismen)**
-"Det är en lag och alla samhällen ska genomgå de olika utvecklingsstadierna - det är inte fråga _om_ utan _när_ det ska ske"
+
+"Det är en lag och alla samhällen ska genomgå de olika utvecklingsstadierna - det är inte fråga _om_ utan _när_ det ska ske" <p>
+
+***
+
+"Därtill kommer, enligt den historiska materialismen, de klassmotsättningar som oundvikligen rått under **konflikten mellan produktivkrafter och produktionsförhållanden** genom historiens lopp " (s.71) <p>
+
+
 
 ## Partiprogrammet
 
