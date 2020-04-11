@@ -48,6 +48,9 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 
 ### 1919 (Första partiprogrammet)
 " Det första partiprogrammet som antogs sedan bolsjevikerna tagit makten i oktober 1917 röstades enhälligt igenom vid den åttonde partikongressen den **22 Mars 1919** " 
+1. utropar proletariatets diktatur (_IE: men detta begrepp förklaras inte närmare av Gudrun_)
+2. proletariatets diktatur ansågs vara **en nödvändighet** på vägen mot det kommunistiska samhället.
+3. programmet betonar att **staten skulle vittra sönder** och att alla nationaliteter skulle sammansmälta när det kommunistiska samhället förverkligats
 
 ### 1961 (Andra partiprogrammet)
 
