@@ -153,19 +153,6 @@ Gorbatjov vid makten. **1986-1990 ** femårsplan <p>
 
 Här finns en ändring " noterades det att '_för att lösa uppgifterna har partiet funnit en länk till att öka den mänskliga faktorns roll_'. Därmed började vetenskapligheten - om än försiktigt - att ifrågasättas <p>
 
-## Gorbatjov 
-"I sin första femårsplan, 1986-1990 " (s.102)
-
-1. Perestrojkan = Omdaning. 'börja med att reformera ekonomin'
-2. Skickar ut kontrollanter, kasserar produkter med dålig kvalitet, leder till missnöje, leder till att arbetare går miste om bonus, de tar till strejkvapnet, Gorbatjov får aldrig med sig industriarbetarna i sina reformförsök.
-3. Alkoholkampanjen, 1985-1988 : Att produktionen av Vodka ska dras ned, den illegala produktionen skulle bekämpas - priserna stiger - skatteinkomsterna minskar.
-
-**Perstrojkan** , 3 viktiga ekonomiska reformer var (s.102)
-1. Inrätta 'Joint Ventures', utländska investerare får äga upp till 49% av företaget. Kaféer , restauranger och frisörer började växa.
-
-1990 , reformekonom [Leonid Abalkin](https://en.wikipedia.org/wiki/Leonid_Abalkin), pläderar för att marknadsekonomi skulle införas redan under de kommande sex åren. <p> 
-
-
 ## Terror
 "Straffarbetsläger fanns även under tsartiden, 1909 ca 21.000 fångar " (s.113)
 
@@ -200,6 +187,20 @@ kulakerna delas in i 3 grupper (s.116, s.117)
 ### 'Terrorhungersnöden' (1932-1933)
 problem efter separatfreden med Tyskland 1918, förlorar stora landområden (s.115) <p>
 'Terrorhungersnöden' (1932-1933) (s.114) <p>
+
+
+## Gorbatjov 
+"I sin första femårsplan, 1986-1990 " (s.102)
+
+1. Perestrojkan = Omdaning. 'börja med att reformera ekonomin'
+2. Skickar ut kontrollanter, kasserar produkter med dålig kvalitet, leder till missnöje, leder till att arbetare går miste om bonus, de tar till strejkvapnet, Gorbatjov får aldrig med sig industriarbetarna i sina reformförsök.
+3. Alkoholkampanjen, 1985-1988 : Att produktionen av Vodka ska dras ned, den illegala produktionen skulle bekämpas - priserna stiger - skatteinkomsterna minskar.
+
+**Perstrojkan** , 3 viktiga ekonomiska reformer var (s.102)
+1. Inrätta 'Joint Ventures', utländska investerare får äga upp till 49% av företaget. Kaféer , restauranger och frisörer började växa.
+
+1990 , reformekonom [Leonid Abalkin](https://en.wikipedia.org/wiki/Leonid_Abalkin), pläderar för att marknadsekonomi skulle införas redan under de kommande sex åren. <p> 
+
 
 
 
