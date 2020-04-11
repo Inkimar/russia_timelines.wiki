@@ -54,6 +54,8 @@ Första partikongressen för de Ryska Socialdemokraterna hölls år 1898 (s.80) 
 1. Delegaterna väljer en **centralkommitté**
 2. centralkommittén väljer sedan en **politbyrå** och ett **sekretariat** 
 
+Politbyrån fungerade som den egentliga regeringen i Sovjetunionen, bestod av ett drygt tiotal ledamöter - så gott som uteslutande män (s.81) . (IE: min anteckning ->en kvinna [Jekaterina Furtseva](https://sv.wikipedia.org/wiki/Jekaterina_Furtseva) )
+
 3 partiprogram under partiets 74 år vid makten (s.75) <p>
 
 Ingen partikongress på 13 år , mellan 1939-1952 <p>
