@@ -68,6 +68,10 @@ Kallas även 'Kommandoekonomi'* , bygger på 2 principer (1) statligt ägande (2
 
 "Oljepriset sjönk kraftigt i början av 1980-talet " (s.92) - början till fallet, samma som 'Kragh' <p>
 
+### Gosplan
+Bildas 1921, Ekonomins planerades av ett antal centrala myndigheter , den främsta var Gosplan <p>
+1. Gosstroj - Byggnader
+2. Gossnab - Materiell och Teknisk försörjning 
 
 ## Partikongress och Partiprogrammet
 
