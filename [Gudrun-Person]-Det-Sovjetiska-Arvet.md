@@ -162,7 +162,8 @@ https://sv.wikipedia.org/wiki/Sovjetunionen
 
 # Stora projekt
 
-1. Kraftverksbygget vid [Dnepr](https://en.wikipedia.org/wiki/Dnieper_Hydroelectric_Station) , invigs 1932 (arbetet leds av den amerikanske ingenjören [Hugh Cooper](https://en.wikipedia.org/wiki/Hugh_Lincoln_Cooper) )
+1. Kraftverksbygget vid [Dnepr](https://en.wikipedia.org/wiki/Dnieper_Hydroelectric_Station) , invigs 1932 (arbetet leds av den amerikanske ingenjören [Hugh Cooper](https://en.wikipedia.org/wiki/Hugh_Lincoln_Cooper) ) (s.98)
+
 # Begrepp
 
 1. SUKP ->  Sovjetunionens kommunistiska parti
