@@ -230,4 +230,5 @@ https://sv.wikipedia.org/wiki/Sovjetunionen
 4. 'Kulaki' -> påstådd rika bönder (s.116)
 
 # Böcker som nämns
-1. Att bryta med Moskva (s.96)  ( http://libris.kb.se/bib/7246984 )
+1. 'Att bryta med Moskva' (s.96)  ( http://libris.kb.se/bib/7246984 )
+2. 'Byn vid floden Irtysj' (s.118) [Sergey Zalygin](https://en.wikipedia.org/wiki/Sergey_Zalygin)
