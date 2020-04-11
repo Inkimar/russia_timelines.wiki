@@ -12,7 +12,14 @@ Inleds med citatet "_I marxismens namn offrade de vartenda moraliskt värde med 
 
 s.70 - "Redan här visar sig ett av ideologins mer framträdande drag -**dess vetenskapliga anspråk**, något som ofta framhölls som den stora skillnaden - och stora fördelen - gentemot det kapitalistiska systemet " , "leder i sin tur att oliktänkande, så kallade dissidenter, sades  **företräda 'falska' idéer** " <p>
 
-utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard)
+utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard) <p>
+
+"**Historiska materialismens grundteser**. Enligt denna syn finns det 5 utvecklingsstadier i mänsklighetens historia"
+1. Ursamhället
+2. slavägarsamhället
+3. feodalismen
+4. kapitalismen 
+5. kommunismen (vars första stadium är socialismen)
 
 ## Partiprogrammet
 
