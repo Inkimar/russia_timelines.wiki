@@ -18,5 +18,7 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 
 ### Tredje partiprogrammet från 1986
 
+Här finns en ändring " noterades det att '_för att lösa uppgifterna har partiet funnit en länk till att öka den mänskliga faktorns roll_'. Därmed började vetenskapligheten - om än försiktigt - att ifrågasättas <p>
+
 # Kap. 4 
 (s. 139-179, 40 sidor)
