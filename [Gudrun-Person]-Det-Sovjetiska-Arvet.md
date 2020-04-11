@@ -37,9 +37,11 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 "1917 skrev Lenin om den nya epok som höll på att inträda, nämligen övergången från monopolkapitalismen till statskapitalism. Han var full av beundran inför den tyska statsstyrda ekonomin under första världskriget." (s.73) <p>
 "Lenin hade Tyskland för ögonen när den så kallade **krigskommunismen** infördes under **inbördeskriget** 1918-1921 " (s.86) <p>
 
-0. 1918-1921 :: Inbördeskriget
-1. 1921 :: matrosupproret i Kronstadt (flottbasen i Finska viken).
-2. 1921-1922 :: Spannmålsbrist, ledde till hungersnöden
+1. 1918 :: Freden med Tyskland (gick med på landöverträdelse : Ukraina och Ryssland lämnas)
+2. 1918-1921 :: Inbördeskriget
+3. 1921 :: matrosupproret i Kronstadt (flottbasen i Finska viken).
+4. 1921 :: NEP , den Nya Ekonomiska Politiken införs
+5. 1921-1922 :: Spannmålsbrist, ledde till hungersnöden
 
 **OBS: först 1962** <p>
 " Begreppet '**Den vetenskapliga kommunismen**' introducerades relativt sent i Sovjetunionen. Termen fick vidare spridning efter 1962 då chefsideologen [Michail Suslov](https://sv.wikipedia.org/wiki/Michail_Suslov) (1902-1982) började utveckla denna del i större skala. Från och med år 1963 infördes den vetenskapliga kommunismen som ämne på alla högre utbildningsanstalter i Sovjetunionen" <p>
@@ -82,6 +84,15 @@ Ingen partikongress på 13 år , mellan 1939-1952 <p>
 "Baserat på det nya programmet skrev [Nikolaj Bucharin](https://sv.wikipedia.org/wiki/Nikolaj_Bucharin)* tillsammans med [Jevgenij Preobrazjenskij](https://sv.wikipedia.org/wiki/Jevgenij_Preobrazjenskij) en pedagogisk bok , **Kommunismens ABC** , som användes i utbildningssyfte, främst för partifunktionärer. Den utkom även på svenska 1921, då med titeln [Kommunismens ABCD](https://www.marxists.org/svenska/bucharin/1920/bolsjevism.htm)
 
 *[Natt Klockan tolv på dagen](https://sv.wikipedia.org/wiki/Natt_klockan_tolv_p%C3%A5_dagen_(roman)) av A. Koestler 
+
+### 1921 'NEP'
+-> 10 partikongressen 'NEP' införs <p>
+
+1. NEP :: "Jordbruk och småföretag tilläts agera inom marknadens ramar" (s.89)
+2. Förbud mot andra partier utom Bolsjevikpartiet
+3. Förbud mot konkurrerande uppfattningar inom partiet
+
+Förklaring till 2 och 3 är att Lenin fruktade en kontrarevolution liknande den i Frankrike efter 1794 revolution, sedan Robespierre fallit. <p> 
 
 ### 1934 'Segrarnas kongress'
 -> 17 Partikongressen '**Segrarnas kongress**' <p>
