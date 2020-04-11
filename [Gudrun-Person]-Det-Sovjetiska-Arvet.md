@@ -60,12 +60,13 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 Kallas även 'Kommandoekonomi'* , bygger på 2 principer (1) statligt ägande (2) Kommunistpartiets ledande roll<p>
 
 **Sovchoser** , Statlig ägda enheter <p>
-**Kolchoser** , Kollektivt drivna enheter <p>
+**Kolchoser** , Kollektivt drivna enheter (kollektivjordbruk) <p>
 
 
 1. 1928-1933 ::  Sovjets första Femårsplan (Beslutad 1926 ) (s.90)
 2. perioden sades avslutas 1932 ...
 
+"Oljepriset sjönk kraftigt i början av 1980-talet " (s.92) - början till fallet, samma som 'Kragh' <p>
 
 
 ## Partikongress och Partiprogrammet
