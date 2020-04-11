@@ -14,7 +14,7 @@ s.70 - "Redan här visar sig ett av ideologins mer framträdande drag -**dess ve
 
 utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard) <p>
 
-"**Historiska materialismens grundteser**. Enligt denna syn finns det 5 utvecklingsstadier i mänsklighetens historia"
+"**Historiska materialismens grundteser**. Enligt denna syn finns det **5 utvecklingsstadier** i mänsklighetens historia"
 1. Ursamhället
 2. slavägarsamhället
 3. feodalismen
