@@ -45,6 +45,11 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 5. 1921-1922 :: Spannmålsbrist, ledde till hungersnöden
 6. 1924 :: Lenin dör
 
+### 1918-1921 Inbördeskriget
+Gudrun Person förklarar den utländska interventionen på följande sätt, tsarregimen och skulderna <p> 
+
+"Inbördeskriget och den utländska interventionen 1919. Den vita sida ... hade fått bistånd av trupper från England,  Frankrike, Japan och förenta staterna, dvs. **länder som hade krav på den gamla tsarregimens för obetalda skulder** " (s.101) <p>
+
 **OBS: först 1962** <p>
 " Begreppet '**Den vetenskapliga kommunismen**' introducerades relativt sent i Sovjetunionen. Termen fick vidare spridning efter 1962 då chefsideologen [Michail Suslov](https://sv.wikipedia.org/wiki/Michail_Suslov) (1902-1982) började utveckla denna del i större skala. Från och med år 1963 infördes den vetenskapliga kommunismen som ämne på alla högre utbildningsanstalter i Sovjetunionen" <p>
 
@@ -131,8 +136,14 @@ Bucharin förespråkar efter 1924 (Lenins död ) en satsning på medelstora jord
 
 ### 1986 (Tredje partiprogrammet)
 **27 partikongressen** <p>
+Gorbatjov vid makten.
 
 " Det sista partiprogrammet antogs i mars 1986 vid den 27 partikongressen. Där beskrivs att det är en reviderad version av 1961 års program, inte ett nytt program. Detta var viktigt för kontinuiteten" <p>
+
+1. 1986-1990 
+
+
+
 
 1. 'Målet är alltid utopiskt'
 2. 'en stat inte längre behövdes'
@@ -142,7 +153,19 @@ Bucharin förespråkar efter 1924 (Lenins död ) en satsning på medelstora jord
 
 Här finns en ändring " noterades det att '_för att lösa uppgifterna har partiet funnit en länk till att öka den mänskliga faktorns roll_'. Därmed började vetenskapligheten - om än försiktigt - att ifrågasättas <p>
 
+## Gorbatjov 
+"I sin första femårsplan, 1986-1990 " (s.102)
+
+1. Perestrojkan = Omdaning. 'börja med att reformera ekonomin'
+2. Skickar ut kontrollanter, kasserar produkter med dålig kvalitet, leder till missnöje, leder till att arbetare går miste om bonus, de tar till strejkvapnet, Gorbatjov får aldrig med sig industriarbetarna i sina reformförsök.
+3. Alkoholkampanjen, 1985-1988 : Att produktionen av Vodka ska dras ned, den illegala produktionen skulle bekämpas - priserna stiger - skatteinkomsterna minskar.
+
+**Perstrojkan** , 3 viktiga ekonomiska reformer var
+1. Inrätta 'Joint Ventures', utländska investerare får äga upp till 49% av företaget.
+
+
 ## Terrorn 1936-1938
+
 
 # Kap. 4 
 (s. 139-179, 40 sidor)
