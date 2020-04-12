@@ -5,9 +5,9 @@ http://slav.su.se/slavinstforum/viewtopic.php?f=23&t=3538
  
 Kragh, Martin, Rysslands historia. Från Alexander II till Vladimir Putin, 2014 <p>
 Ska läsas
-# [checkbox:unchecked] kapitel 1
-# [checkbox:unchecked] kapitel 2
-# [checkbox:checked] kapitel 6
+- [ ] kapitel 1
+- [ ] kapitel 2
+- [x] kapitel 6
 
 # 20 Mars, kapitel 1-2 (överlappar delvis Hosking)
 
