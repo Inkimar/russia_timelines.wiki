@@ -274,9 +274,11 @@ https://gmig.ru/en/
 ## 'Bostadsformerna'
 
 **Kommunalkan**, "en av de mest betydelsefulla sovjetiska bostadsformerna var kommunalkan, en konstruktion med ett litet rum i en större lägenhet som delades av andra familjer där toalett och kök var gemensamma för alla. " (s.143) <p>
- 
+ "I varje hus fanns den så kallade fastighetsstyrelsen ... maktutövning på lokal nivå " <p>
+
 1. Ilja Utechin, rysk forskare (s.143)
 2. [Svetlana Boym](https://web.archive.org/web/20200412142615/https://faculty.slavic.fas.harvard.edu/svetlana-boym/home) , - kommunalkan -> "En hörnsten i den sovjetiska civilisationen" (s.144)
+3. [Lidija Ginzburg](https://sv.wikipedia.org/wiki/Lidija_Ginzburg) , litteraturhistoriker och författare
 
 
 
@@ -313,3 +315,7 @@ https://sv.wikipedia.org/wiki/Sovjetunionen
 7. Jefrosinja Kernovskaja , teckningar. ( Ingen wiki-sida)
 8 [Anna Achmatova](https://sv.wikipedia.org/wiki/Anna_Achmatova) poet (s.131)
 9. 'Gulag arkipelagen' av [Aleksandr Solzjenitsyn](https://sv.wikipedia.org/wiki/Aleksandr_Solzjenitsyn)
+10. 'En hunds hjärta' el  'Hundhjärtat' (ryska: Собачье сердце Sobatje serdtse) av Bulgakov (s.145)
+
+*hund = собака (sobaka)
+*hjärta = сердце (serdtse)
