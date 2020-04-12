@@ -57,9 +57,10 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 17. 1962 :: Aleksandr Solzjenitsyns banbrytande lägerskildring 'En dag i Ivan Denisovitjs liv' publicers
 18. 1964 :: **Chrusjtjov tvingas från makten** (Chrusjtjov dör 1971)
 19. 1964 :: **Brezjnev tar över**
-19. 1984 :: 11 Mars 1985, **Gorbatjov** utses till partiets generalsekreterare (s.157) 'glasnost'
-20. 1986 :: 26 april 1986, Kärnkraftsolyckan i **Tjernobyl** (offentligt den 6maj ) (s.153)
-
+20. 1977 :: Brezjnev-konstitutionen antags (**Artikel 6**, partiets roll stärks)
+21. 1984 :: 11 Mars 1985, **Gorbatjov** utses till partiets generalsekreterare (s.157) 'glasnost'
+22. 1986 :: 26 april 1986, Kärnkraftsolyckan i **Tjernobyl** (offentligt den 6maj ) (s.153)
+23. 1990 :: mars 1990, Gorbatjov, **Artikel 6 upphävs**, och Gorbatjov lanserar **begreppet 'Socialistisk rättsstat'**
 
 ### 1918-1921 Inbördeskriget
 Gudrun Person förklarar den utländska interventionen på följande sätt, tsarregimen och skulderna <p> 
@@ -114,7 +115,7 @@ Första partikongressen för de Ryska Socialdemokraterna hölls år 1898 (s.80) 
 **Centralkommitténs sekretariat** bestod av ett dussin personer med specifika ansvarsområden och blev ett av de mest inflytelserika organen inom partiet <p>
 
 3 partiprogram under partiets 74 år vid makten (s.75) <p>
-
+Artikel 6
 Ingen partikongress på 13 år , mellan 1939-1952 <p>
 
 "Å ena sidan präglades marxism-leninismen av determinism, å den andra av individualism där Lenin intog en särställning. Denna 'ideologiska paradox' kunde inte ens de skickligaste partiideologerna lösa " (s.85) <p>
@@ -313,6 +314,8 @@ https://gmig.ru/en/
 1. 1924 Första konstitutionen 
 2. 1977, ny konstitutionen, **Brezjnev-konstitutionen** som något utökade de medborgerliga rättigheterna men framför allt stärkte partiets roll genom **Artikel nr 6** 
 3. "viktigt beslut, som också kom att att spela en central roll i samband med Sovjetunionens upplösning, var författandet av den nya konstitutionen som antogs" (s.164)
+4. Artikel 6, sidan 165.
+
 
 # Sovjetunionens Ledare
 https://sv.wikipedia.org/wiki/Sovjetunionen
