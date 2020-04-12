@@ -53,8 +53,10 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 12. 1941 :: 22 juni 1941, Tyska invasionen av Sovjetunionen ('**Det Stora Fosterländska Kriget**')
 13. 1953 :: **Stalin dör**
 14. 1953 :: Gulag, uppskattningsvis 5.250.000 människor fast i Gulag. (då var Gulag som störs) (s.131)
-15. 1956 :: Chrusjtjovs 'hemliga tal' - Gör upp med Stalinkulten
-20. 1986 :: 26 april 1986, Kärnkraftsolyckan i Tjernobyl (offentligt den 6maj ) (s.153)
+15. 1956 :: **Chrusjtjovs** 'hemliga tal' - Gör upp med Stalinkulten - 'Töväder' 
+17. 1962 :: Aleksandr Solzjenitsyns banbrytande lägerskildring 'En dag i Ivan Denisovitjs liv' publicers
+19. 1984 :: 11 Mars 1985, **Gorbatjov** utses till partiets generalsekreterare (s.157) 'glasnost'
+20. 1986 :: 26 april 1986, Kärnkraftsolyckan i **Tjernobyl** (offentligt den 6maj ) (s.153)
 
 
 ### 1918-1921 Inbördeskriget
@@ -292,6 +294,13 @@ https://gmig.ru/en/
 
 **Arv?** "Det var för övrigt just ur nomenklaturan som de s.k. nyrika ryssarnas växte fram på 1990-talet när Ryssland skulle bli en marknadsekonomi" (s.149) <p>
 
+## Livet på skuggsidan
+1. Organiserad brottslighet rötter i Gulag, slutet av 70-talet, ligor av 'vory-v-zakone' (tjuvar i lagen)
+2. Miljöförstöring : (1) Tjernobyl,
+3. Miljöförstöring : (2) [Karatjajsjön](https://sv.wikipedia.org/wiki/Karatjajsj%C3%B6n) , släpptes radioaktivt avfall under en 10-års period (1951-1961) 
+4. Miljöförstöring : (3) 1957, [Kysjtym,](https://sv.wikipedia.org/wiki/Majak) förvaringsplats för kärnavfall, kylningssystem bröt ihop
+5. Bajkal-sjön , förorenad av cellulosafabrik
+
 # Sovjetunionens Ledare
 https://sv.wikipedia.org/wiki/Sovjetunionen
 
@@ -329,7 +338,8 @@ https://sv.wikipedia.org/wiki/Sovjetunionen
 7. Jefrosinja Kernovskaja , teckningar. ( Ingen wiki-sida)
 8 [Anna Achmatova](https://sv.wikipedia.org/wiki/Anna_Achmatova) poet (s.131)
 9. 'Gulag arkipelagen' av [Aleksandr Solzjenitsyn](https://sv.wikipedia.org/wiki/Aleksandr_Solzjenitsyn)
-10. 'En hunds hjärta' el  'Hundhjärtat' (ryska: Собачье сердце Sobatje serdtse) av Bulgakov (s.145)
+11. 'En dag i Ivan Denisovitjs liv', Aleksandr Solzjenitsyn
+12. 'En hunds hjärta' el  'Hundhjärtat' (ryska: Собачье сердце Sobatje serdtse) av Bulgakov (s.145)
 
 *hund = собака (sobaka)
 *hjärta = сердце (serdtse)
