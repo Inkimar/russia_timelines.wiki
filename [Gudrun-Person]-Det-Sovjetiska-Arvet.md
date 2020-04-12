@@ -48,7 +48,8 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 7. 1924 :: **Lenin dör**
 8. 1929 :: 27 december 1929 beordrad Stalin 'Likvidering av kulakerna som klass' (s.116)
 9. 1939 :: 1 september 1939, Andra världskriget inleddes
-9. 1941 :: 22 juni 1941, Tyska invasionen av Sovjetunionen ('**Det Stora Fosterländska Kriget**')
+10. 1939 :: 23 augusti 1939, Molotov-Ribbentroppakten (Mellan Sovjet och Tyskland, i ett hemligt tilläggsprotokoll .. ) 
+11. 1941 :: 22 juni 1941, Tyska invasionen av Sovjetunionen ('**Det Stora Fosterländska Kriget**')
 
 ### 1918-1921 Inbördeskriget
 Gudrun Person förklarar den utländska interventionen på följande sätt, tsarregimen och skulderna <p> 
