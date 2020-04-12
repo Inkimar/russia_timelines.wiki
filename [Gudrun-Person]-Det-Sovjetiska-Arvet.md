@@ -48,8 +48,9 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 7. 1924 :: **Lenin dör**
 8. 1929 :: 27 december 1929 beordrad Stalin 'Likvidering av kulakerna som klass' (s.116)
 9. 1939 :: 1 september 1939, Andra världskriget inleddes
-10. 1939 :: 23 augusti 1939, Molotov-Ribbentroppakten (Mellan Sovjet och Tyskland, i ett hemligt tilläggsprotokoll .. ) 
+10. 1939 :: 23 augusti 1939, Molotov-Ribbentroppakten (i ett hemligt tilläggsprotokoll delades Europa upp) 
 11. 1941 :: 22 juni 1941, Tyska invasionen av Sovjetunionen ('**Det Stora Fosterländska Kriget**')
+
 
 ### 1918-1921 Inbördeskriget
 Gudrun Person förklarar den utländska interventionen på följande sätt, tsarregimen och skulderna <p> 
@@ -82,6 +83,12 @@ Kallas även 'Kommandoekonomi'* , bygger på 2 principer (1) statligt ägande (2
 2. perioden sades avslutas 1932 ...
 
 "Oljepriset sjönk kraftigt i början av 1980-talet " (s.92) - början till fallet, samma som 'Kragh' <p>
+
+### Deportationer, 1937-> 1944
+
+"Från stillhavsområdet till Centralasien deporterades 1937 samtliga där bosatta koreaner (172000)" (s.129) <p>
+"Mellan augusti 1941 och juni 1942 förflyttades 1.209.430 tyskar till Kazakstan och Sibirien huvudsakligen från Volgaområdet" <p>
+"1943-1944 berörde Tjetjener, ingusjer, krimtatarer, karatjajer, balkarer och kalmucker som fördes till Kazakstan, Uzbekistan, Kirgizien och Sibiren" .... <p> 
 
 ### Gosplan
 Bildas 1921, Ekonomins planerades av ett antal centrala myndigheter , den främsta var Gosplan <p>
@@ -263,3 +270,4 @@ https://sv.wikipedia.org/wiki/Sovjetunionen
 2. 'Byn vid floden Irtysj' (s.118) [Sergey Zalygin](https://en.wikipedia.org/wiki/Sergey_Zalygin)
 3. 'Vägen genom stalins läger' (s.125) [Pjotr Jarkir](Pjotr_Ionowitsch_Jakir)
 5. 'Berättelser från Kolyma' / 'Skovelmästaren' [Varlam Sjalamov](https://sv.wikipedia.org/wiki/Varlam_Sjalamov) (s.126)
+6. 'Ett Gyllene moln över Kaukasus' av Anatolij Pristavkin (finns på svenska, IE: Köpt) (s.129)
