@@ -392,5 +392,5 @@ En uppsjö av böcker kommer (S.166,167)
 
 # Film
 
-1. 'Moskva tror inte på tårar' (https://sovietmoviesonline.com/comedy/2-moskva-slezam-ne-verit.html)
+1. 'Moskva tror inte på tårar' (https://web.archive.org/web/20191130212427/https://sovietmoviesonline.com/comedy/2-moskva-slezam-ne-verit.html)
 2. 'Botgöring' , första av 'Glasnostfilmerna' av [Tengiz_Abuladze ](https://sv.wikipedia.org/wiki/Tengiz_Abuladze) en skarp uppgörelse med Stalin och Berija
