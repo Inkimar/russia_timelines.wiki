@@ -271,6 +271,13 @@ https://gmig.ru/en/
 
 "Aldrig publicerade verk av Anna Achmatova, Osip Mandelstam, Boris Pasternak, Aleksandr Solzjenitsyn"
 
+## 'Bostadsformerna'
+
+**Kommunalkan**, "en av de mest betydelsefulla sovjetiska bostadsformerna var kommunalkan, en konstruktion med ett litet rum i en större lägenhet som delades av andra familjer där toalett och kök var gemensamma för alla. " (s.143) <p>
+ 
+1. Ilja Utechin, rysk forskare (s.143)
+2. [Svetlana Boym](https://web.archive.org/web/20200412142615/https://faculty.slavic.fas.harvard.edu/svetlana-boym/home) , - kommunalkan -> "En hörnsten i den sovjetiska civilisationen" (s.144)
+
 
 
 # Sovjetunionens Ledare
