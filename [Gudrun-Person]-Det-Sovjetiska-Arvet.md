@@ -156,6 +156,7 @@ Bucharin förespråkar efter 1924 (Lenins död ) en satsning på medelstora jord
 2. "Partiprogrammet antogs vid den 22 partikongressen den 31 Oktober 1961" (s.77)
 3. "beslutet överskuggas av av diskussionerna om Stalins brott och 'partiets fiender' "
 
+### 1977 - en ny konstitution 
 ### 1986-kongress (Tredje partiprogrammet)
 **27 partikongressen** <p>
 Gorbatjov vid makten. **1986-1990 ** femårsplan <p>  
@@ -302,6 +303,16 @@ https://gmig.ru/en/
 3. Miljöförstöring : (2) [Karatjajsjön](https://sv.wikipedia.org/wiki/Karatjajsj%C3%B6n) , släpptes radioaktivt avfall under en 10-års period (1951-1961) 
 4. Miljöförstöring : (3) 1957, [Kysjtym,](https://sv.wikipedia.org/wiki/Majak) förvaringsplats för kärnavfall, kylningssystem bröt ihop
 5. Bajkal-sjön , förorenad av cellulosafabrik
+
+## Reformer och åter reformer (s.157)
+**Leonid Brezjnev** långa tid vid makten (1964-1982, 18år) "kännetecknas av stabilitet och ekonomisk stagnation. Hans tid har kallats 'neo-stalinistisk' eftersom repressionen mot oliktänkande skärptes och det blev omöjligt att öppet kritisera Stalin." (s.163) <p>
+"Joseph Brodsky inför rätta 1964 för 'parasitism' , 24 år gammal, han fick 5 års straffarbete " <p>
+"Brezjnev försökte tillsammans med premiärminister Kosygin med att ekonomiskt reformera systemet, en försiktig decentralisering, reformen genomfördes inte fullt ut och den avsedda flexibiliteten och effektiviteten kom aldrig tills stånd" (s.164) <p>
+"När Gorbatjov senare skulle försöka reformera den sovjetiska ekonomin användes ofta Kosygins namn" <p>
+
+1. 1924 Första konstitutionen 
+2. 1977, ny konstitutionen, **Brezjnev-konstitutionen** som något utökade de medborgerliga rättigheterna men framför allt stärkte partiets roll genom **Artikel nr 6** 
+3. "viktigt beslut, som också kom att att spela en central roll i samband med Sovjetunionens upplösning, var författandet av den nya konstitutionen som antogs" (s.164)
 
 # Sovjetunionens Ledare
 https://sv.wikipedia.org/wiki/Sovjetunionen
