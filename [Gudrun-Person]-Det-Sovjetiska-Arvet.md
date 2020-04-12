@@ -52,6 +52,7 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 11. 1941 :: 22 juni 1941, Tyska invasionen av Sovjetunionen ('**Det Stora Fosterländska Kriget**')
 12. 1953 :: **Stalin dör**
 13. 1953 :: Gulag, uppskattningsvis 5.250.000 människor fast i Gulag. (då var Gulag som störs) (s.131)
+14. 1956 :: Chrustjovs 'hemliga tal' - Gör upp med Stalinkulten
 
 
 ### 1918-1921 Inbördeskriget
@@ -236,6 +237,8 @@ kan sägas ha 4 förklaringsmodeller.
 3. Ekonomiska (att arbetskraften inte kostade något)
 4. Kaotiska
 
+andra forskare, exempelvis [Martin Malia](https://en.wikipedia.org/wiki/Martin_Malia) <p>
+" Det är belagt att Lenin och Stalin spelade en viktig och pådrivande roll när det gäller att använda terrror som vapen mot den egna befolkningen" (s.135)
 ## Gorbatjov 
 "I sin första femårsplan, 1986-1990 " (s.102)
 
@@ -287,3 +290,4 @@ https://sv.wikipedia.org/wiki/Sovjetunionen
 6. 'Ett Gyllene moln över Kaukasus' av Anatolij Pristavkin (finns på svenska, IE: Köpt) (s.129)
 7. Jefrosinja Kernovskaja , teckningar. ( Ingen wiki-sida)
 8 [Anna Achmatova](https://sv.wikipedia.org/wiki/Anna_Achmatova) poet (s.131)
+9. 'Gulag arkipelagen' av [Aleksandr Solzjenitsyn](https://sv.wikipedia.org/wiki/Aleksandr_Solzjenitsyn)
