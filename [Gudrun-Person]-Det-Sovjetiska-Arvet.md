@@ -237,8 +237,12 @@ kan sägas ha 4 förklaringsmodeller.
 3. Ekonomiska (att arbetskraften inte kostade något)
 4. Kaotiska
 
-andra forskare, exempelvis [Martin Malia](https://en.wikipedia.org/wiki/Martin_Malia) <p>
-" Det är belagt att Lenin och Stalin spelade en viktig och pådrivande roll när det gäller att använda terrror som vapen mot den egna befolkningen" (s.135)
+Andra forskare, exempelvis [Martin Malia](https://en.wikipedia.org/wiki/Martin_Malia) <p>
+" Det är belagt att Lenin och Stalin spelade en viktig och pådrivande roll när det gäller att använda terrror som vapen mot den egna befolkningen" (s.135) <p>
+
+**Arv** <p>
+Anatoly Pristavkin (https://en.wikipedia.org/wiki/Anatoly_Pristavkin), orförande för benådningskommission  ... att år 2010 fanns det 1 miljon fångar . "Detta arv - att döma och låsa in - är ett arv från Gulag, menade Pristavkin" <p>
+
 ## Gorbatjov 
 "I sin första femårsplan, 1986-1990 " (s.102)
 
