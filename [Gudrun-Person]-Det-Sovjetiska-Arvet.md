@@ -273,3 +273,4 @@ https://sv.wikipedia.org/wiki/Sovjetunionen
 5. 'Berättelser från Kolyma' / 'Skovelmästaren' [Varlam Sjalamov](https://sv.wikipedia.org/wiki/Varlam_Sjalamov) (s.126)
 6. 'Ett Gyllene moln över Kaukasus' av Anatolij Pristavkin (finns på svenska, IE: Köpt) (s.129)
 7. Jefrosinja Kernovskaja , teckningar. ( Ingen wiki-sida)
+8 [Anna Achmatova](https://sv.wikipedia.org/wiki/Anna_Achmatova) poet (s.131)
