@@ -202,7 +202,9 @@ Säkerhetstjänsten dåvarande chef **Nikolaj Jezjov** döms till döden 1940 <p
 3. verkställighetsordern **nr 0047** , 259.340 personer skulle gripas och 72.950 av dem skjutas (s.121)
 4. (s.125) Räknar upp arresteringssiffror för militären.
 
-[order 0047 , NKVD](https://en.wikipedia.org/wiki/NKVD_Order_No._00447) 
+[order 0047 , NKVD](https://en.wikipedia.org/wiki/NKVD_Order_No._00447) <p>
+
+1936 fanns 24.000 officiellt registrerade präster. 1941 var siffran 5.665 (s.125) <p>
 
 ### 'Terrorhungersnöden' (1932-1933)
 problem efter separatfreden med Tyskland 1918, förlorar stora landområden (s.115) <p>
@@ -257,3 +259,4 @@ https://sv.wikipedia.org/wiki/Sovjetunionen
 1. 'Att bryta med Moskva' (s.96)  ( http://libris.kb.se/bib/7246984 )
 2. 'Byn vid floden Irtysj' (s.118) [Sergey Zalygin](https://en.wikipedia.org/wiki/Sergey_Zalygin)
 3. 'Vägen genom stalins läger' (s.125) [Pjotr Jarkir](Pjotr_Ionowitsch_Jakir)
+5. 'Berättelser från Kolyma' / 'Skovelmästaren' [Varlam Sjalamov](https://sv.wikipedia.org/wiki/Varlam_Sjalamov) (s.126)
