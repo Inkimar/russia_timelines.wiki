@@ -270,10 +270,12 @@ Gorbatjovs reformer vilade på 3 pelare.
 "var från början ett oklart begrepp" (s.166) <p>
 1. Inrätta 'Joint Ventures', utländska investerare får äga upp till 49% av företaget. Kaféer , restauranger och frisörer började växa.
 
-**Glasnost** , "Det rådde inga tvivel om vad glasnost innebar: öppenhet, genomskinlighet, tillgång till information om verkliga förhållandena" (s.166) inte ett nytt begrepp i rysk/sovjetisk historia, det hade använts av tsar Alexander II:s reformer på 1860- och 1870-talen, senare använde Stalin ordet för sina syften <b>
+**Glasnost** , "Det rådde inga tvivel om vad glasnost innebar: öppenhet, genomskinlighet, tillgång till information om verkliga förhållandena" (s.166) inte ett nytt begrepp i rysk/sovjetisk historia, det hade använts av tsar Alexander II:s reformer på 1860- och 1870-talen, senare använde Stalin ordet för sina syften <p>
+Glasnostpolitiken, gör att dämmarna brister, tidningarna börjar skriva om olyckor, statistik över barnadödlighet etc (s.167) <p>
 
 **Demokratizatsija** , År 1987, möjlighet att nominera 2 kandidater till verkställande funktioner i partiet. (s.166) <p>
 
+För Gorbatjov var Kärnkraftsolyckan i **Tjernobyl** avgörande för Sovjetunionens öde, det vill säga att den olyckan fällde systemet (s.167) <p>
 
 
 1990 , reformekonom [Leonid Abalkin](https://en.wikipedia.org/wiki/Leonid_Abalkin), pläderar för att marknadsekonomi skulle införas redan under de kommande sex åren. <p> 
@@ -371,9 +373,15 @@ https://sv.wikipedia.org/wiki/Sovjetunionen
 11. 'En dag i Ivan Denisovitjs liv', Aleksandr Solzjenitsyn
 12. 'En hunds hjärta' el  'Hundhjärtat' (ryska: Собачье сердце Sobatje serdtse) av Bulgakov (s.145)
 
+**Böcker som kommer efter 1986, Glasnost** <p>
+En uppsjö av böcker kommer (S.166,167) 
+
+1. Arbats barn av [Anatolij Rybakov](https://sv.wikipedia.org/wiki/Anatolij_Rybakov) om stalinismens hårdnande grepp under det tidiga 30-talet
+
 *hund = собака (sobaka)
 *hjärta = сердце (serdtse)
 
 # Film
 
 1. 'Moskva tror inte på tårar' (https://sovietmoviesonline.com/comedy/2-moskva-slezam-ne-verit.html)
+2. 'Botgöring' , första av 'Glasnostfilmerna' av [Tengiz_Abuladze ](https://sv.wikipedia.org/wiki/Tengiz_Abuladze) en skarp uppgörelse med Stalin och Berija
