@@ -61,6 +61,9 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 21. 1984 :: 11 Mars 1985, **Gorbatjov** utses till partiets generalsekreterare (s.157) 'glasnost'
 22. 1986 :: 26 april 1986, Kärnkraftsolyckan i **Tjernobyl** (offentligt den 6maj ) (s.153)
 23. 1990 :: mars 1990, Gorbatjov, **Artikel 6 upphävs**, och Gorbatjov lanserar **begreppet 'Socialistisk rättsstat'**
+24. 1990 :: 15 mars 1990, Gorbatjov väljs av kongressen till Sovjetunionens president
+25. 1990 :: 18-21 augusti 1991, kuppförsök mot Gorbatjov 
+25. 1991 :: 25 december 1991, avgick som president i en stat som upphört att existera 
 
 ### 1918-1921 Inbördeskriget
 Gudrun Person förklarar den utländska interventionen på följande sätt, tsarregimen och skulderna <p> 
@@ -147,8 +150,9 @@ Bucharin förespråkar efter 1924 (Lenins död ) en satsning på medelstora jord
 
 ### 1956-kongress (Chrustjovs 'hemliga tal')
 -> 20 Partikongressen 'hemliga tal' <p>
-"Det var vid den tjugonde partikongressen 1956 som Chrustjov höll sitt så kallade hemliga tal som ledde till uppgörelsen med Stalinkulten"
+"Det var vid den tjugonde partikongressen 1956 som Chrustjov höll sitt så kallade hemliga tal som ledde till uppgörelsen med Stalinkulten" <p>
 
+"Chrustjovs antireligiösa kampanj i slutet av 1950-talet som nådde kulmen 1961" (s.169) <p>
 
 ### 1961-kongress (Andra partiprogrammet)
 **22 partikongressen** <p>
@@ -332,6 +336,11 @@ mars 1990, Gorbatjov, Artikel 6 upphävs, och Gorbatjov lanserar begreppet 'Soci
 3. "viktigt beslut, som också kom att att spela en central roll i samband med Sovjetunionens upplösning, var författandet av den nya konstitutionen som antogs" (s.164)
 4. Artikel 6, sidan 165.
 
+## Militära nedskärningar (S.170-172)
+
+1. 1985 bestod de sovjetiska väpnade styrkorna av 5.3 miljoner man
+2. 1987 nedskärningar av medeldistansrobotar i Europa (s.171)
+2. 1991 knappt 4 miljoner man.
 
 # Sovjetunionens Ledare
 https://sv.wikipedia.org/wiki/Sovjetunionen
