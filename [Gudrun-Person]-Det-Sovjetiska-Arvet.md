@@ -180,8 +180,8 @@ kulakerna delas in i 3 grupper (s.116, s.117)
 
 'Trojki' -> specialdomstrolar - tremannanämnder (s.110)
 
-### 'Den stora Terrorn' (1936-1938)
-'Den stora Terrorn' (1936-1938) (s.119) <p>
+### 'Den stora Terrorn' (1936-1938) - det gamla gardet 
+Den stora Terrorn  (1936-1938) (s.119) <p>
 - kallas den stora terrorn av både utländska och sedermera av ryska forskare. <p>
 "Den har dokumenterats väl, kanske inte minst därför att terrorn nu riktas mot den gamla bolsjevikiska partieliten, militärledningen och intelligentsian " (s.119) <p> 
 
@@ -192,6 +192,16 @@ Skådeprocesser i Moskva; 54 inför rätta, 47 döms till döden (s.119)
 1. 1936 Augusti
 2. 1937 Januari
 3. 1938 Mars  
+
+Säkerhetstjänsten dåvarande chef **Nikolaj Jezjov** döms till döden 1940 <p>
+
+'dvojkor' eller 'trojkor' bestod av 2 reps. 3 personer. Först hade de rätt att avkunna fängelsedomar, 1937 fick de rätt av avkunna dödsdomar <p>
+
+1. "Den **2 juli 1937** skickade den styrande politbyrån et telegram ... föreskrev 'omedelbart gripa alla kulaker och kriminella [...] och skjuta d e mest fientliga bland dem ... " (s.121)
+2. "Den **30 juli 1937** följdes  sedan telegrammet upp med den numera famösa verkställighetsordern **nr 0047** undertecknad av Jezjov och godkänd av politbyrån" (s.121)
+3. verkställighetsordern **nr 0047** , 259.340 personer skulle gripas och 72.950 av dem skjutas (s.121)
+
+[0047](https://en.wikipedia.org/wiki/NKVD_Order_No._00447) 
 
 ### 'Terrorhungersnöden' (1932-1933)
 problem efter separatfreden med Tyskland 1918, förlorar stora landområden (s.115) <p>
