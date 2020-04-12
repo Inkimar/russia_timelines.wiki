@@ -50,6 +50,7 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 9. 1939 :: 1 september 1939, Andra världskriget inleddes
 10. 1939 :: 23 augusti 1939, Molotov-Ribbentroppakten (i ett hemligt tilläggsprotokoll delades Europa upp) 
 11. 1941 :: 22 juni 1941, Tyska invasionen av Sovjetunionen ('**Det Stora Fosterländska Kriget**')
+12. 1953 :: **Stalin dör**
 
 
 ### 1918-1921 Inbördeskriget
