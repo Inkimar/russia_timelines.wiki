@@ -5,7 +5,7 @@ Inleds med citatet "_I marxismens namn offrade de vartenda moraliskt värde med 
 ([George Kennan](https://sv.wikipedia.org/wiki/George_F._Kennan) , Moskva 1946) - Amerikansk diplomat , känder för "argumenterade för att Sovjetunionen till sin natur var expansionistiskt och att dess inflytande måste '**uppdämmas**'" enligt wikipedia. <p>
 
 
-# Kap. 3 
+# Kap. 3 'Sovjetunionens Hörnstenar'
 (s. 67-139, 102 sidor)
 
 "Marxism-leninismen var ett synnerligen väl strukturerat och definierat ideologiskt system, kodifierat i kommunistpartiets partiprogram och i obligatoriska läroböcker, Marxism-leninismen kom att kallas så efter Lenins död, och i en resolution från **partiets centralkommitté den 14 november 1938** fastslogs '_det inte finns och inte kan finnas någon skillnad mellan marxism och leninism_' " (s.68) <p>
@@ -261,7 +261,7 @@ https://gmig.ru/en/
 
 
 
-# Kap. 4 
+# Kap. 4 'Sovjetunionens nedgång och fall'
 (s. 139-179, 40 sidor) <p>
 "_Vi plågas av konservatism, självbelåtenhet, slöhet och ovilja att leva på ett nytt sätt. /.../ Allt är beroende om vi lyckas reformera vår psykologi_" -> **Michail Gorbatjov 1986** <p>
 
