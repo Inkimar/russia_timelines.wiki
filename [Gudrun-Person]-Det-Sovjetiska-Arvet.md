@@ -271,3 +271,4 @@ https://sv.wikipedia.org/wiki/Sovjetunionen
 3. 'Vägen genom stalins läger' (s.125) [Pjotr Jarkir](Pjotr_Ionowitsch_Jakir)
 5. 'Berättelser från Kolyma' / 'Skovelmästaren' [Varlam Sjalamov](https://sv.wikipedia.org/wiki/Varlam_Sjalamov) (s.126)
 6. 'Ett Gyllene moln över Kaukasus' av Anatolij Pristavkin (finns på svenska, IE: Köpt) (s.129)
+7. Jefrosinja Kernovskaja , teckningar. ( Ingen wiki-sida)
