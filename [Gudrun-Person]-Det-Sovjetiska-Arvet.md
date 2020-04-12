@@ -224,6 +224,17 @@ problem efter separatfreden med Tyskland 1918, förlorar stora landområden (s.1
 
 "Kollektiviseringen ledde fram till den terrorhungersnöd so drabbade Ukraina, område i Nordkaukasus och vid Volka sam Kazakstan 1932-933" (s.118) " Den Sovjetiska spannmålsexporten till utlandet pågick under hungersnöden, men bistånd från utlandet tilläts inte. Därför är benämningen terrorhungersnöd korrekt" (s.118) <p>  
 
+### Lägren (sida 132-137)
+- lägrens ekonomiska betydelse .
+- "Senare tids forskning har emellertid visat att tvångsarbetet inte var ett resultat av ekonomisk prioritering 'terrorns logik var en annan' skriver [Oleg Chlevnjuk](https://en.wikipedia.org/wiki/Oleg_Khlevniuk)
+- "Tvångsarbetet snarast hindrade landets ekonomiska utveckling och snedvred Sovjetunionens ekonomiska system" (s.134)
+
+**Varför** - Enligt [Klas-Görans Karlsson](https://sv.wikipedia.org/wiki/Klas-G%C3%B6ran_Karlsson) 'Historiska institutionen vid Lunds universitet. '  <p>
+kan sägas ha 4 förklaringsmodeller.
+1. Politiska (mot regimens motståndare, terrorn var vapnet. likaså utrensningar i parti- och statsapparat)
+2. Didaktiska (tar fasta på omskolning, fostran av en ny Sovjetmänniska, en nyttig medborgare)
+3. Ekonomiska (att arbetskraften inte kostade något)
+4. Kaotiska
 
 ## Gorbatjov 
 "I sin första femårsplan, 1986-1990 " (s.102)
@@ -266,6 +277,7 @@ https://sv.wikipedia.org/wiki/Sovjetunionen
 2. 'Tolkatji' -> fixarna
 3. 'na levo' -> till vänster, vid sidan av (svarta ekonomin)
 4. 'Kulaki' -> påstådd rika bönder (s.116)
+5. 'tuft'a -> att låtsas arbeta (s.133)
 
 # Böcker som nämns
 1. 'Att bryta med Moskva' (s.96)  ( http://libris.kb.se/bib/7246984 )
