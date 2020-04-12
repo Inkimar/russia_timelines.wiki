@@ -55,6 +55,8 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 14. 1953 :: Gulag, uppskattningsvis 5.250.000 människor fast i Gulag. (då var Gulag som störs) (s.131)
 15. 1956 :: **Chrusjtjovs** 'hemliga tal' - Gör upp med Stalinkulten - 'Töväder' 
 17. 1962 :: Aleksandr Solzjenitsyns banbrytande lägerskildring 'En dag i Ivan Denisovitjs liv' publicers
+18. 1964 :: **Chrusjtjov tvingas från makten** (Chrusjtjov dör 1971)
+19. 1964 :: **Brezjnev tar över**
 19. 1984 :: 11 Mars 1985, **Gorbatjov** utses till partiets generalsekreterare (s.157) 'glasnost'
 20. 1986 :: 26 april 1986, Kärnkraftsolyckan i **Tjernobyl** (offentligt den 6maj ) (s.153)
 
