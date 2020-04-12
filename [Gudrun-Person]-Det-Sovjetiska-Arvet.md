@@ -280,6 +280,7 @@ https://gmig.ru/en/
 2. [Svetlana Boym](https://web.archive.org/web/20200412142615/https://faculty.slavic.fas.harvard.edu/svetlana-boym/home) , - kommunalkan -> "En hörnsten i den sovjetiska civilisationen" (s.144)
 3. [Lidija Ginzburg](https://sv.wikipedia.org/wiki/Lidija_Ginzburg) , litteraturhistoriker och författare
 
+**Chrusjtjoby** ,karaktäristiska femvåningshus, byggdes under Nikita Chrusjtjovs tid vid makten, ingen hiss, dåliga ljudisolering men uppfattades som ett stort framsteg i förhållande till Kommunalkan (länge var normen 4kvm/person. i mitten av 80-talet steg den till 9kvm/person. <p>
 
 
 # Sovjetunionens Ledare
