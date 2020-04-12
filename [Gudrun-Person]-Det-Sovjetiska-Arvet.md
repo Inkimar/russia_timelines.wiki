@@ -241,7 +241,7 @@ Andra forskare, exempelvis [Martin Malia](https://en.wikipedia.org/wiki/Martin_M
 " Det är belagt att Lenin och Stalin spelade en viktig och pådrivande roll när det gäller att använda terrror som vapen mot den egna befolkningen" (s.135) <p>
 
 **Arv** <p>
-Anatoly Pristavkin (https://en.wikipedia.org/wiki/Anatoly_Pristavkin), orförande för benådningskommission  ... att år 2010 fanns det 1 miljon fångar . "Detta arv - att döma och låsa in - är ett arv från Gulag, menade Pristavkin" <p>
+Anatoly Pristavkin (https://en.wikipedia.org/wiki/Anatoly_Pristavkin), ordförande för benådningskommission  ... att år 2010 fanns det 1 miljon fångar . "Detta arv - att döma och låsa in - är ett arv från Gulag, menade Pristavkin" <p>
 
 **museum i Moskva** <p>
 https://gmig.ru/en/ 
@@ -280,8 +280,15 @@ https://gmig.ru/en/
 2. [Svetlana Boym](https://web.archive.org/web/20200412142615/https://faculty.slavic.fas.harvard.edu/svetlana-boym/home) , - kommunalkan -> "En hörnsten i den sovjetiska civilisationen" (s.144)
 3. [Lidija Ginzburg](https://sv.wikipedia.org/wiki/Lidija_Ginzburg) , litteraturhistoriker och författare
 
-**Chrusjtjoby** ,karaktäristiska femvåningshus, byggdes under Nikita Chrusjtjovs tid vid makten, ingen hiss, dåliga ljudisolering men uppfattades som ett stort framsteg i förhållande till Kommunalkan (länge var normen 4kvm/person. i mitten av 80-talet steg den till 9kvm/person. <p>
+**Chrusjtjoby** , karaktäristiska femvåningshus, byggdes under Nikita Chrusjtjovs tid vid makten, ingen hiss, dåliga ljudisolering men uppfattades som ett stort framsteg i förhållande till Kommunalkan (länge var normen 4kvm/person. i mitten av 80-talet steg den till 9kvm/person. <p>
 
+## Det goda livet
+1935 upphör matransoneringen som införts 1929, Stalin slår fast att 'livet har blivit bättre, livet har blivit gladare' <p>
+29 juli 1936, resolution nr 1366 om produktion av sovjetisk champagne, dessert- och bordsviner. Samma dag som Stalin skickade ut en hemlig skrivelse med anklagelser mot 'Trotskij-Zinovjev-ligan' <p> [Anastas Mikojan](https://sv.wikipedia.org/wiki/Anastas_Mikojan) (1895-1968) <p>
+
+**Nomenklatura** , kontaktnät, "I första hand var det bra at känna någon som tillhörde den grupp högre parti- och statsfunktionärer som kallades nomenklatura. ... Under partichefen Leonid Brezjnev på 70-talet var så många som 750.00 funktion i sovjetsamhället nomenklatura-poster" (s.149) <p> 
+
+**Arv?** "Det var för övrigt just ur nomenklaturan som de s.k. nyrika ryssarnas växte fram på 1990-talet när Ryssland skulle bli en marknadsekonomi" (s.149) <p>
 
 # Sovjetunionens Ledare
 https://sv.wikipedia.org/wiki/Sovjetunionen
@@ -320,3 +327,7 @@ https://sv.wikipedia.org/wiki/Sovjetunionen
 
 *hund = собака (sobaka)
 *hjärta = сердце (serdtse)
+
+# Film
+
+1. 'Moskva tror inte på tårar' (https://sovietmoviesonline.com/comedy/2-moskva-slezam-ne-verit.html)
