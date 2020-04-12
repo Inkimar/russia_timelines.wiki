@@ -53,7 +53,8 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 12. 1941 :: 22 juni 1941, Tyska invasionen av Sovjetunionen ('**Det Stora Fosterländska Kriget**')
 13. 1953 :: **Stalin dör**
 14. 1953 :: Gulag, uppskattningsvis 5.250.000 människor fast i Gulag. (då var Gulag som störs) (s.131)
-15. 1956 :: Chrustjovs 'hemliga tal' - Gör upp med Stalinkulten
+15. 1956 :: Chrusjtjovs 'hemliga tal' - Gör upp med Stalinkulten
+20. 1986 :: 26 april 1986, Kärnkraftsolyckan i Tjernobyl (offentligt den 6maj ) (s.153)
 
 
 ### 1918-1921 Inbördeskriget
@@ -314,6 +315,10 @@ https://sv.wikipedia.org/wiki/Sovjetunionen
 3. 'na levo' -> till vänster, vid sidan av (svarta ekonomin)
 4. 'Kulaki' -> påstådd rika bönder (s.116)
 5. 'tuft'a -> att låtsas arbeta (s.133)
+
+# Kuriosa
+
+1. telefonnäten - sida 152-153
 
 # Böcker som nämns
 1. 'Att bryta med Moskva' (s.96)  ( http://libris.kb.se/bib/7246984 )
