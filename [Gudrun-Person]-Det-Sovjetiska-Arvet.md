@@ -257,14 +257,28 @@ https://gmig.ru/en/
 ## Gorbatjov 
 "I sin första femårsplan, 1986-1990 " (s.102)
 
+Gorbatjovs reformer vilade på 3 pelare.
+1. Perestrojka (omdaning)
+2. Glasnost (öppenhet)
+3. Demokratizatsija (demokratisering)
+
 1. Perestrojkan = Omdaning. 'börja med att reformera ekonomin'
 2. Skickar ut kontrollanter, kasserar produkter med dålig kvalitet, leder till missnöje, leder till att arbetare går miste om bonus, de tar till strejkvapnet, Gorbatjov får aldrig med sig industriarbetarna i sina reformförsök.
 3. Alkoholkampanjen, 1985-1988 : Att produktionen av Vodka ska dras ned, den illegala produktionen skulle bekämpas - priserna stiger - skatteinkomsterna minskar.
 
-**Perstrojkan** , 3 viktiga ekonomiska reformer var (s.102)
+**Perstrojkan** , 3 viktiga ekonomiska reformer var (s.102) <p>
+"var från början ett oklart begrepp" (s.166) <p>
 1. Inrätta 'Joint Ventures', utländska investerare får äga upp till 49% av företaget. Kaféer , restauranger och frisörer började växa.
 
+**Glasnost** , "Det rådde inga tvivel om vad glasnost innebar: öppenhet, genomskinlighet, tillgång till information om verkliga förhållandena" (s.166) inte ett nytt begrepp i rysk/sovjetisk historia, det hade använts av tsar Alexander II:s reformer på 1860- och 1870-talen, senare använde Stalin ordet för sina syften <b>
+
+**Demokratizatsija** , År 1987, möjlighet att nominera 2 kandidater till verkställande funktioner i partiet. (s.166) <p>
+
+
+
 1990 , reformekonom [Leonid Abalkin](https://en.wikipedia.org/wiki/Leonid_Abalkin), pläderar för att marknadsekonomi skulle införas redan under de kommande sex åren. <p> 
+
+mars 1990, Gorbatjov, Artikel 6 upphävs, och Gorbatjov lanserar begreppet 'Socialistisk rättsstat' (s.165) <b>
 
 
 
