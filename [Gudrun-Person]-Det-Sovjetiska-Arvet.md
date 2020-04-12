@@ -225,7 +225,7 @@ problem efter separatfreden med Tyskland 1918, förlorar stora landområden (s.1
 
 "Kollektiviseringen ledde fram till den terrorhungersnöd so drabbade Ukraina, område i Nordkaukasus och vid Volka sam Kazakstan 1932-933" (s.118) " Den Sovjetiska spannmålsexporten till utlandet pågick under hungersnöden, men bistånd från utlandet tilläts inte. Därför är benämningen terrorhungersnöd korrekt" (s.118) <p>  
 
-### Lägren (sida 132-137)
+### Lägren (sida 132-137) Gulag
 - lägrens ekonomiska betydelse .
 - "Senare tids forskning har emellertid visat att tvångsarbetet inte var ett resultat av ekonomisk prioritering 'terrorns logik var en annan' skriver [Oleg Chlevnjuk](https://en.wikipedia.org/wiki/Oleg_Khlevniuk)
 - "Tvångsarbetet snarast hindrade landets ekonomiska utveckling och snedvred Sovjetunionens ekonomiska system" (s.134)
@@ -243,6 +243,9 @@ Andra forskare, exempelvis [Martin Malia](https://en.wikipedia.org/wiki/Martin_M
 **Arv** <p>
 Anatoly Pristavkin (https://en.wikipedia.org/wiki/Anatoly_Pristavkin), orförande för benådningskommission  ... att år 2010 fanns det 1 miljon fångar . "Detta arv - att döma och låsa in - är ett arv från Gulag, menade Pristavkin" <p>
 
+**museum i Moskva** <p>
+https://gmig.ru/en/ 
+
 ## Gorbatjov 
 "I sin första femårsplan, 1986-1990 " (s.102)
 
@@ -259,7 +262,9 @@ Anatoly Pristavkin (https://en.wikipedia.org/wiki/Anatoly_Pristavkin), orförand
 
 
 # Kap. 4 
-(s. 139-179, 40 sidor)
+(s. 139-179, 40 sidor) <p>
+"_Vi plågas av konservatism, självbelåtenhet, slöhet och ovilja att leva på ett nytt sätt. /.../ Allt är beroende om vi lyckas reformera vår psykologi_" -> **Michail Gorbatjov 1986** <p>
+
 
 
 # Sovjetunionens Ledare
