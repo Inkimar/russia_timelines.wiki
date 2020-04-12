@@ -265,6 +265,12 @@ https://gmig.ru/en/
 (s. 139-179, 40 sidor) <p>
 "_Vi plågas av konservatism, självbelåtenhet, slöhet och ovilja att leva på ett nytt sätt. /.../ Allt är beroende om vi lyckas reformera vår psykologi_" -> **Michail Gorbatjov 1986** <p>
 
+1. 1950, protest genom kläder och förbjuden musik, abstrakt konst - 'stiljagi' dvs swingpjattar
+2. 'Samizdat'-litteraturen (betecknar underjordisk litteraturspridning, ex. Bulgakovs 'Mästaren och Margarita)
+3. 'Tamizdat'-litteraturen ( i utlandet)
+
+"Aldrig publicerade verk av Anna Achmatova, Osip Mandelstam, Boris Pasternak, Aleksandr Solzjenitsyn"
+
 
 
 # Sovjetunionens Ledare
