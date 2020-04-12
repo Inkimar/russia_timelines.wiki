@@ -51,6 +51,7 @@ utgår Från [Wolfgang Leonhard](https://en.wikipedia.org/wiki/Wolfgang_Leonhard
 10. 1939 :: 23 augusti 1939, Molotov-Ribbentroppakten (i ett hemligt tilläggsprotokoll delades Europa upp) 
 11. 1941 :: 22 juni 1941, Tyska invasionen av Sovjetunionen ('**Det Stora Fosterländska Kriget**')
 12. 1953 :: **Stalin dör**
+13. 1953 :: Gulag, uppskattningsvis 5.250.000 människor fast i Gulag. (då var Gulag som störs) (s.131)
 
 
 ### 1918-1921 Inbördeskriget
