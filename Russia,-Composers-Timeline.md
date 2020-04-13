@@ -6,7 +6,7 @@
 
 ## Pjotr Tchaikovsky (1840-1893)
 
-## Rimsky-Korsakov (1844-1908)
+## Nikolaj Rimsky-Korsakov (1844-1908)
 
 ## Glazunov (1865-1936)
 
