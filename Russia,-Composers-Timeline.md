@@ -18,4 +18,4 @@
 
 ## Sergej Prokofjev (1891-1953)
 
-## Shostakovich (1906-1975)
+## Dmitrij Sjostakovitj (1906-1975)
