@@ -8,9 +8,9 @@
 
 ## Nikolaj Rimsky-Korsakov (1844-1908)
 
-## Glazunov (1865-1936)
+## Aleksandr Glazunov (1865-1936)
 
-## Skryabin (1872-1915)
+## Aleksandr Skrjabin (1872-1915)
 
 ## Rachmaninov (1873-1943)
 
