@@ -52,7 +52,7 @@ Förkryssat -> Jag har köpt boken <p>
 
 **Hosking  kommer att användas under hela kursen.** <p>
 
-**Dessutom tillkommer följande verk som obligatorisk litteratur:** <p>
+**Dessutom tillkommer följande litt. som obligatorisk litteratur:** <p>
 
 
 - [X] Bodin, Per-Arne, "**Ryssland och Europa**". En kulturhistorisk studie. 2006 (eller senare upplaga)
@@ -63,6 +63,10 @@ Förkryssat -> Jag har köpt boken <p>
 - [X] (LÅNAT) Kragh, Martin, "**Rysslands historia. Från Alexander II till Vladimir Putin**", 2014
 
 <p> fickformat, beställt 9februari, kom den 11 februari
+
+## Instuderingsfrågor
+
+1. [Hosking , kap 6, kap7, kap 8](https://archive.org/details/1800tallasanvisningarhosking678instuderingsfragortillrioi) 
 
 ## Mina anteckningar .
 
