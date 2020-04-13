@@ -14,8 +14,8 @@
 
 ## Sergej Rachmaninov (1873-1943)
 
-## Stravinsky (1882-1971)
+## Igor Stravinskij (1882-1971)
 
-## Prokofiev (1891-1953)
+## Sergej Prokofjev (1891-1953)
 
 ## Shostakovich (1906-1975)
