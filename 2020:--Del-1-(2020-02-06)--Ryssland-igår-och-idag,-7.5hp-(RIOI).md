@@ -41,7 +41,7 @@ Förkryssat -> Jag har varit på lektionen
 
 **Läs inför lektion**
 
-- 27/2 ( Gyllin & Svanberg, **i första hand **kapitlen 5, 6 och 9, men även kapitlen 1, 3 och 4.)
+- 27/2 (Gyllin & Svanberg, **i första hand **kapitlen 5, 6 och 9, men även kapitlen 1, 3 och 4.)
 
 ## Litteraturlista
 Förkryssat -> Jag har köpt boken <p>
@@ -67,6 +67,7 @@ Förkryssat -> Jag har köpt boken <p>
 ## Instuderingsfrågor
 
 1. [Hosking , kap 6, kap7, kap 8](https://archive.org/details/1800tallasanvisningarhosking678instuderingsfragortillrioi) 
+2. [länder-i-fickformat](https://archive.org/details/rioiinstuderingsfragor1rysslandsgeografi)
 
 ## Mina anteckningar .
 
