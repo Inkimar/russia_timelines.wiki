@@ -66,7 +66,7 @@ Förkryssat -> Jag har köpt boken <p>
 
 ## Instuderingsfrågor
 
-1. [Hosking , kap 6, kap7, kap 8](https://archive.org/details/1800tallasanvisningarhosking678instuderingsfragortillrioi) 
+1. [Hosking , kap 6, kap7, kap 8](https://archive.org/details/1800tallasanvisningarhosking678instuderingsfragortillrioi) alt [Hosking pdf](https://archive.org/details/1800tallasanvisningarinstuderingsfragortillrioi)
 2. [länder-i-fickformat](https://archive.org/details/rioiinstuderingsfragor1rysslandsgeografi)
 
 ## Mina anteckningar .
