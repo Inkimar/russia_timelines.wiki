@@ -12,7 +12,7 @@
 
 ## Aleksandr Skrjabin (1872-1915)
 
-## Rachmaninov (1873-1943)
+## Sergej Rachmaninov (1873-1943)
 
 ## Stravinsky (1882-1971)
 
