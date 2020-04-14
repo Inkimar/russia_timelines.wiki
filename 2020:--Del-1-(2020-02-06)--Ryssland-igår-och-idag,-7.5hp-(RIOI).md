@@ -25,7 +25,7 @@ Förkryssat -> Jag har varit på lektionen
 - [X] 27/2 Ryska språket (lärare = Mattias Ågren)  [Lektion-4](https://stockholmuniversity.app.box.com/s/rz5s3x4u51n7ljq9huzs0q78tdhvkkw4) och on [Archive](https://archive.org/details/ryskaspraketvt20/mode/2up)
 - [ ] 5/3 Ryssland och arvet från Bysans
 - [ ] 12/3 Reform, reaktion, realism
-- [ ] 19/3 Från Silveråldern till Sovjet , denna delas [Ballet Russe](https://archive.org/details/rysk-ballet/page/n3/mode/2up)
+- [ ] 19/3 Från Silveråldern till Sovjet , denna delas ut [Ballet Russe](https://archive.org/details/rysk-ballet/mode/2up)
 - [ ] 24/3 Sovjetunionen (OBS! Tisdag!)
 - [ ] 2/4 Ryssland efter Sovjet
 
