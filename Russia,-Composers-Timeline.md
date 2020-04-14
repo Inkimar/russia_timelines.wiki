@@ -36,3 +36,40 @@ Igor Stravinskij,1882-06-17,1971-04-06
 Sergej Prokofjev,1891-04-23,1953-03-05
 Dmitrij Sjostakovitj,1906-09-25,1975-08-09
 ```
+
+## R/Shiny code
+
+**app.R** : with both the `ui`- and the `server`-component
+```
+library(shiny)
+library(timevis)
+
+setwd("/home/ingimar/Documents/R-tutorials-tester/")
+df <- read.table("composers.csv",header = TRUE,sep=",", stringsAsFactors = TRUE)
+print(df)
+composer<-df$composer
+startIs<-df$startDate
+endIs<-df$endDate
+
+composer
+
+data <- data.frame(
+  id      = 1:10,
+  content = df$composer,
+  start   = df$startDate,
+  end     = df$endDate
+)
+
+ui <- fluidPage(
+  timevisOutput("timeline")
+)
+
+server <- function(input, output, session) {
+  output$timeline <- renderTimevis({
+    timevis(data)
+  })
+}
+
+shinyApp(ui = ui, server = server)
+
+```
