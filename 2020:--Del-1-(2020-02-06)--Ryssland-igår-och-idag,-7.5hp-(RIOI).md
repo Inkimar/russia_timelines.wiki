@@ -28,6 +28,7 @@ Förkryssat -> Jag har varit på lektionen
 - [ ] 19/3 Från Silveråldern till Sovjet , denna delas ut [Ballet Russe](https://archive.org/details/rysk-ballet/mode/2up)
 - [ ] 24/3 Sovjetunionen (OBS! Tisdag!)
 - [ ] 2/4 Ryssland efter Sovjet
+- [x] 16/4 (Per-Arne Bodin) 
 
 **mer info**
 * v. 15 - Ingen föreläsning. Självstudier
