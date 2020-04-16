@@ -69,7 +69,7 @@ Förkryssat -> Jag har köpt boken <p>
 
 1. [Hosking , kap 6, kap7, kap 8](https://archive.org/details/1800tallasanvisningarhosking678instuderingsfragortillrioi) alt [Hosking pdf](https://archive.org/details/1800tallasanvisningarinstuderingsfragortillrioi)
 2. [länder-i-fickformat](https://archive.org/details/rioiinstuderingsfragor1rysslandsgeografi)
-3. [Perestrojka till dagens Ryssland](https://stockholmuniversity.app.box.com/s/h779vg4jyv6f1xtt3e562guxy95v0glh) alt [Perestrojka till dagens Ryssland]()
+3. [Perestrojka till dagens Ryssland](https://stockholmuniversity.app.box.com/s/h779vg4jyv6f1xtt3e562guxy95v0glh) alt [Perestrojka till dagens Ryssland - archive](https://archive.org/details/instuderingsfragortillrysslandigarochidag/mode/2up )
 
 ## Mina anteckningar .
 
