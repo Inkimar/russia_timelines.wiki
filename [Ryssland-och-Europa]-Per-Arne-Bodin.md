@@ -32,11 +32,12 @@ Av Per-Arne Bodin, 1993
 
 "Kristendomen tolkad som **skönhet** och det **gudomligas** närvaro på jorden är **två särdrag** för den ryska traditionen som _kan förklara en del av den ryska tankens väsen_" <p>
 
-1. "Ryssarnas fascination inför ritualen" (s.15).
-2. ".. och den estetiska sidan av kristendomen har å andra sidan ibland i den ryska traditionen inneburit ett intresse för ytan, en övertro på formen som innehållsskapande element" (s.16)
+1. "Ryssarnas fascination inför **ritualen**" (s.15).
+2. ".. och den estetiska sidan av kristendomen har å andra sidan ibland i den ryska traditionen inneburit ett intresse **för ytan**, en övertro på formen som innehållsskapande element" (s.16)
 3. "Intresset för ritual och emblematik* är ett drag som Ryssland ärver från Bysans" (s.16)
-4. Tiden - "... mera särpräglat drag för den ortodoxa andligheten är synen på tiden. I den ortodoxa gudstjänsten uttrycks **en cyklisk tidsuppfattning** minst lika starkt som **den traditionellt kristna lineära**" (s.16-s.18)
+4. **Tiden** - "... mera särpräglat drag för den ortodoxa andligheten är synen på tiden. I den ortodoxa gudstjänsten uttrycks **en cyklisk tidsuppfattning** minst lika starkt som **den traditionellt kristna lineära**" (s.16-s.18)
 
+## Ikonerna (s.18)
 
 # Ord och begrepp
 
