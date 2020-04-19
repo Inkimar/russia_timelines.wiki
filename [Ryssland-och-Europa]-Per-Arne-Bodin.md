@@ -5,15 +5,17 @@ Av Per-Arne Bodin, 1993
 
 1. År 700-800 - 'Den stora striden om Ikonerna' (ikonoklaster och ikonoduler)
 2. År 787 - Andra kyrkomötet i Nicea 'bilden hade en viktig funktion i förmedlingen av det kristna budskapet'
+3. 800-talet - FILIOQUE - **konflikt** mellan öst-och västkyrkan **om ett tillägg**
 3. År 988 -"Rysslands officiella **kristnande år 988** innebar att landet blev en del av Europa" 
-4. År 1054 -"Brytning mellan öst- och västkyrkan, nu kan man tala om en ortodox och en katolsk kyrka"
+4. År 1054 - FILIOQUE -> "**Brytning** mellan öst- och västkyrkan, nu kan man tala om en ortodox och en katolsk kyrka"
 10. 1600-talet : ikoner, 'Det Europeiska inflytandet på en ryska ikonkonsten ... förfallperiod"
 
 # Tidslinje, Personer med bred pensel  
 
 1. År 1882-1937  : Pavel Florenskij, ikonteolog (s.23)
-2. År 1922-1993  : Jurij Lotman , semiotiker
-3. År 1937-      : Boris Uspenskij , semiotiker
+2. År 1903-1958  : [Vladimir_Losskij](https://sv.wikipedia.org/wiki/Vladimir_Losskij) , Rysk teolog
+2. År 1922-1993  : Jurij Lotman , semiotiker (s.9)
+3. År 1937-      : Boris Uspenskij , semiotiker (s.9)
 4. År 1360-1430* : Andrej Rubljov , munk - målare av ikoner och fresker (s.25) (Ex. _Treenigheten_)
 
 *cirka 
@@ -75,6 +77,9 @@ Av Per-Arne Bodin, 1993
 "Den **stil** som ryssarna  övertog [_från Bysans_] brukar kallas för den **komnensiska renässansen**, efter namnet på den regerande kejsarfamiljen vid denna tid " (s.25) - stilen utvecklas i Bysans 1000-1100-talen <p>
 " större vikt läggs vid kärlek, barmhärtighet och nåd i skildringen av de heliga händelserna ( ex. 'ömhetens gudsmoder', ex [av Vladimir](https://ryskkonst.wordpress.com/2014/08/20/vladimirskaja/) ) <p>
 "Det var inte en familjebibel utan ikoner som gick i arv från generation till generation ... Det vackra hörnet, ikonhörnet, var centralt i ett ryskt hem. När man kom in så hälsade man först på ikonerna genom ett korstecken,därefter på värdfamiljen
+
+## Orden som delade Europa, FILIOQUE (s.26)
+tillägget till trosbekännelsen, - "I artikeln om den helige Ande hade västkyrkan **ensidigt tillagt** 'och Sonen' , vilket gav trosbekännelsen följande nya ordalydelse 'den helige Ande som utgår från Fadern och Sonen'. Detta tillägg, som på latin uttrycks i orden filioque, blev 1054, den formella orsaken till den slutgiltiga splittringen mellan öst- och västkyrkan" (s.26) <p>
 
 # Ord och begrepp
 
