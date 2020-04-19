@@ -8,15 +8,17 @@ Av Per-Arne Bodin, 1993
 3. 800-talet - FILIOQUE - **konflikt** mellan öst-och västkyrkan **om ett tillägg**
 4. År 988 -"Rysslands officiella **kristnande år 988** innebar att landet blev en del av Europa" 
 5. År 1054 - FILIOQUE -> "**Brytning** mellan öst- och västkyrkan, nu kan man tala om en ortodox och en katolsk kyrka"
+8. År 1439 - unionen Florens
 10. 1600-talet : ikoner, 'Det Europeiska inflytandet på en ryska ikonkonsten ... förfallperiod"
 
 # Tidslinje, Personer med bred pensel  
 
+0. År 980- 1019  : Svjatopolk -Boris och Gleb(Storfurst Vladimars söner,Svj*  tar makten och dödar sina bröder)
 1. År 1882-1937  : Pavel Florenskij, ikonteolog (s.23)
 2. År 1903-1958  : [Vladimir_Losskij](https://sv.wikipedia.org/wiki/Vladimir_Losskij) , Rysk teolog
-2. År 1922-1993  : Jurij Lotman , semiotiker (s.9)
-3. År 1937-      : Boris Uspenskij , semiotiker (s.9)
-4. År 1360-1430* : Andrej Rubljov , munk - målare av ikoner och fresker (s.25) (Ex. _Treenigheten_)
+3. År 1922-1993  : Jurij Lotman , semiotiker (s.9)
+4. År 1937-      : Boris Uspenskij , semiotiker (s.9)
+5. År 1360-1430* : Andrej Rubljov , munk - målare av ikoner och fresker (s.25) (Ex. _Treenigheten_)
 
 *cirka 
 
@@ -80,6 +82,10 @@ Av Per-Arne Bodin, 1993
 
 ## Orden som delade Europa, FILIOQUE (s.26)
 tillägget till trosbekännelsen, - "I artikeln om den helige Ande hade västkyrkan **ensidigt tillagt** 'och Sonen' , vilket gav trosbekännelsen följande nya ordalydelse 'den helige Ande som utgår från Fadern och Sonen'. Detta tillägg, som på latin uttrycks i orden filioque, blev 1054, den formella orsaken till den slutgiltiga splittringen mellan öst- och västkyrkan" (s.26) <p>
+"två mentaliteter, väst som nästan går över gränsen och vill förklara mysteriet medan öst föredrar att hålla sig på respektfullt och tillbedjande avstånd' (s.27) <p>
+"Västerlandet anser att ett rationellt tänkande inte har några gränser. Östkyrkans utgår från att gudomens innersta väsen alltid måste förbli en gåta för oss ... " (s.28) <p>
+
+
 
 # Ord och begrepp
 
