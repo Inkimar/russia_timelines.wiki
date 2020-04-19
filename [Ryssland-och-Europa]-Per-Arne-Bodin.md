@@ -10,9 +10,12 @@ Av Per-Arne Bodin, 1993
 
 # Tidslinje, Personer med bred pensel  
 
-1. År 1882-1937 : Pavel Florenskij (s.23)
-2. År 1922-1993 : Jurij Lotman
-2. År 1937-     : Boris Uspenskij 
+1. År 1882-1937  : Pavel Florenskij, ikonteolog (s.23)
+2. År 1922-1993  : Jurij Lotman , semiotiker
+3. År 1937-      : Boris Uspenskij , semiotiker
+4. År 1360-1430* : Andrej Rubljov , munk - målare av ikoner och fresker (s.25)
+
+*cirka 
 
 # Förord 
 
