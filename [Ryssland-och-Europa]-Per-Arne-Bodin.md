@@ -71,7 +71,8 @@ Av Per-Arne Bodin, 1993
 [Pavel Florenskij](https://sv.wikipedia.org/wiki/Pavel_Florenskij) rysk teolog (ikonteolog). <p>
 "... centralperspektivets försök **att lura ögat att en yta har ett djup**. Det är ett perspektiv som bara fungerar när människan är fastlåst i rummet, hävdar Florenskij ... i det omvända perspektivet finns istället en dynamisk syn på verkligheten, som inte längre ses ifrån en punkt utan i all sin komplexitet" (s.23) <p>
 
-"Den **stil** som ryssarna  övertog [_från Bysans_] brukar kallas för den **komnensiska renässansen**, efter namnet på den regerande kejsarfamiljen vid denna tid " (s.25) - stilen utvecklas i Bysans 1000-1100-rLWN 
+"Den **stil** som ryssarna  övertog [_från Bysans_] brukar kallas för den **komnensiska renässansen**, efter namnet på den regerande kejsarfamiljen vid denna tid " (s.25) - stilen utvecklas i Bysans 1000-1100-talen <p>
+" större vikt läggs vid kärlek, barmhärtighet och nåd i skildringen av de heliga händelserna ( ex. 'ömhetens gudsmoder', ex [av Vladimir](https://ryskkonst.wordpress.com/2014/08/20/vladimirskaja/) )
 
 # Ord och begrepp
 
@@ -79,3 +80,8 @@ Av Per-Arne Bodin, 1993
 2. Ikon = betyder bild på grekiska (s.18)
 3. [Emblem] = Emblem (av grek. _emblema_ "inlagt arbete") är ett märke med en symbolisk funktion.
 4. centralperspektivet och det omvända perspektivet (s.21,2.23)
+
+# Andra länkar
+1. https://larsgerdmar.se/Omhetens-Gudsmoder 
+2. museum st:petersburg -> http://www.rusmuseum.ru/ 
+3. https://ryskkonst.wordpress.com/om/ 
