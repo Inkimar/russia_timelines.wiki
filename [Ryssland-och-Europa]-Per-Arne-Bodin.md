@@ -7,6 +7,7 @@ Av Per-Arne Bodin, 1993
 2. År 787 - Andra kyrkomötet i Nicea 'bilden hade en viktig funktion i förmedlingen av det kristna budskapet'
 3. År 988 -"Rysslands officiella **kristnande år 988** innebar att landet blev en del av Europa" 
 4. År 1054 -"Brytning mellan öst- och västkyrkan, nu kan man tala om en ortodox och en katolsk kyrka"
+10. 1600-talet : ikoner, 'Det Europeiska inflytandet på en ryska ikonkonsten ... förfallperiod"
 
 # Tidslinje, Personer med bred pensel  
 
@@ -72,7 +73,8 @@ Av Per-Arne Bodin, 1993
 "... centralperspektivets försök **att lura ögat att en yta har ett djup**. Det är ett perspektiv som bara fungerar när människan är fastlåst i rummet, hävdar Florenskij ... i det omvända perspektivet finns istället en dynamisk syn på verkligheten, som inte längre ses ifrån en punkt utan i all sin komplexitet" (s.23) <p>
 
 "Den **stil** som ryssarna  övertog [_från Bysans_] brukar kallas för den **komnensiska renässansen**, efter namnet på den regerande kejsarfamiljen vid denna tid " (s.25) - stilen utvecklas i Bysans 1000-1100-talen <p>
-" större vikt läggs vid kärlek, barmhärtighet och nåd i skildringen av de heliga händelserna ( ex. 'ömhetens gudsmoder', ex [av Vladimir](https://ryskkonst.wordpress.com/2014/08/20/vladimirskaja/) )
+" större vikt läggs vid kärlek, barmhärtighet och nåd i skildringen av de heliga händelserna ( ex. 'ömhetens gudsmoder', ex [av Vladimir](https://ryskkonst.wordpress.com/2014/08/20/vladimirskaja/) ) <p>
+"Det var inte en familjebibel utan ikoner som gick i arv från generation till generation ... Det vackra hörnet, ikonhörnet, var centralt i ett ryskt hem. När man kom in så hälsade man först på ikonerna genom ett korstecken,därefter på värdfamiljen
 
 # Ord och begrepp
 
