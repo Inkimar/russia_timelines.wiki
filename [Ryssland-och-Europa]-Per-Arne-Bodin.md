@@ -5,14 +5,14 @@ Av Per-Arne Bodin, 1993
 
 1. År 700-800 - 'Den stora striden om Ikonerna' (ikonoklaster och ikonoduler)
 2. År 787 - Andra kyrkomötet i Nicea 'bilden hade en viktig funktion i förmedlingen av det kristna budskapet' (det kyrkomöte som fastslog ikonteologin (s.27) 
-3. 800-talet - FILIOQUE - **konflikt** mellan öst-och västkyrkan **om ett tillägg**
+3. 800-talet - FILIOQUE - **konflikt** mellan öst-och västkyrkan **om ett tillägg** (s.26)
 4. År 988 -"Rysslands officiella **kristnande år 988** innebar att landet blev en del av Europa" 
 5. År 980-1019,  Svjatopolk - **Boris och Gleb**(Storfurst Vladimars söner,Svj*  tar makten och dödar sina bröder)
-5. År 1054 - FILIOQUE -> "**Brytning** mellan öst- och västkyrkan, nu kan man tala om en ortodox och en katolsk kyrka"
+6. År 1054 - FILIOQUE -> "**Brytning** mellan öst- och västkyrkan, nu kan man tala om en ortodox och en katolsk kyrka" (s.26)
 8. År 1439 - unionen Florens
 10. 1600-talet -ikoner, 'Det Europeiska inflytandet på en ryska ikonkonsten ... förfallperiod"
 11. År 1682, Avvakum bränns på bål (s.94)
-15. År 1755, Det första universitetet i landet grundades i Moskva av universalsnillet [Michail Lomonosov](https://sv.wikipedia.org/wiki/Michail_Lomonosov) 
+15. År 1755, Det första universitetet i landet grundades i Moskva av universalsnillet [Michail Lomonosov](https://sv.wikipedia.org/wiki/Michail_Lomonosov) (s.90)
 
 # Tidslinje, Personer med bred pensel  
 
