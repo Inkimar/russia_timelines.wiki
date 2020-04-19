@@ -10,18 +10,21 @@ Av Per-Arne Bodin, 1993
 5. År 980-1019,  Svjatopolk - **Boris och Gleb**(Storfurst Vladimars söner,Svj*  tar makten och dödar sina bröder)
 5. År 1054 - FILIOQUE -> "**Brytning** mellan öst- och västkyrkan, nu kan man tala om en ortodox och en katolsk kyrka"
 8. År 1439 - unionen Florens
-10. 1600-talet : ikoner, 'Det Europeiska inflytandet på en ryska ikonkonsten ... förfallperiod"
-11. 1682 Avvakum bränns på bål (s.94)
+10. 1600-talet -ikoner, 'Det Europeiska inflytandet på en ryska ikonkonsten ... förfallperiod"
+11. År 1682, Avvakum bränns på bål (s.94)
+15. År 1755, Det första universitetet i landet grundades i Moskva av universalsnillet [Michail Lomonosov](https://sv.wikipedia.org/wiki/Michail_Lomonosov) 
 
 # Tidslinje, Personer med bred pensel  
 
 
-0. År 1620-1682  : Avvakum , 'anses vara den egentlige grundaren av det ryska **gammaltroende**' 
-1. År 1882-1937  : Pavel Florenskij, ikonteolog (s.23)
-2. År 1903-1958  : [Vladimir_Losskij](https://sv.wikipedia.org/wiki/Vladimir_Losskij) , Rysk teolog
-3. År 1922-1993  : Jurij Lotman , semiotiker (s.9)
-4. År 1937-      : Boris Uspenskij , semiotiker (s.9)
-5. År 1360-1430* : Andrej Rubljov , munk - målare av ikoner och fresker (s.25) (Ex. _Treenigheten_)
+1. År 1360-1430* : Andrej **Rubljov**, munk - målare av ikoner och fresker (s.25) (Ex. _Treenigheten_)
+2. År 1620-1682  : Avvakum , 'anses vara den egentlige grundaren av det ryska **gammaltroende**' 
+3. År 1711-1765  : Michail **Lomonosov**, 'lade grunden till den ryska vetenskapen och grundade universitetet i Moskva 1755'
+3. År 1882-1937  : Pavel Florenskij, ikonteolog (s.23)
+4. År 1903-1958  : [Vladimir_Losskij](https://sv.wikipedia.org/wiki/Vladimir_Losskij) , Rysk teolog
+5. År 1922-1993  : Jurij Lotman , semiotiker (s.9)
+6. År 1937-      : Boris Uspenskij , semiotiker (s.9)
+
 
 *cirka 
 
