@@ -1,12 +1,18 @@
 # Ryssland och Europa,en Kulturhistorisk studie
 Av Per-Arne Bodin, 1993
 
-# Tidslinje, med bred pensel 
+# Tidslinje, Händelser med bred pensel 
 
 1. År 700-800 - 'Den stora striden om Ikonerna' (ikonoklaster och ikonoduler)
 2. År 787 - Andra kyrkomötet i Nicea 'bilden hade en viktig funktion i förmedlingen av det kristna budskapet'
 3. År 988 -"Rysslands officiella **kristnande år 988** innebar att landet blev en del av Europa" 
 4. År 1054 -"Brytning mellan öst- och västkyrkan, nu kan man tala om en ortodox och en katolsk kyrka"
+
+# Tidslinje, Personer med bred pensel  
+
+1. År 1882-1937 : Pavel Florenskij 
+2. År 1922-1993 : Jurij Lotman
+2. År 1937-     : Boris Uspenskij 
 
 # Förord 
 
