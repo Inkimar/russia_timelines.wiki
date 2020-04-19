@@ -97,7 +97,9 @@ Ryska kyrkan väljer att kanonisera dessa **två bröder som sina första helgon
 ***
 **Dårarna i Kristus** (s.32) <p>
 'I detta speciella ryska helgonideal ingår också de så kallade dårarna i Kristus, det vill säga de män och kvinnor som valde att klä sig i en mask av dårskap istället för i kåpa', försökte få människor att göra bot och bättring, de gick alltid barfota om vintern, de provocerade och hånade. "Tanken var att de gjorde detta för att chockera syndarna till bättring, de syndare som vanliga gudstjänsten eller prästernas förmaningar inte kunde bita på" - särskilt tsaren och biskoparna råkade ut för dårarnas hån . "Dårarna i Kristus var narrar som ingick i den religiösa världen och inte i hovlivet"<p>
-**Vasilijkatedralen**
+
+**Vasilijkatedralen** <p>
+
 ![Vasilij](https://sv.wikipedia.org/wiki/Vasilijkatedralen#/media/Fil:Moscow_July_2011-4a.jpg) 
 
 
