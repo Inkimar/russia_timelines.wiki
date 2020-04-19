@@ -1,7 +1,7 @@
-# Ryssland och Europa, en Kulturhistorisk studie
+# Ryssland och Europa,en Kulturhistorisk studie
 Av Per-Arne Bodin, 1993
 
-# Tidslinje, med bred pensel .
+# Tidslinje, med bred pensel 
 
 1. År 988 -"Rysslands officiella **kristnande år 988** innebar att landet blev en del av Europa" 
 2. År 1054 -"Brytning mellan öst- och västkyrkan, nu kan man tala om en ortodox och en katolsk kyrka"
@@ -33,11 +33,12 @@ Av Per-Arne Bodin, 1993
 "Kristendomen tolkad som **skönhet** och det **gudomligas** närvaro på jorden är **två särdrag** för den ryska traditionen som _kan förklara en del av den ryska tankens väsen_" <p>
 
 1. "Ryssarnas fascination inför ritualen" (s.15).
-2. "Intresset för ritual och emblematik* är ett drag som Ryssland ärver från Bysans
-
+2. ".. och den estetiska sidan av kristendomen har å andra sidan ibland i den ryska traditionen inneburit ett intresse för ytan, en övertro på formen som innehållsskapande element" (s.16)
+3. "Intresset för ritual och emblematik* är ett drag som Ryssland ärver från Bysans" (s.16)
+4. Tiden - "... mera särpräglat drag för den ortodoxa andligheten är synen på tiden. I den ortodoxa gudstjänsten uttrycks **en cyklisk tidsuppfattning** minst lika starkt som **den traditionellt kristna lineära**" (s.16-s.18)
 
 
 # Ord och begrepp
 
 1. [Emblematik](https://sv.wikipedia.org/wiki/Emblematik)  = "Emblematik är läran om emblem och deras användning." 
-2. [Emblem] = Emblem (av grek. emblema "inlagt arbete") är ett märke med en symbolisk funktion.
+2. [Emblem] = Emblem (av grek. _emblema_ "inlagt arbete") är ett märke med en symbolisk funktion.
