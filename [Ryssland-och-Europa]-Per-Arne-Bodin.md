@@ -3,8 +3,10 @@ Av Per-Arne Bodin, 1993
 
 # Tidslinje, med bred pensel 
 
-1. År 988 -"Rysslands officiella **kristnande år 988** innebar att landet blev en del av Europa" 
-2. År 1054 -"Brytning mellan öst- och västkyrkan, nu kan man tala om en ortodox och en katolsk kyrka"
+1. År 700-800 - 'Den stora striden om Ikonerna' (ikonoklaster och ikonoduler)
+2. År 787 - Andra kyrkomötet i Nicea 'bilden hade en viktig funktion i förmedlingen av det kristna budskapet'
+3. År 988 -"Rysslands officiella **kristnande år 988** innebar att landet blev en del av Europa" 
+4. År 1054 -"Brytning mellan öst- och västkyrkan, nu kan man tala om en ortodox och en katolsk kyrka"
 
 # Förord 
 
@@ -38,8 +40,22 @@ Av Per-Arne Bodin, 1993
 4. **Tiden** - "... mera särpräglat drag för den ortodoxa andligheten är synen på tiden. I den ortodoxa gudstjänsten uttrycks **en cyklisk tidsuppfattning** minst lika starkt som **den traditionellt kristna lineära**" (s.16-s.18)
 
 ## Ikonerna (s.18)
+År 700-800 - 'Den stora striden om Ikonerna' (ikonoklaster och ikonoduler) <p>
+".. å ena sidan den **judiska bildfientligheten** och å andra sidan den **antika bildvänligheten**" <p>
+
+***
+"**ikonoklasterna** hävdade att bildförbudet från Gamla Testamentet (2 Mos. 20:4 "_Du skall icke göra dig något beläte eller någon bild, vare sig av det som är uppe i himmelen, eller av det som är nere på jorden_")(s.19) <p>
+"bland **ikonodulerna** var Johannes från Damaskus (omkring 675-753) den främste ... I och med att Gud kommit till jorden i Kristi gestalt har det gudomliga just blivit omskrivbart utan att därmed förlora sin allmakt ... Ikonen är inget mindre än ett tecken på inkarnationen, på att Gud blivit människa" (s.19) <p>
+
+1. Ord och bild blir jämställda i den bysantinska traditionen (s.20)
+2. **Ikonen är en jordisk avbild av en himmelsk urbild** 
+3. 'Genom kärlekens förmedling i bönen närmar sig den bedjande urbilden med hjälp av ikonen' 
+4. 'Människan  är Guds avbild, Guds ikon' (s.20)
+
+"Det finns här en **särskild syn på tecknet** som blir central för förståelsen av hela den ryska kulturen i alla dess delar: **tecknet är inte konventionellt**, det har något av det betecknades kraft. Det är egentligen samma fenomen som vi redan mött i avsnittet om ritualens betydelse i den ryska traditionen" (s.20) <p>
 
 # Ord och begrepp
 
 1. [Emblematik](https://sv.wikipedia.org/wiki/Emblematik)  = "Emblematik är läran om emblem och deras användning." 
+2. Ikon = betyder bild på grekiska (s.18)
 2. [Emblem] = Emblem (av grek. _emblema_ "inlagt arbete") är ett märke med en symbolisk funktion.
