@@ -95,14 +95,26 @@ Ryska kyrkan väljer att kanonisera dessa **två bröder som sina första helgon
 1600-talet skildras på liknande sätt de gammaltroendes ledare Avvakum plågor och förföljelser (s.32) <p>
 
 ***
+
 **Dårarna i Kristus** (s.32) <p>
 'I detta speciella ryska helgonideal ingår också de så kallade dårarna i Kristus, det vill säga de män och kvinnor som valde att klä sig i en mask av dårskap istället för i kåpa', försökte få människor att göra bot och bättring, de gick alltid barfota om vintern, de provocerade och hånade. "Tanken var att de gjorde detta för att chockera syndarna till bättring, de syndare som vanliga gudstjänsten eller prästernas förmaningar inte kunde bita på" - särskilt tsaren och biskoparna råkade ut för dårarnas hån . "Dårarna i Kristus var narrar som ingick i den religiösa världen och inte i hovlivet"<p>
 
-**Vasilijkatedralen** <p>
+**Vasilijkatedralen** (s.33)<p>
+"Vasilijkatedralen i på Röda torget har fått sitt namn efter en av Moskvas främsta kända dårar" (s.33) <p>
 
 ![Vasilij](https://upload.wikimedia.org/wikipedia/commons/e/ec/Moscow_July_2011-4a.jpg) 
 
+**Ryske vandrarmunken** (s.33) <p>
+"Ytterligare en gestalt som ingår i det ryska helighetsidealet är den ryska vandrarmunken" , de vandrar på vägarna från kloster till kloster i sökande efter helighet ... det som de letade efter på sina vandringar var heligheten redan här på jorden <p>
 
+Centrala drag i den ryska religiositeten, ryska etiska idealen  formats (s.34)
+1. Boris och Gleb
+2. Dårarna i Kristus
+3. vandrarmunkarna
+
+"Det som den ortodoxa traditionen, till skillnad från västkyrkan, kanske har svagare utvecklat är en praktiskt etik på vardagsnivå. Detta kan vara en av orsakerna till den ryska tragedin"
+
+## Kyrka och stat (s.34) 
 # Ord och begrepp
 
 1. [Emblematik](https://sv.wikipedia.org/wiki/Emblematik)  = "Emblematik är läran om emblem och deras användning." 
