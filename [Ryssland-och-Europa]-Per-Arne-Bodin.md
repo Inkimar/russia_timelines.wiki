@@ -100,7 +100,7 @@ Ryska kyrkan väljer att kanonisera dessa **två bröder som sina första helgon
 
 **Vasilijkatedralen** <p>
 
-![Vasilij](https://sv.wikipedia.org/wiki/Vasilijkatedralen#/media/Fil:Moscow_July_2011-4a.jpg) 
+![Vasilij](https://upload.wikimedia.org/wikipedia/commons/e/ec/Moscow_July_2011-4a.jpg) 
 
 
 # Ord och begrepp
