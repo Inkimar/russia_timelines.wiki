@@ -13,7 +13,7 @@ Av Per-Arne Bodin, 1993
 1. År 1882-1937  : Pavel Florenskij, ikonteolog (s.23)
 2. År 1922-1993  : Jurij Lotman , semiotiker
 3. År 1937-      : Boris Uspenskij , semiotiker
-4. År 1360-1430* : Andrej Rubljov , munk - målare av ikoner och fresker (s.25)
+4. År 1360-1430* : Andrej Rubljov , munk - målare av ikoner och fresker (s.25) (Ex. _Treenigheten_)
 
 *cirka 
 
@@ -71,7 +71,7 @@ Av Per-Arne Bodin, 1993
 [Pavel Florenskij](https://sv.wikipedia.org/wiki/Pavel_Florenskij) rysk teolog (ikonteolog). <p>
 "... centralperspektivets försök **att lura ögat att en yta har ett djup**. Det är ett perspektiv som bara fungerar när människan är fastlåst i rummet, hävdar Florenskij ... i det omvända perspektivet finns istället en dynamisk syn på verkligheten, som inte längre ses ifrån en punkt utan i all sin komplexitet" (s.23) <p>
 
-
+"Den **stil** som ryssarna  övertog [_från Bysans_] brukar kallas för den **komnensiska renässansen**, efter namnet på den regerande kejsarfamiljen vid denna tid " (s.25) - stilen utvecklas i Bysans 1000-1100-rLWN 
 
 # Ord och begrepp
 
