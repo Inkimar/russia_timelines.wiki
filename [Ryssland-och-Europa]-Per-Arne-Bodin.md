@@ -22,6 +22,11 @@ Av Per-Arne Bodin, 1993
 
 "Rysslands öde kan **inskrivas i en triangel** vars hörn utgörs av Västeuropa, Bysans och Asien. det är en triangel som beskriver såväl landets kulturhistoriska som allmänhistoriska utveckling" <p>
 "Brytningen mellan öst- och västkyrkan ägde rum 1054 - nu finns det anledning att tala om en katolska och en ortodox kyrka" <p>
+
+***
+
 "Kristendomen får en mycket **klar estetisk dimension** i den ortodoxa traditionen i jämförelse med västkyrkan" (s.14) <p> "Världens förvandling till en del av det heliga, en del av sacrum, är ett annat grunddrag för den ortodoxa och inte minst för den ryska traditionen. Ibland har den västerländska kristendomen en benägenhet att se livet som en svår pilgrimvandring mot himmelriket" (s.15) <p>
 
-1. [Hesychasm](https://en.wikipedia.org/wiki/Hesychasm)
+1. [Hesychasm](https://en.wikipedia.org/wiki/Hesychasm), den viktigaste fromhetsriktningen inom den ryska ortodoxa kyrkan under medeltiden, hävdade just denna gudomliga närvaro på jorden
+
+"Kristendomen tolkad som **skönhet** och det **gudomligas** närvaro på jorden är **två särdrag** för den ryska traditionen som _kan förklara en del av den ryska tankens väsen_" <p>
