@@ -1,6 +1,11 @@
 # Ryssland och Europa, en Kulturhistorisk studie
 Av Per-Arne Bodin, 1993
 
+# Tidslinje, med bred pensel .
+
+1. År 988 -"Rysslands officiella **kristnande år 988** innebar att landet blev en del av Europa" 
+2. År 1054 -"Brytning mellan öst- och västkyrkan, nu kan man tala om en ortodox och en katolsk kyrka"
+
 # Förord 
 
 "min övertygelse är att det egentligen finns 2 europeiska identiteter - en rysk eller östeuropeisk och en västeuropeisk" <p> 
@@ -13,6 +18,7 @@ Av Per-Arne Bodin, 1993
 1. Kievriket, de ryska, ukrainska och vitryska staternas gemensamma föregångare
 2. Styrd av storfurst Vladimir
 3. "Rysslands officiella **kristnande år 988** innebar att landet blev en del av Europa"
-3. Medeltida Nestorkrönikan (Eng. "Primary Chronicle") - berättar om hur landet kristnades ... (s.11)
+4. Medeltida Nestorkrönikan (Eng. "Primary Chronicle") - berättar om hur landet kristnades ... (s.11)
 
 "Rysslands öde kan **inskrivas i en triangel** vars hörn utgörs av Västeuropa, Bysans och Asien. det är en triangel som beskriver såväl landets kulturhistoriska som allmänhistoriska utveckling" <p>
+"Brytningen mellan öst- och västkyrkan ägde rum 1054 - nu finns det anledning att tala om en katolska och en ortodox kyrka" <p>
