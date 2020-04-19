@@ -51,11 +51,17 @@ Av Per-Arne Bodin, 1993
 2. **Ikonen är en jordisk avbild av en himmelsk urbild** 
 3. 'Genom kärlekens förmedling i bönen närmar sig den bedjande urbilden med hjälp av ikonen' 
 4. 'Människan  är Guds avbild, Guds ikon' (s.20)
+5. 'den äkta ryska tvådimensionaliteten står här mot den västeuropeiska kätterska och demoniska tredimensionaliteten' 
+6. det omvända perspektivet ('det vill säga att linjer som är parallella i verkligheten går ihop i en punkt framför åskådaren och inte i en syftpunkt i bildens horisont')
 
 "Det finns här en **särskild syn på tecknet** som blir central för förståelsen av hela den ryska kulturen i alla dess delar: **tecknet är inte konventionellt**, det har något av det betecknades kraft. Det är egentligen samma fenomen som vi redan mött i avsnittet om ritualens betydelse i den ryska traditionen" (s.20) <p>
+
+"Ikonerna befrämjar ett annat tänkande än en kultur som är mer inriktad på ordet. I Ikonmåleriet förstärks detta drag ytterligare genom att tids- och orsakssammanhang medvetet upphävs." (s.21) <p>
+
 
 # Ord och begrepp
 
 1. [Emblematik](https://sv.wikipedia.org/wiki/Emblematik)  = "Emblematik är läran om emblem och deras användning." 
 2. Ikon = betyder bild på grekiska (s.18)
-2. [Emblem] = Emblem (av grek. _emblema_ "inlagt arbete") är ett märke med en symbolisk funktion.
+3. [Emblem] = Emblem (av grek. _emblema_ "inlagt arbete") är ett märke med en symbolisk funktion.
+4. centralperspektivet och det omvända perspektivet (s.21,2.23)
