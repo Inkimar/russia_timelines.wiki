@@ -15,6 +15,7 @@ Av Per-Arne Bodin, 1993
 # Tidslinje, Personer med bred pensel  
 
 
+0. År 1620-1681  : Avvakum , 'anses vara den egentlige grundaren av det ryska gammaltroende religionssamfundet' 
 1. År 1882-1937  : Pavel Florenskij, ikonteolog (s.23)
 2. År 1903-1958  : [Vladimir_Losskij](https://sv.wikipedia.org/wiki/Vladimir_Losskij) , Rysk teolog
 3. År 1922-1993  : Jurij Lotman , semiotiker (s.9)
@@ -86,6 +87,11 @@ tillägget till trosbekännelsen, - "I artikeln om den helige Ande hade västkyr
 "två mentaliteter, väst som nästan går över gränsen och vill förklara mysteriet medan öst föredrar att hålla sig på respektfullt och tillbedjande avstånd' (s.27) <p>
 "Västerlandet anser att ett rationellt tänkande inte har några gränser. Östkyrkans utgår från att gudomens innersta väsen alltid måste förbli en gåta för oss ... " (s.28) <p>
 
+## Boris och Gleb (s.28)
+År 980-1019, Svjatopolk - Boris och Gleb(Storfurst Vladimars söner,Svj* tar makten och dödar sina bröder) <p>
+
+Berättelse från 1070-talet, en protest mot våldet och samtidigt en handfallenhet inför det. förakt för härskandets princip, en avsky inför världens rikedom och överflöd, vilket sedan blir ett viktigt tema både hos 1800-talets slavofiler och hos de ryska religionsfilosoferna i början av 1900-talet (s.31) <p>
+ 
 
 
 # Ord och begrepp
