@@ -15,7 +15,7 @@ Av Per-Arne Bodin, 1993
 # Tidslinje, Personer med bred pensel  
 
 
-0. År 1620-1681  : Avvakum , 'anses vara den egentlige grundaren av det ryska gammaltroende religionssamfundet' 
+0. År 1620-1681  : Avvakum , 'anses vara den egentlige grundaren av det ryska **gammaltroende**' 
 1. År 1882-1937  : Pavel Florenskij, ikonteolog (s.23)
 2. År 1903-1958  : [Vladimir_Losskij](https://sv.wikipedia.org/wiki/Vladimir_Losskij) , Rysk teolog
 3. År 1922-1993  : Jurij Lotman , semiotiker (s.9)
@@ -91,7 +91,11 @@ tillägget till trosbekännelsen, - "I artikeln om den helige Ande hade västkyr
 År 980-1019, Svjatopolk - Boris och Gleb(Storfurst Vladimars söner,Svj* tar makten och dödar sina bröder) <p>
 
 Berättelse från 1070-talet, en protest mot våldet och samtidigt en handfallenhet inför det. förakt för härskandets princip, en avsky inför världens rikedom och överflöd, vilket sedan blir ett viktigt tema både hos 1800-talets slavofiler och hos de ryska religionsfilosoferna i början av 1900-talet (s.31) <p>
- 
+Ryska kyrkan väljer att kanonisera dessa **två bröder som sina första helgon** (s.32) <p>
+1600-talet skildras på liknande sätt de gammaltroendes ledare Avvakum plågor och förföljelser (s.32) <p>
+
+***
+**Dårarna i Kristus** <p>
 
 
 # Ord och begrepp
