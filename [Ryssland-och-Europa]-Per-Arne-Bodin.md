@@ -62,7 +62,7 @@ Av Per-Arne Bodin, 1993
 
 "Det finns här en **särskild syn på tecknet** som blir central för förståelsen av hela den ryska kulturen i alla dess delar: **tecknet är inte konventionellt**, det har något av det betecknades kraft. Det är egentligen samma fenomen som vi redan mött i avsnittet om ritualens betydelse i den ryska traditionen" (s.20) <p>
 
-"Ikonerna befrämjar ett annat tänkande än en kultur som är mer inriktad på ordet. I Ikonmåleriet förstärks detta drag ytterligare genom att tids- och orsakssammanhang medvetet upphävs." (s.21) <p>
+"Ikonerna befrämjar ett annat tänkande än en kultur som är mer inriktad på ordet. I Ikonmåleriet förstärks detta drag ytterligare genom att tids- och orsakssammanhang medvetet upphävs." (s.21) <p> "Ikonmåleriets primitiva karaktär " (s.23) "dårskapens perspektiv som visar att allt är annorlunda i himlen än på jorden. ... här uttrycks en annan syn på kunskap än den vi är vana vid " <p>  "**det finns en form av djup kunskap som inte har något med empiri att göra** utan som snarast står i kontrast till vår erfarenhet om vardagsverklighetens beskaffenhet. Det är en syn på vetande som genomsyrat nästan allt ryskt tänkande" (s.23) - (IE: _bra formulerat_)
 
 
 # Ord och begrepp
