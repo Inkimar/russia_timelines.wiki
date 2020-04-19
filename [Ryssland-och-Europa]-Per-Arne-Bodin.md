@@ -10,7 +10,7 @@ Av Per-Arne Bodin, 1993
 
 # Tidslinje, Personer med bred pensel  
 
-1. År 1882-1937 : Pavel Florenskij 
+1. År 1882-1937 : Pavel Florenskij (s.23)
 2. År 1922-1993 : Jurij Lotman
 2. År 1937-     : Boris Uspenskij 
 
@@ -62,7 +62,12 @@ Av Per-Arne Bodin, 1993
 
 "Det finns här en **särskild syn på tecknet** som blir central för förståelsen av hela den ryska kulturen i alla dess delar: **tecknet är inte konventionellt**, det har något av det betecknades kraft. Det är egentligen samma fenomen som vi redan mött i avsnittet om ritualens betydelse i den ryska traditionen" (s.20) <p>
 
-"Ikonerna befrämjar ett annat tänkande än en kultur som är mer inriktad på ordet. I Ikonmåleriet förstärks detta drag ytterligare genom att tids- och orsakssammanhang medvetet upphävs." (s.21) <p> "Ikonmåleriets primitiva karaktär " (s.23) "dårskapens perspektiv som visar att allt är annorlunda i himlen än på jorden. ... här uttrycks en annan syn på kunskap än den vi är vana vid " <p>  "**det finns en form av djup kunskap som inte har något med empiri att göra** utan som snarast står i kontrast till vår erfarenhet om vardagsverklighetens beskaffenhet. Det är en syn på vetande som genomsyrat nästan allt ryskt tänkande" (s.23) - (IE: _bra formulerat_)
+"Ikonerna befrämjar ett annat tänkande än en kultur som är mer inriktad på ordet. I Ikonmåleriet förstärks detta drag ytterligare genom att tids- och orsakssammanhang medvetet upphävs." (s.21) <p> "Ikonmåleriets primitiva karaktär " (s.23) "dårskapens perspektiv som visar att allt är annorlunda i himlen än på jorden. ... här uttrycks en annan syn på kunskap än den vi är vana vid " <p>  "**det finns en form av djup kunskap som inte har något med empiri att göra** utan som snarast står i kontrast till vår erfarenhet om vardagsverklighetens beskaffenhet. Det är en syn på vetande som genomsyrat nästan allt ryskt tänkande" (s.23) - (IE: _bra formulerat_) <p>
+
+*** 
+[Pavel Florenskij](https://sv.wikipedia.org/wiki/Pavel_Florenskij) rysk teolog (ikonteolog). <p>
+"... centralperspektivets försök **att lura ögat att en yta har ett djup**. Det är ett perspektiv som bara fungerar när människan är fastlåst i rummet, hävdar Florenskij ... i det omvända perspektivet finns istället en dynamisk syn på verkligheten, som inte längre ses ifrån en punkt utan i all sin komplexitet" (s.23) <p>
+
 
 
 # Ord och begrepp
