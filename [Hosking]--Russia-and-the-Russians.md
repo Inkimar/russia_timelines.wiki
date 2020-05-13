@@ -33,9 +33,29 @@ Del 2 -> 'The Troubled Building of Empire' <p>
 3. Why Muscovy survived (page 148)
 4. Urban life (page 149)
 5. Recovery from the times of troubles (152)
-### Kapitel 4
 
-### Kaptiel 5 (fram till “The Caucasus”) 
+### Kapitel 4(175-209, 34 sidor)
+**Peter the Great and Europeanization**
+
+1. Turning towards western Europe (p. 175)
+2. Russia as European Power (p. 181)
+3. The Baltic sear (p. 184)
+4. Poland (p. 190)
+5. The Ottoman Empire (p. 192)
+6. Peter the Great's Reform (p. 195)
+7. The nature of the imperial state (p. 198)
+8. Education and culture (p. 206)
+
+## Part III : Russia as European Empire
+### Kapitel 5 (213-235, 22 sidor) - (fram till “The Caucasus”)  
+**State and Society in the eigthteenth century**
+
+1. Authority, institutions, and law (p. 213)
+2. Fiscal needs and economic consequences (p. 219)
+3. Expansion in the south (p. 231)
+4. The Caucasus (p. 235)
+5. The 'regular' state unrealized (p. 240)
+
 
 
 
