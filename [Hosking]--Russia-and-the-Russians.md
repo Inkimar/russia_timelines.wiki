@@ -39,7 +39,7 @@ Del 2 -> 'The Troubled Building of Empire' <p>
 
 1. Turning towards western Europe (p. 175)
 2. Russia as European Power (p. 181)
-3. The Baltic sear (p. 184)
+3. The Baltic sea (p. 184)
 4. Poland (p. 190)
 5. The Ottoman Empire (p. 192)
 6. Peter the Great's Reform (p. 195)
