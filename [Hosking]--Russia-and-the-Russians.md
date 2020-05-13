@@ -68,7 +68,20 @@ Del 2 -> 'The Troubled Building of Empire' <p>
 5. Literature, thick journals and the Russia question (p. 269 -279)
 6. The Crimean War (p. 279-281)
 
+# Part IV : Imperial Crisis
 ## Kapitel 7
+** Alexanders II's Uncertain reforms** <p> 
+[Alexander, 1818-1881](https://sv.wikipedia.org/wiki/Alexander_II_av_Ryssland)
+
+1. The Post-Crimean Crisis
+2. The Decision to Reform
+3. Emancipation of the Serfs
+4. Local Government
+5. Law Courts
+6. Censorship in the Media
+7. Military Reform
+8. Russian Socialism
+9. Loris-Melikov and the Emergency Rule
 
 ## Kapitel 8
 
