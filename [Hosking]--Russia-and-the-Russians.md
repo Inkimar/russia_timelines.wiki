@@ -61,6 +61,13 @@ Del 2 -> 'The Troubled Building of Empire' <p>
 
 ## Kapitel 6
 
+1. The Reign of Alexander I 1801-1825 (p. 246-249)
+2. The Challenge of Napoleon Bonaparte (p. 249-252)
+3. The Decembrists (p. 259-264)
+4. The Reign of Nicholas I 1825-1855 (p. 264-269)
+5. Literature, thick journals and the Russia question (p. 269 -279)
+6. The Crimean War (p. 279-281)
+
 ## Kapitel 7
 
 ## Kapitel 8
