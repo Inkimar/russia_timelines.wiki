@@ -46,9 +46,11 @@ Del 2 -> 'The Troubled Building of Empire' <p>
 7. The nature of the imperial state (p. 198)
 8. Education and culture (p. 206)
 
-## Part III : Russia as European Empire
-### Kapitel 5 (213-235, 22 sidor) - (fram till “The Caucasus”)  
-**State and Society in the eigthteenth century**
+# Part III : Russia as European Empire
+
+## Kapitel 5 (213-235, 22 sidor) - (fram till “The Caucasus”)  
+
+**State and Society in the eighteenth century**
 
 1. Authority, institutions, and law (p. 213)
 2. Fiscal needs and economic consequences (p. 219)
@@ -69,8 +71,9 @@ Del 2 -> 'The Troubled Building of Empire' <p>
 6. The Crimean War (p. 279-281)
 
 # Part IV : Imperial Crisis
+
 ## Kapitel 7 (Sidor 285-319) - Cecilia Dilworth föreläser (jag missar denna lektion)
-** Alexanders II's Uncertain reforms** <p> 
+**Alexanders II's Uncertain reforms** <p> 
 [Alexander, 1818-1881](https://sv.wikipedia.org/wiki/Alexander_II_av_Ryssland)
 
 1. The Post-Crimean Crisis (p.285-287)
@@ -108,7 +111,7 @@ Lektionen : Silveråldern till Sovjet av Mattias Ågren
 
 
 ## Kapitel 10 (p. 386-427, 41sidor)
-**War and Revolution **
+**War and Revolution**
 
 1. Toward the First world war (p. 386-388)
 2. The First world war (p. 388-391)
@@ -128,7 +131,7 @@ Lektionen : Silveråldern till Sovjet av Mattias Ågren
 **Social Transformation and terror**
 
 ## Kapitel 12, (page 470-507, 37 sidor)
-** Soviet society takes shape**
+**Soviet society takes shape**
 
 1. Agriculture and the Kolkhozy (p. 470-472)
 2. Manager and workers in industry (p. 472-476)
@@ -145,7 +148,7 @@ Lektionen : Silveråldern till Sovjet av Mattias Ågren
 Per-Arne Bodin -> kap. 13,14,15 i Hosking och kap. 2,5 i Gudrun Persson bok samt Bodin: Ryssland och Europa, Kap (7) Ryssland ett nytt årtusende <p>
 
 ## Kapitel 13 -> Översiktligt. (sida 509-541, 32 sidor)
-** Recovery and cold war**
+**Recovery and cold war**
 
 1. The start of the cold war (p. 509-512)
 2. Nuclear weapons and relations with the west (p. 512-521)
@@ -159,5 +162,16 @@ Per-Arne Bodin -> kap. 13,14,15 i Hosking och kap. 2,5 i Gudrun Persson bok samt
 
 
 ## Kapitel 14 (sida 541-569, 28 sidor)
+**Soviet society under 'Developed Socialism'** <p>
+[Brezhnev](https://sv.wikipedia.org/wiki/Leonid_Brezjnev) (Ämbetsperiod = 1964-1982) <p>
+
+Min anteckning: [Pragvåren-1968](https://sv.wikipedia.org/wiki/Pragv%C3%A5ren) <p>
+
+1. Brezhnev as leader ('the leaders who overthrew Krushschev were not united ...') (p. 541-546)
+2. The Czechoslovak and Polish Crisis (p. 546-548)
+3. 'Stagnation' and social change (p. 548-550)
+4. Science and education (p. 550-553)
+5. Cultural life (p. 553-558)
+6. National reawakening (p. 558-568)
 
 ## Kapitel 15 (sida 569-623, 54 sidor)
