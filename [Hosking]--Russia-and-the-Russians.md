@@ -26,6 +26,17 @@ Del 2 -> 'The Troubled Building of Empire' <p>
 
 **The Turbulent Seventeenth century** <p>
 
+### Kapitel 3 (136-160, 24 sidor )-("The Time of Troubles" till och med “Recovery from the Time of Troubles”) 
+
+1. The times of troubles (page 136)
+2. Expansion eastward (page 142)
+3. Why Muscovy survived (page 148)
+4. Urban life (page 149)
+5. Recovery from the times of troubles (152)
+### Kapitel 4
+
+### Kaptiel 5 (fram till “The Caucasus”) 
+
 
 
 ## Kapitel 6
