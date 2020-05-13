@@ -107,7 +107,21 @@ Lektionen : Silveråldern till Sovjet av Mattias Ågren
 
 
 
-## Kapitel 10(p. 386-427, 41sidor)
+## Kapitel 10 (p. 386-427, 41sidor)
+**War and Revolution **
+
+1. Toward the First world war (p. 386-388)
+2. The First world war (p. 388-391)
+3. The revolution of 1917 (p. 391-394)
+4. Soldiers and the Army (p. 394-396) - Kerenskij
+5. Workers (p. 396-399)
+6. The Bolsheviks (p. 399-400)
+7. First steps to a new society (p. 400-407)
+8. Civil war (p. 407-408) - finns inblandingen från andra makter med ?
+9. Social and political consequences of civil war (p. 408-416)
+10. The Bolsheviks' views on nationhood (p. 416-418)
+11. The formation of the Soviet Union (p. 418-425)
+12. The significance if the revolution (p. 425-426)
 
 
 ## Kapitel 11, II-part (page 427-469 = 42 sidor, läst den 13 maj)
