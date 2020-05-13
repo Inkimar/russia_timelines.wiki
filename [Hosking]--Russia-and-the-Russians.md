@@ -89,3 +89,11 @@ Del 2 -> 'The Troubled Building of Empire' <p>
 ## Kapitel 11, II-part (page 427-469 = 42 sidor, läst den 13 maj)
 **Social Transformation and terror**
 
+# Part V -> Revolution and Utopia
+Lektionen : Silveråldern till Sovjet av Mattias Ågren
+
+## Kapitel 9 (p. 355-386, 31sidor)
+**Social Change and Revolution**
+
+
+## Kapitel 10(p. 386-427, 41sidor)
