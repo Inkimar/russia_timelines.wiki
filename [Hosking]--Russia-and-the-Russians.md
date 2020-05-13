@@ -175,3 +175,16 @@ Min anteckning: [Pragvåren-1968](https://sv.wikipedia.org/wiki/Pragv%C3%A5ren) 
 6. National reawakening (p. 558-568)
 
 ## Kapitel 15 (sida 569-623, 54 sidor)
+**From Perestroika to the Russian Federation**
+
+1. The advent of Gorbachev (p. 569-570)
+2. 'New thinking' in foreign policy (p. 570-574)
+3. The fall of communism in Central Europe (p. 574-582)
+4. Nationalities (p. 582-584)
+5. The end of the USSR (p. 584-590)
+6. President versus legislature (p. 590-596)
+7. Economic reform and its results (p.596-602)
+8. The Chechen problem (p. 602-605)
+9. Russia and its neighbors (p. 605-608)
+10. Foreign policy (p. 608-619)
+11. Russia in the Twenty-First century (p. 619-622) 
