@@ -126,3 +126,17 @@ Lektionen : Silveråldern till Sovjet av Mattias Ågren
 
 ## Kapitel 11, II-part (page 427-469 = 42 sidor, läst den 13 maj)
 **Social Transformation and terror**
+
+## Kapitel 12, (page 470-507, 37 sidor)
+** Soviet society takes shape**
+
+1. Agriculture and the Kolkhozy (p. 470-472)
+2. Manager and workers in industry (p. 472-476)
+3. Archtitecture and Urban planning (p. 476-479)
+4. Literature and the Arts (p. 479-482)
+5. Education and the new elite (p. 482-484)
+6. Family Policy (p. 484-486)
+7. Foreign affairs (p. 486-491)
+8. The great partiotic war (p. 491-503)
+9. Deportation of nationalities  (p. 503-505)
+10. Patriotism and citizenship (p. 505-506)
