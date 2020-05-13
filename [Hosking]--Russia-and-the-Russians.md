@@ -69,19 +69,19 @@ Del 2 -> 'The Troubled Building of Empire' <p>
 6. The Crimean War (p. 279-281)
 
 # Part IV : Imperial Crisis
-## Kapitel 7
+## Kapitel 7 (Sidor 285-319)
 ** Alexanders II's Uncertain reforms** <p> 
 [Alexander, 1818-1881](https://sv.wikipedia.org/wiki/Alexander_II_av_Ryssland)
 
-1. The Post-Crimean Crisis
-2. The Decision to Reform
-3. Emancipation of the Serfs
-4. Local Government
-5. Law Courts
-6. Censorship in the Media
-7. Military Reform
-8. Russian Socialism
-9. Loris-Melikov and the Emergency Rule
+1. The Post-Crimean Crisis (p.285-287)
+2. The Decision to Reform (p. 287-289)
+3. Emancipation of the Serfs (p. 289-293)
+4. Local Government (p. 293-294)
+5. Law Courts (p. 294-296)
+6. Censorship in the Media (p. 298-300)
+7. Military Reform (p. 300-301)
+8. Russian Socialism (p. 306-313)
+9. Loris-Melikov and the Emergency Rule (p. 317-319)
 
 ## Kapitel 8
 
