@@ -140,3 +140,24 @@ Lektionen : Silveråldern till Sovjet av Mattias Ågren
 8. The great partiotic war (p. 491-503)
 9. Deportation of nationalities  (p. 503-505)
 10. Patriotism and citizenship (p. 505-506)
+
+# Part VI, The decline and fall of utopia
+Per-Arne Bodin -> kap. 13,14,15 i Hosking och kap. 2,5 i Gudrun Persson bok samt Bodin: Ryssland och Europa, Kap (7) Ryssland ett nytt årtusende <p>
+
+## Kapitel 13 -> Översiktligt. (sida 509-541, 32 sidor)
+** Recovery and cold war**
+
+1. The start of the cold war (p. 509-512)
+2. Nuclear weapons and relations with the west (p. 512-521)
+3. Postwar Soviet society (p. 521-524)
+4. Economic recovery (p. 524-526)
+5. Culture, Science and education (p. 526-528)
+6. Khrushchev and post-stalin reform (p. 528-534)
+7. Renewed persecution of religion (p. 534-536)
+8. Workers and peasants (p. 536-541)
+
+
+
+## Kapitel 14 (sida 541-569, 28 sidor)
+
+## Kapitel 15 (sida 569-623, 54 sidor)
