@@ -59,7 +59,7 @@ Del 2 -> 'The Troubled Building of Empire' <p>
 
 
 
-## Kapitel 6
+## Kapitel 6 - Cecilia Dilworth föreläser (jag missar denna lektion)
 
 1. The Reign of Alexander I 1801-1825 (p. 246-249)
 2. The Challenge of Napoleon Bonaparte (p. 249-252)
@@ -69,7 +69,7 @@ Del 2 -> 'The Troubled Building of Empire' <p>
 6. The Crimean War (p. 279-281)
 
 # Part IV : Imperial Crisis
-## Kapitel 7 (Sidor 285-319)
+## Kapitel 7 (Sidor 285-319) - Cecilia Dilworth föreläser (jag missar denna lektion)
 ** Alexanders II's Uncertain reforms** <p> 
 [Alexander, 1818-1881](https://sv.wikipedia.org/wiki/Alexander_II_av_Ryssland)
 
@@ -84,6 +84,7 @@ Del 2 -> 'The Troubled Building of Empire' <p>
 9. Loris-Melikov and the Emergency Rule (p. 317-319)
 
 ## Kapitel 8
+1. High Culture and Russian National Identity (p. 344-352, 18 sidor)
 
 ## Kapitel 11, II-part (page 427-469 = 42 sidor, läst den 13 maj)
 **Social Transformation and terror**
