@@ -86,8 +86,7 @@ Del 2 -> 'The Troubled Building of Empire' <p>
 ## Kapitel 8
 1. High Culture and Russian National Identity (p. 344-352, 18 sidor)
 
-## Kapitel 11, II-part (page 427-469 = 42 sidor, läst den 13 maj)
-**Social Transformation and terror**
+
 
 # Part V -> Revolution and Utopia
 Lektionen : Silveråldern till Sovjet av Mattias Ågren
@@ -95,5 +94,21 @@ Lektionen : Silveråldern till Sovjet av Mattias Ågren
 ## Kapitel 9 (p. 355-386, 31sidor)
 **Social Change and Revolution**
 
+1. Economic development (p. 355-359)
+2. Revival of the revolutionary movement (p. 359-362) assassination of Alexander II in 1881
+3. Social change and urban problems (p. 362-366)
+4. The revolution of 1905-1907 (p. 366-372)
+5. The ambiguous constitutional monarchy
+6. Agrarian reforms (p. 375-377 ) Stolypin 
+7. Other reforms (p. 377-379) 
+8. Nicholas II visions (p. 379-380)
+9. Reforms of the Orthodox church (p. 380-382)
+10. Civil Society (p. 382-385) 
+
+
 
 ## Kapitel 10(p. 386-427, 41sidor)
+
+
+## Kapitel 11, II-part (page 427-469 = 42 sidor, läst den 13 maj)
+**Social Transformation and terror**
