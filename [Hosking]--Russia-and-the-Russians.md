@@ -62,6 +62,7 @@ Del 2 -> 'The Troubled Building of Empire' <p>
 
 
 ## Kapitel 6 - Cecilia Dilworth föreläser (jag missar denna lektion)
+**Läst den 13 och 14Maj**
 
 1. The Reign of Alexander I 1801-1825 (p. 246-249)
 2. The Challenge of Napoleon Bonaparte (p. 249-252)
@@ -75,6 +76,8 @@ Del 2 -> 'The Troubled Building of Empire' <p>
 ## Kapitel 7 (Sidor 285-319) - Cecilia Dilworth föreläser (jag missar denna lektion)
 **Alexanders II's Uncertain reforms** <p> 
 [Alexander, 1818-1881](https://sv.wikipedia.org/wiki/Alexander_II_av_Ryssland)
+
+**Läst den 13 och 14Maj**
 
 1. The Post-Crimean Crisis (p.285-287)
 2. The Decision to Reform (p. 287-289)
