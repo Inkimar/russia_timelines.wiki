@@ -167,8 +167,9 @@ Per-Arne Bodin -> kap. 13,14,15 i Hosking och kap. 2,5 i Gudrun Persson bok samt
 
 Min anteckning: [Pragvåren-1968](https://sv.wikipedia.org/wiki/Pragv%C3%A5ren) <p>
 
-1. Brezhnev as leader ('the leaders who overthrew Krushschev were not united ...') (p. 541-546)
-2. The Czechoslovak and Polish Crisis (p. 546-548)
+Enligt Mattias Å, börjar på " 'Stagnation' and social change"
+1. HOPPA: Brezhnev as leader ('the leaders who overthrew Krushschev were not united ...') (p. 541-546)
+2. HOPPA: The Czechoslovak and Polish Crisis (p. 546-548)
 3. 'Stagnation' and social change (p. 548-550)
 4. Science and education (p. 550-553)
 5. Cultural life (p. 553-558)
